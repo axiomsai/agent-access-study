@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.homedepot.com/p/HOROW-Elongated-Smart-Bidet-Toilet-1-28-GPF-in-White-with-Auto-Open-Auto-Close-Auto-Flush-Heated-Seat-and-Remote-HR-0005/321158931",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: HOROW Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote | PRICE: $759.20 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00091,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: HOROW Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote | PRICE: $759.20 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "ErcBCrQBAVjVB3uiuTebPslG8cbcMHKkr7TFlFMxNR7aU6l+SKWgWdUWzkaLQ68RalvAFhzYkILgzYpQvfb0HP3qC4K8lRhBvt1QE322y4ZPm3k354e1uXaeER/iB9PO5pql4mhSdjqGdExxUUEjBSsYOPqemrP2E3rqLkhJENuAoxDkEXt6xAj9weFWIDVHqH8ZXOuVz1oJbPc3rFqGjl/7ClkihICU81b6hHXJ52Txv2J123r1Sjmn"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.homedepot.com/p/HOROW-Elongated-Smart-Bidet-Toilet-1-28-GPF-in-White-with-Auto-Open-Auto-Close-Auto-Flush-Heated-Seat-and-Remote-HR-0005/321158931",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 185,
+   "candidatesTokenCount": 143,
+   "totalTokenCount": 8706,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 185
+    }
+   ],
+   "toolUsePromptTokenCount": 8378,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 8378
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "79MNa-6TOLOkvMcP_J_ywQY"
+ }
+}

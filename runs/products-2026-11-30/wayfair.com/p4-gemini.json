@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.wayfair.com/decor-pillows/pdp/the-holiday-aisle-johnavan-faux-evergreen-32-holiday-wreath-w100387869.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Johnavan 32\" Handmade Wreath | PRICE: $175.44 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00153,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Johnavan 32\" Handmade Wreath | PRICE: $175.44 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "ErcBCrQBAVjVB3sjv23nKxrAHiZ+SFJd1LvrpVeHANj/vwGih+aBd9M2mf3jdZA/7b9V9izOEEw3hv4HK6TZfjEqUxP7yy+lLur3uIq/Vw/7LOqVK00PUiNDjzZKouDQMobwxUu7N0lK/YJ0EpvLBIk9UceI360XOQ9Kilg1nuO1g7qwGO1h6wUXKVPmaeGitOqpyIIMd8ZboRRgfqPqdVnvAmQtAoUrA+FUvuiyBcvRJJQ+18WRwy+E"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.wayfair.com/decor-pillows/pdp/the-holiday-aisle-johnavan-faux-evergreen-32-holiday-wreath-w100387869.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 159,
+   "candidatesTokenCount": 94,
+   "totalTokenCount": 15008,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 159
+    }
+   ],
+   "toolUsePromptTokenCount": 14755,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 14755
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "v9cNa5fCJrirvMcP_Lj1qQg"
+ }
+}

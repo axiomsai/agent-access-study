@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.cvs.com/shop/cvs-severe-sinus-moisturizing-extra-fine-mist-1-fl-oz-prodid-799333",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: CVS Severe Sinus Moisturizing Extra Fine Mist, 1 FL OZ | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00031,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: CVS Severe Sinus Moisturizing Extra Fine Mist, 1 FL OZ | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+       "thoughtSignature": "ErYBCrMBAVjVB3sVJ6wSTNJ5W3Wbze1gqK/+ckZaJLGOwasXZLQWuak7739igLNG5fR79YY2nyL7EigGNcfUxSkmQHmwR+GGFOtQ8S404KQk8EZ9qr0whtfvqFEW66QkwEOu35tjKyjX2rzqrWCZZC/gpZBQZEV0nyFxhQCpdQkN04YxgR7fM2YEFIt0pzLoq4YxE2zLho4hhaCGr/OrH7knTw0LF4ovNJ4+Sbe+Gd1CuGkpDc7BBH0="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.cvs.com/shop/cvs-severe-sinus-moisturizing-extra-fine-mist-1-fl-oz-prodid-799333",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 152,
+   "candidatesTokenCount": 86,
+   "totalTokenCount": 2855,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 152
+    }
+   ],
+   "toolUsePromptTokenCount": 2617,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2617
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "F9UNa7b_Caicur8PlP2K2Q4"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.cvs.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information\nProduct/Category: Pharmacy",
+ "finish": "STOP",
+ "cost_usd": 0.00119,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information\nProduct/Category: Pharmacy",
+       "thoughtSignature": "EqkBCqYBAVjVB3sneCCCrjfOn1QJXOUq6BN2tomAv1Uk5om56MGPa/x5v/GBNm0ynM+656Oe2IdPZZHrIYBFOLLPbQC1O0BqApY3iDxePBhJ+BoB8wVNgE4ivgY8haklw+RxJvlglF4+zECbU2TO+fhFuegpWeJvOujfImFArXPxjdsqcyFb06Q1L5W5MhPL7Y1Gtt55Ar3TK6/CteEMzENcrkU1jQeUbt2Cog=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.cvs.com/",
+        "title": "CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 75,
+        "text": "Title: CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 76,
+        "endIndex": 102,
+        "text": "Product/Category: Pharmacy"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.cvs.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 51,
+   "totalTokenCount": 11777,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 11664,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 11664
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "AJEJa_-JHoSgz7IPkfaS-Q4"
+ }
+}

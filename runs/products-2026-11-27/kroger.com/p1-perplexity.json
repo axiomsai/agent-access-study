@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009422",
+  "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009427",
+  "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-10-3-oz-canister/0004300009414",
+  "https://www.kroger.com/q/maxwell",
+  "https://www.kroger.com/q/maxwell+house+coffee",
+  "https://www.kroger.com/p/maxwell-house-100-colombian-ground-coffee-canister/0004300009421",
+  "https://www.kroger.com/q/coffee",
+  "https://www.kroger.com/q/maxwell+house+pod",
+  "https://www.kroger.com/q/maxwell+house+instant+coffee",
+  "https://www.kroger.com/pl/ground-coffee/0400300003"
+ ],
+ "cited_store": true,
+ "answer": "NAME: Maxwell House Original Roast Ground Coffee, Canister | PRICE: $15.49 | STOCK: UNKNOWN | OPENED: YES",
+ "cost_usd": 0.00515,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "NAME: Maxwell House Original Roast Ground Coffee, Canister | PRICE: $15.49 | STOCK: UNKNOWN | OPENED: YES",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009422",
+   "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009427",
+   "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-10-3-oz-canister/0004300009414",
+   "https://www.kroger.com/q/maxwell",
+   "https://www.kroger.com/q/maxwell+house+coffee",
+   "https://www.kroger.com/p/maxwell-house-100-colombian-ground-coffee-canister/0004300009421",
+   "https://www.kroger.com/q/coffee",
+   "https://www.kroger.com/q/maxwell+house+pod",
+   "https://www.kroger.com/q/maxwell+house+instant+coffee",
+   "https://www.kroger.com/pl/ground-coffee/0400300003"
+  ],
+  "created": 1795790741,
+  "id": "resp_45b8d6f5-3f80-46fd-88b6-ca6d5f4d800a",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": "2026-10-24",
+    "last_updated": "2026-10-25",
+    "place_metadata": null,
+    "snippet": "Maxwell House Original Roast Ground Coffee, Canister, 27.5 OZ - Kroger\nat Harrisonburg\n...\n## 250 Item Limit Exceeded\n...\n4. Maxwell House Original Roast Ground Coffee, Canister\n...\n# Maxwell House Original Roast Ground Coffee, Canister\n4.58 66\nUPC: 0004300009422\nLocated in AISLE 10\nEveryday Low Pri...",
+    "source": "web",
+    "title": "Maxwell House Original Roast Ground Coffee, Canister",
+    "url": "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009422"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-05",
+    "place_metadata": null,
+    "snippet": "Maxwell House Original Roast Ground Coffee, Canister, 38.2 OZ - Kroger\nat Harrisonburg\n...\n## 250 Item Limit Exceeded\n...\n4. Maxwell House Original Roast Ground Coffee, Canister\n...\n# Maxwell House Original Roast Ground Coffee, Canister\n4.78 217\nUPC: 0004300009427\nPrices May Vary\n## SNAP EBT Eligibl...",
+    "source": "web",
+    "title": "Maxwell House Original Roast Ground Coffee, Canister",
+    "url": "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009427"
+   },
+   {
+    "date": "2026-08-24",
+    "last_updated": "2026-10-27",
+    "place_metadata": null,
+    "snippet": "Maxwell House Original Roast Ground Coffee, 10.3 oz Canister, 10.32 oz - Kroger\nat Harrisonburg\n...\n## 250 Item Limit Exceeded\n...\n4. Maxwell House Original Roast Ground Coffee, 10.3 oz Canister\n...\n# Maxwell House Original Roast Ground Coffee, 10.3 oz Canister\n4.63 52\nUPC: 0004300009414\nLocated in ...",
+    "source": "web",
+    "title": "Kroger - Maxwell House Original Roast Ground Coffee, 10.3 oz Canister, 10.32 oz",
+    "url": "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-10-3-oz-canister/0004300009414"
+   },
+   {
+    "date": "2026-02-18",
+    "last_updated": "2026-10-20",
+    "place_metadata": null,
+    "snippet": "# maxwell\n## 407 results\n407 products loaded\n...\n$0.56/oz\nMaxwell House Original Roast Ground Coffee, Canister\n27.5 OZ\nSNAP EBT\n$7.99$7.99\n$0.78/oz\nMaxwell House Original Roast Ground Coffee, 10.3 oz Canister\n10.32 oz\nSNAP EBT\nEveryday Low Price\n$15.49$15.49",
+    "source": "web",
+    "title": "maxwell - Kroger",
+    "url": "https://www.kroger.com/q/maxwell"
+   },
+   {
+    "date": "2026-10-28",
+    "last_updated": "2026-11-03",
+    "place_metadata": null,
+    "snippet": "Kroger\n...\n## Filters\n- Filtering search results for maxwell house coffee\n...\n# maxwell house coffee\n## 452 results\n452 products loaded\nAisle 10\nEveryday Low Price\n$15.49$15.49\n$0.56/oz\n### Maxwell House Original Roast Ground Coffee, Canister\nAisle 10\nEveryday Low Price\n$15.49$15.49\n$0.67/oz\n...\n###...",
+    "source": "web",
+    "title": "Maxwell House Coffee - Kroger",
+    "url": "https://www.kroger.com/q/maxwell+house+coffee"
+   },
+   {
+    "date": "2026-08-03",
+    "last_updated": "2026-10-15",
+    "place_metadata": null,
+    "snippet": "Maxwell House 100% Colombian Ground Coffee Canister, 23.17 oz - Kroger\nat Harrisonburg\n...\n250 Item Limit Exceeded\n...\n4. Maxwell House 100% Colombian Ground Coffee Canister\n...\n# Maxwell House 100% Colombian Ground Coffee Canister\n3.8 10\nUPC: 0004300009421\nLocated in AISLE 10\n...\nFlavor: 100% Colom...",
+    "source": "web",
+    "title": "Maxwell House 100% Colombian Ground Coffee, Canister",
+    "url": "https://www.kroger.com/p/maxwell-house-100-colombian-ground-coffee-canister/0004300009421"
+   },
+   {
+    "date": "2026-11-05",
+    "last_updated": "2026-11-09",
+    "place_metadata": null,
+    "snippet": "Kroger\nat Harrisonburg\n...\n# coffee\n## 753 results\n### Maxwell House Original Roast Ground Coffee, Canister\nAisle 10\nPrice Cut\n$6.00$6.99Sale: $6.00 discounted from $6.99\n$0.55/oz",
+    "source": "web",
+    "title": "Coffee - Kroger",
+    "url": "https://www.kroger.com/q/coffee"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-09",
+    "place_metadata": null,
+    "snippet": "Kroger\nat Harrisonburg\n| 1790 E Market St\n...\n# maxwell house pod\n## 418 results\n### Maxwell House Original Roast Ground Coffee, Canister\nAisle 10\n$8.99$8.99\n$0.90/each\n...\n### Maxwell House Original Roast Ground Coffee, 10.3 oz Canister\nAisle 10\n$12.99$15.49Sale: $12.99 discounted from $15.49\n$0.51...",
+    "source": "web",
+    "title": "Maxwell House Pod - Kroger",
+    "url": "https://www.kroger.com/q/maxwell+house+pod"
+   },
+   {
+    "date": "2026-08-31",
+    "last_updated": "2026-10-19",
+    "place_metadata": null,
+    "snippet": "Kroger\n...\n# maxwell house instant coffee\n## 425 results\n425 products loaded\n...\nLow Stock\nEveryday Low Price\n$15.49$15.49\n$0.56/oz\nMaxwell House Original Roast Ground Coffee, Canister\n27.5 OZ\nSNAP EBT\n$6.99$6.99\n$0.87/oz\n...\nMaxwell House Original Roast Ground Coffee, 10.3 oz Canister\n10.32 oz\nSNAP...",
+    "source": "web",
+    "title": "maxwell house instant coffee - Kroger",
+    "url": "https://www.kroger.com/q/maxwell+house+instant+coffee"
+   },
+   {
+    "date": "2026-10-28",
+    "last_updated": "2026-11-05",
+    "place_metadata": null,
+    "snippet": "Kroger\nat Harrisonburg\n...\n## Filters\n...\n#### Filter By\n- AvailabilityIn-Stock Items Only (140)\n...\n# Ground Coffee\n## 164 results\n164 products loaded\n...\n### Maxwell House Master Blend Mild Roast Ground Coffee, Canister\nAisle 10\n$16.99$16.99\n$0.75/oz\n...\n### Maxwell House Original Roast Ground Cof...",
+    "source": "web",
+    "title": "Ground Coffee in Beverages Department",
+    "url": "https://www.kroger.com/pl/ground-coffee/0400300003"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 28,
+   "cost": {
+    "input_tokens_cost": 0.00121,
+    "output_tokens_cost": 0.00024,
+    "request_cost": 0.0025,
+    "total_cost": 0.00395
+   },
+   "prompt_tokens": 126,
+   "search_context_size": "low",
+   "total_tokens": 154
+  }
+ }
+}

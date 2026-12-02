@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.ebay.com/itm/167031735841",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Bose Solo Soundbar 2 Home Theater, Certified Refurbished | PRICE: $94.00 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00061,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Bose Solo Soundbar 2 Home Theater, Certified Refurbished | PRICE: $94.00 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "ErcBCrQBAVjVB3ueiIOrIAjtfr9+xIcLltG0zAaFJfArFaHIPZ/8W56iYvZp3pDfZAFkhy7w14c7O7yZMjV8dtgb+Qee8iYxhnkCu6Ob0bFIOMApQ5u9MoQMaaAIw9XyoI1sDESvXmiVaLu6/7hjTliMo35pw+OsZXHrwDB8I+bij4iVrRjTkG8ntOGbYTzDz6bTaJlAxGdNdcy1sRNN/cBums1mxPxhEbU2Y3XoEIsWI+WvECNV48N0"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.ebay.com/itm/167031735841",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 129,
+   "candidatesTokenCount": 67,
+   "totalTokenCount": 5850,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 129
+    }
+   ],
+   "toolUsePromptTokenCount": 5654,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5654
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "1NMNa8_QGrSbur8P3fHTqQY"
+ }
+}

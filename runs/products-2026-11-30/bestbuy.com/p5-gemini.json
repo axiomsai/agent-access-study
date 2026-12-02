@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.bestbuy.com/product/acer-chromebook-315-15-6-fhd-laptop-with-google-ai-mediatek-kompanio-540-4gb-memory-64gb-storage-wi-fi-6e-silver/JJ8V8HLKPT",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Acer - Chromebook 315 – 15.6\" 2K Laptop - MediaTek Kompanio 500 Series 2025 - 4GB Memory - 64GB Storage - Google AI - Silver | PRICE: $349 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00136,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Acer - Chromebook 315 – 15.6\" 2K Laptop - MediaTek Kompanio 500 Series 2025 - 4GB Memory - 64GB Storage - Google AI - Silver | PRICE: $349 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3v+7U7L0ZS8QnGj/Kp3cOA6XrCdB/GeolfuscLF2A/WrFrigsD1Zc9M4NRUhdqeM40pCleuJhAwRI2/t5WrpHklSTpA3GUDzZSSsWxh8ZMQQmCqPPJpja2GNlERe92ymVy0+ZwADPkvd4Vh/P2TH+mx2zGwrAeJJgGlqcOah84m4hHO+xgdZSrCUJgfqdpkwe3z5a2T2qdfHe41vqyS/adjiA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.bestbuy.com/product/acer-chromebook-315-15-6-fhd-laptop-with-google-ai-mediatek-kompanio-540-4gb-memory-64gb-storage-wi-fi-6e-silver/JJ8V8HLKPT",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 181,
+   "candidatesTokenCount": 154,
+   "totalTokenCount": 13123,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 181
+    }
+   ],
+   "toolUsePromptTokenCount": 12788,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 12788
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "PtYNa7SOBYGLzLEPxZSd2AE"
+ }
+}

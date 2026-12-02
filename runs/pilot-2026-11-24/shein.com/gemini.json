@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.shein.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: SHEIN USA: Women's Clothing, Women Fashion Sale\nProduct/Category Name: Women",
+ "finish": "STOP",
+ "cost_usd": 0.0001,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: SHEIN USA: Women's Clothing, Women Fashion Sale\nProduct/Category Name: Women",
+       "thoughtSignature": "EqkBCqYBAWkUfRMsJrKybwv59QoN3b9xy2hiNvgLLnacYe9Otnufx8jAm3m5YeGWmrs6FovKQbCgAibZGDYyGBMEo9PnX43w7F2SvghNFm2iMtplGokBsJWU3k4d+vDKScBn+VeWcyzqObunjAZTy+sh94l591Z8vwUCfq8r8D7mAgjYSZvdwGTi6cLoDD5HkTPLz2rY6o7sbCMhsWlU1Zf/UqyFKSeXPLd8KQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.shein.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 41,
+   "totalTokenCount": 869,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 766,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 766
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "n9EFa53fKNmtz7IPwYrYgQ4"
+ }
+}

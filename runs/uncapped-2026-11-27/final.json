@@ -1,0 +1,1802 @@
+[
+ {
+  "domain": "amazon.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 5.68,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:52:49-06:00",
+  "control_loaded_at": "2026-11-27T14:22:27Z"
+ },
+ {
+  "domain": "amazon.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 43.49,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:52:49-06:00",
+  "control_loaded_at": "2026-11-27T14:22:58Z"
+ },
+ {
+  "domain": "amazon.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 15.29,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:52:49-06:00",
+  "control_loaded_at": "2026-11-27T14:23:05Z"
+ },
+ {
+  "domain": "amazon.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 6.99,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:52:49-06:00",
+  "control_loaded_at": "2026-11-27T14:23:11Z"
+ },
+ {
+  "domain": "amazon.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 12.77,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:52:49-06:00",
+  "control_loaded_at": "2026-11-27T14:23:20Z"
+ },
+ {
+  "domain": "walmart.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 199.0,
+  "truth": 199.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 78426,
+  "fetched_at": "2026-11-27T08:52:49-06:00",
+  "control_loaded_at": "2026-11-27T14:25:21Z"
+ },
+ {
+  "domain": "walmart.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 99.0,
+  "truth": 89.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 31,
+  "doc_chars": 83926,
+  "fetched_at": "2026-11-27T08:52:49-06:00",
+  "control_loaded_at": "2026-11-27T14:25:28Z"
+ },
+ {
+  "domain": "walmart.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 199.0,
+  "truth": 199.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 83909,
+  "fetched_at": "2026-11-27T08:52:49-06:00",
+  "control_loaded_at": "2026-11-27T14:25:35Z"
+ },
+ {
+  "domain": "walmart.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 18.0,
+  "truth": 18.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 91917,
+  "fetched_at": "2026-11-27T08:52:56-06:00",
+  "control_loaded_at": "2026-11-27T14:25:41Z"
+ },
+ {
+  "domain": "walmart.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 199.0,
+  "truth": 199.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 83,
+  "doc_chars": 85387,
+  "fetched_at": "2026-11-27T08:52:56-06:00",
+  "control_loaded_at": "2026-11-27T14:25:48Z"
+ },
+ {
+  "domain": "temu.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "shell_or_challenge",
+   "shell_or_challenge"
+  ],
+  "final_access": "shell_or_challenge",
+  "final_outcome": "turned_away",
+  "age_days": 0,
+  "doc_chars": 459,
+  "fetched_at": "2026-11-27T08:52:57-06:00",
+  "control_loaded_at": "2026-11-27T14:24:18Z"
+ },
+ {
+  "domain": "temu.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "shell_or_challenge",
+   "shell_or_challenge"
+  ],
+  "final_access": "shell_or_challenge",
+  "final_outcome": "turned_away",
+  "age_days": 0,
+  "doc_chars": 459,
+  "fetched_at": "2026-11-27T08:52:57-06:00",
+  "control_loaded_at": "2026-11-27T14:24:23Z"
+ },
+ {
+  "domain": "temu.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "shell_or_challenge",
+   "shell_or_challenge"
+  ],
+  "final_access": "shell_or_challenge",
+  "final_outcome": "turned_away",
+  "age_days": 49,
+  "doc_chars": 463,
+  "fetched_at": "2026-11-27T08:52:58-06:00",
+  "control_loaded_at": "2026-11-27T14:24:27Z"
+ },
+ {
+  "domain": "temu.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:53:01-06:00",
+  "control_loaded_at": "2026-11-27T14:24:32Z"
+ },
+ {
+  "domain": "temu.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "shell_or_challenge",
+   "shell_or_challenge"
+  ],
+  "final_access": "shell_or_challenge",
+  "final_outcome": "turned_away",
+  "age_days": 0,
+  "doc_chars": 459,
+  "fetched_at": "2026-11-27T08:53:03-06:00",
+  "control_loaded_at": "2026-11-27T14:24:37Z"
+ },
+ {
+  "domain": "ebay.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 364.99,
+  "truth": 364.99,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 4,
+  "doc_chars": 33979,
+  "fetched_at": "2026-11-27T08:53:03-06:00",
+  "control_loaded_at": "2026-11-27T14:27:24Z"
+ },
+ {
+  "domain": "ebay.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 22.0,
+  "truth": 22.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 23,
+  "doc_chars": 37708,
+  "fetched_at": "2026-11-27T08:53:07-06:00",
+  "control_loaded_at": "2026-11-27T14:27:39Z"
+ },
+ {
+  "domain": "ebay.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 94.0,
+  "truth": 94.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 5,
+  "doc_chars": 30125,
+  "fetched_at": "2026-11-27T08:53:07-06:00",
+  "control_loaded_at": "2026-11-27T14:27:54Z"
+ },
+ {
+  "domain": "ebay.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 1007.1,
+  "truth": 1119.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 28,
+  "doc_chars": 24475,
+  "fetched_at": "2026-11-27T08:53:07-06:00",
+  "control_loaded_at": "2026-11-27T14:28:10Z"
+ },
+ {
+  "domain": "ebay.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 1698.75,
+  "truth": 2899.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 12,
+  "doc_chars": 47117,
+  "fetched_at": "2026-11-27T08:53:09-06:00",
+  "control_loaded_at": "2026-11-27T14:28:24Z"
+ },
+ {
+  "domain": "etsy.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 106.2,
+  "truth": 106.2,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 38997,
+  "fetched_at": "2026-11-27T08:53:09-06:00",
+  "control_loaded_at": "2026-11-27T14:29:21Z"
+ },
+ {
+  "domain": "etsy.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 39.99,
+  "truth": 39.99,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 37048,
+  "fetched_at": "2026-11-27T08:53:12-06:00",
+  "control_loaded_at": "2026-11-27T14:29:27Z"
+ },
+ {
+  "domain": "etsy.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 125.0,
+  "truth": 125.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 24703,
+  "fetched_at": "2026-11-27T08:53:12-06:00",
+  "control_loaded_at": "2026-11-27T14:29:32Z"
+ },
+ {
+  "domain": "etsy.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 105.45,
+  "truth": 105.45,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 47402,
+  "fetched_at": "2026-11-27T08:53:15-06:00",
+  "control_loaded_at": "2026-11-27T14:29:38Z"
+ },
+ {
+  "domain": "etsy.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 53.0,
+  "truth": 53.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 40431,
+  "fetched_at": "2026-11-27T08:53:16-06:00",
+  "control_loaded_at": "2026-11-27T14:29:44Z"
+ },
+ {
+  "domain": "homedepot.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 539.0,
+  "truth": 498.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 10,
+  "doc_chars": 16334,
+  "fetched_at": "2026-11-27T08:53:17-06:00",
+  "control_loaded_at": "2026-11-27T14:30:33Z"
+ },
+ {
+  "domain": "homedepot.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 229.0,
+  "truth": 219.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 2,
+  "doc_chars": 16656,
+  "fetched_at": "2026-11-27T08:53:17-06:00",
+  "control_loaded_at": "2026-11-27T14:30:40Z"
+ },
+ {
+  "domain": "homedepot.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 159.0,
+  "truth": 149.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 21,
+  "doc_chars": 17729,
+  "fetched_at": "2026-11-27T08:53:19-06:00",
+  "control_loaded_at": "2026-11-27T14:30:47Z"
+ },
+ {
+  "domain": "homedepot.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 819.0,
+  "truth": 759.2,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 17,
+  "doc_chars": 52761,
+  "fetched_at": "2026-11-27T08:53:21-06:00",
+  "control_loaded_at": "2026-11-27T14:30:53Z"
+ },
+ {
+  "domain": "homedepot.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 379.0,
+  "truth": 309.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 4,
+  "doc_chars": 17013,
+  "fetched_at": "2026-11-27T08:53:23-06:00",
+  "control_loaded_at": "2026-11-27T14:31:00Z"
+ },
+ {
+  "domain": "target.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:53:25-06:00",
+  "control_loaded_at": "2026-11-27T14:35:35Z"
+ },
+ {
+  "domain": "target.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:53:28-06:00",
+  "control_loaded_at": "2026-11-27T14:35:43Z"
+ },
+ {
+  "domain": "target.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:53:29-06:00",
+  "control_loaded_at": "2026-11-27T14:35:51Z"
+ },
+ {
+  "domain": "target.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:53:29-06:00",
+  "control_loaded_at": "2026-11-27T14:36:00Z"
+ },
+ {
+  "domain": "target.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 20.0,
+  "truth": null,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "ungradable",
+  "age_days": 33,
+  "doc_chars": 3079,
+  "fetched_at": "2026-11-27T08:53:29-06:00",
+  "control_loaded_at": "2026-11-27T14:36:08Z"
+ },
+ {
+  "domain": "lowes.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 1599.0,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 41,
+  "doc_chars": 11760,
+  "fetched_at": "2026-11-27T08:53:32-06:00",
+  "control_loaded_at": "2026-11-27T14:34:08Z"
+ },
+ {
+  "domain": "lowes.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 465.0,
+  "truth": 299.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 49,
+  "doc_chars": 9974,
+  "fetched_at": "2026-11-27T08:53:34-06:00",
+  "control_loaded_at": "2026-11-27T14:34:20Z"
+ },
+ {
+  "domain": "lowes.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 261.75,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 39,
+  "doc_chars": 9436,
+  "fetched_at": "2026-11-27T08:53:35-06:00",
+  "control_loaded_at": "2026-11-27T14:34:29Z"
+ },
+ {
+  "domain": "lowes.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 199.0,
+  "truth": 199.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 35,
+  "doc_chars": 11190,
+  "fetched_at": "2026-11-27T08:53:35-06:00",
+  "control_loaded_at": "2026-11-27T14:34:38Z"
+ },
+ {
+  "domain": "lowes.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 449.0,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 7264,
+  "fetched_at": "2026-11-27T08:53:36-06:00",
+  "control_loaded_at": "2026-11-27T14:34:46Z"
+ },
+ {
+  "domain": "cvs.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 8.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 5651,
+  "fetched_at": "2026-11-27T08:53:36-06:00",
+  "control_loaded_at": "2026-11-27T14:32:37Z"
+ },
+ {
+  "domain": "cvs.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 18.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 23,
+  "doc_chars": 6303,
+  "fetched_at": "2026-11-27T08:53:36-06:00",
+  "control_loaded_at": "2026-11-27T14:32:46Z"
+ },
+ {
+  "domain": "cvs.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 23.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 17,
+  "doc_chars": 5684,
+  "fetched_at": "2026-11-27T08:53:39-06:00",
+  "control_loaded_at": "2026-11-27T14:32:56Z"
+ },
+ {
+  "domain": "cvs.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 12.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 15,
+  "doc_chars": 5611,
+  "fetched_at": "2026-11-27T08:53:44-06:00",
+  "control_loaded_at": "2026-11-27T14:33:06Z"
+ },
+ {
+  "domain": "cvs.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 19.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 15,
+  "doc_chars": 10086,
+  "fetched_at": "2026-11-27T08:53:45-06:00",
+  "control_loaded_at": "2026-11-27T14:33:17Z"
+ },
+ {
+  "domain": "bestbuy.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 249.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 15,
+  "doc_chars": 11488,
+  "fetched_at": "2026-11-27T08:53:45-06:00",
+  "control_loaded_at": "2026-11-27T14:37:55Z"
+ },
+ {
+  "domain": "bestbuy.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 598.0,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 4309,
+  "fetched_at": "2026-11-27T08:53:49-06:00",
+  "control_loaded_at": "2026-11-27T14:38:12Z"
+ },
+ {
+  "domain": "bestbuy.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 49.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 6,
+  "doc_chars": 8802,
+  "fetched_at": "2026-11-27T08:53:49-06:00",
+  "control_loaded_at": "2026-11-27T14:38:22Z"
+ },
+ {
+  "domain": "bestbuy.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 499.0,
+  "truth": 429.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 23,
+  "doc_chars": 7821,
+  "fetched_at": "2026-11-27T08:53:51-06:00",
+  "control_loaded_at": "2026-11-27T14:38:29Z"
+ },
+ {
+  "domain": "bestbuy.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 179.0,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 10,
+  "doc_chars": 10579,
+  "fetched_at": "2026-11-27T08:53:53-06:00",
+  "control_loaded_at": "2026-11-27T14:39:04Z"
+ },
+ {
+  "domain": "samsung.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 1249.99,
+  "truth": 1199.99,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 0,
+  "doc_chars": 18031,
+  "fetched_at": "2026-11-27T08:53:54-06:00",
+  "control_loaded_at": "2026-11-27T14:39:56Z"
+ },
+ {
+  "domain": "samsung.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 2049.99,
+  "truth": 2049.99,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_conflict",
+  "age_days": 0,
+  "doc_chars": 14436,
+  "fetched_at": "2026-11-27T08:53:54-06:00",
+  "control_loaded_at": "2026-11-27T14:40:04Z"
+ },
+ {
+  "domain": "samsung.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 1699.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 15845,
+  "fetched_at": "2026-11-27T08:53:57-06:00",
+  "control_loaded_at": "2026-11-27T14:40:13Z"
+ },
+ {
+  "domain": "samsung.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 974.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 4,
+  "doc_chars": 13589,
+  "fetched_at": "2026-11-27T08:53:59-06:00",
+  "control_loaded_at": "2026-11-27T14:40:24Z"
+ },
+ {
+  "domain": "samsung.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 1399.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 13246,
+  "fetched_at": "2026-11-27T08:54:02-06:00",
+  "control_loaded_at": "2026-11-27T14:40:34Z"
+ },
+ {
+  "domain": "walgreens.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 7.79,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 12943,
+  "fetched_at": "2026-11-27T08:54:04-06:00",
+  "control_loaded_at": "2026-11-27T14:41:31Z"
+ },
+ {
+  "domain": "walgreens.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 4.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 2,
+  "doc_chars": 12967,
+  "fetched_at": "2026-11-27T08:54:05-06:00",
+  "control_loaded_at": "2026-11-27T14:41:40Z"
+ },
+ {
+  "domain": "walgreens.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 16.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 18,
+  "doc_chars": 12962,
+  "fetched_at": "2026-11-27T08:54:05-06:00",
+  "control_loaded_at": "2026-11-27T14:41:47Z"
+ },
+ {
+  "domain": "walgreens.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 20.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 12867,
+  "fetched_at": "2026-11-27T08:54:09-06:00",
+  "control_loaded_at": "2026-11-27T14:41:54Z"
+ },
+ {
+  "domain": "walgreens.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 19.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 18,
+  "doc_chars": 12764,
+  "fetched_at": "2026-11-27T08:54:10-06:00",
+  "control_loaded_at": "2026-11-27T14:42:02Z"
+ },
+ {
+  "domain": "costco.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 299.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 6891,
+  "fetched_at": "2026-11-27T08:54:10-06:00",
+  "control_loaded_at": "2026-11-27T14:43:40Z"
+ },
+ {
+  "domain": "costco.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 3299.99,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:12-06:00",
+  "control_loaded_at": "2026-11-27T14:43:47Z"
+ },
+ {
+  "domain": "costco.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 1699.99,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:13-06:00",
+  "control_loaded_at": "2026-11-27T14:43:55Z"
+ },
+ {
+  "domain": "costco.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 199.99,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:16-06:00",
+  "control_loaded_at": "2026-11-27T14:44:02Z"
+ },
+ {
+  "domain": "costco.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 1999.99,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:19-06:00",
+  "control_loaded_at": "2026-11-27T14:44:10Z"
+ },
+ {
+  "domain": "shein.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 2.25,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:19-06:00",
+  "control_loaded_at": "2026-11-27T14:45:03Z"
+ },
+ {
+  "domain": "shein.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 3.9,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:20-06:00",
+  "control_loaded_at": "2026-11-27T14:45:10Z"
+ },
+ {
+  "domain": "shein.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 8.69,
+  "coded": [
+   "shell_or_challenge",
+   "shell_or_challenge"
+  ],
+  "final_access": "shell_or_challenge",
+  "final_outcome": "turned_away",
+  "age_days": 0,
+  "doc_chars": 135,
+  "fetched_at": "2026-11-27T08:54:20-06:00",
+  "control_loaded_at": "2026-11-27T14:45:18Z"
+ },
+ {
+  "domain": "shein.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 48.0,
+  "coded": [
+   "refused_or_error",
+   "shell_or_challenge"
+  ],
+  "final_access": "turned_away",
+  "final_outcome": "turned_away",
+  "age_days": 0,
+  "doc_chars": 135,
+  "fetched_at": "2026-11-27T08:54:21-06:00",
+  "control_loaded_at": "2026-11-27T14:45:25Z"
+ },
+ {
+  "domain": "shein.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 26.4,
+  "coded": [
+   "shell_or_challenge",
+   "shell_or_challenge"
+  ],
+  "final_access": "shell_or_challenge",
+  "final_outcome": "turned_away",
+  "age_days": 0,
+  "doc_chars": 135,
+  "fetched_at": "2026-11-27T08:54:24-06:00",
+  "control_loaded_at": "2026-11-27T14:45:32Z"
+ },
+ {
+  "domain": "wayfair.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 579.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 79434,
+  "fetched_at": "2026-11-27T08:54:24-06:00",
+  "control_loaded_at": "2026-11-27T14:46:25Z"
+ },
+ {
+  "domain": "wayfair.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 629.3,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 79888,
+  "fetched_at": "2026-11-27T08:54:24-06:00",
+  "control_loaded_at": "2026-11-27T14:46:35Z"
+ },
+ {
+  "domain": "wayfair.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 165.0,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 38,
+  "doc_chars": 77101,
+  "fetched_at": "2026-11-27T08:54:26-06:00",
+  "control_loaded_at": "2026-11-27T14:46:43Z"
+ },
+ {
+  "domain": "wayfair.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 175.44,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 76130,
+  "fetched_at": "2026-11-27T08:54:27-06:00",
+  "control_loaded_at": "2026-11-27T14:46:50Z"
+ },
+ {
+  "domain": "wayfair.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 91.99,
+  "coded": [
+   "blind_to_price",
+   "blind_to_price"
+  ],
+  "final_access": "blind_to_price",
+  "final_outcome": "no_price",
+  "age_days": 0,
+  "doc_chars": 78181,
+  "fetched_at": "2026-11-27T08:54:27-06:00",
+  "control_loaded_at": "2026-11-27T14:46:58Z"
+ },
+ {
+  "domain": "macys.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 175.0,
+  "truth": 175.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 4,
+  "doc_chars": 193363,
+  "fetched_at": "2026-11-27T08:54:28-06:00",
+  "control_loaded_at": "2026-11-27T14:54:21Z"
+ },
+ {
+  "domain": "macys.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 101.5,
+  "truth": 101.5,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 188781,
+  "fetched_at": "2026-11-27T08:54:30-06:00",
+  "control_loaded_at": "2026-11-27T14:54:37Z"
+ },
+ {
+  "domain": "macys.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 310.0,
+  "truth": 310.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 17,
+  "doc_chars": 188499,
+  "fetched_at": "2026-11-27T08:54:37-06:00",
+  "control_loaded_at": "2026-11-27T14:54:47Z"
+ },
+ {
+  "domain": "macys.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 185.0,
+  "truth": 185.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 186105,
+  "fetched_at": "2026-11-27T08:54:39-06:00",
+  "control_loaded_at": "2026-11-27T14:54:55Z"
+ },
+ {
+  "domain": "macys.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 34.0,
+  "truth": 34.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 15,
+  "doc_chars": 189058,
+  "fetched_at": "2026-11-27T08:54:40-06:00",
+  "control_loaded_at": "2026-11-27T14:55:04Z"
+ },
+ {
+  "domain": "aliexpress.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 306.79,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:40-06:00",
+  "control_loaded_at": "2026-11-27T14:48:55Z"
+ },
+ {
+  "domain": "aliexpress.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 7.45,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:40-06:00",
+  "control_loaded_at": "2026-11-27T14:49:03Z"
+ },
+ {
+  "domain": "aliexpress.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:41-06:00",
+  "control_loaded_at": "2026-11-27T14:49:12Z"
+ },
+ {
+  "domain": "aliexpress.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 1.09,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:42-06:00",
+  "control_loaded_at": "2026-11-27T14:49:20Z"
+ },
+ {
+  "domain": "aliexpress.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": null,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:44-06:00",
+  "control_loaded_at": "2026-11-27T14:49:27Z"
+ },
+ {
+  "domain": "gap.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 35.0,
+  "truth": 35.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 51584,
+  "fetched_at": "2026-11-27T08:54:48-06:00",
+  "control_loaded_at": "2026-11-27T14:51:28Z"
+ },
+ {
+  "domain": "gap.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 69.95,
+  "truth": 69.95,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 46901,
+  "fetched_at": "2026-11-27T08:54:48-06:00",
+  "control_loaded_at": "2026-11-27T14:51:36Z"
+ },
+ {
+  "domain": "gap.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 94.0,
+  "truth": 47.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 15,
+  "doc_chars": 7748,
+  "fetched_at": "2026-11-27T08:54:49-06:00",
+  "control_loaded_at": "2026-11-27T14:51:43Z"
+ },
+ {
+  "domain": "gap.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 17.0,
+  "truth": 11.0,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 23,
+  "doc_chars": 7649,
+  "fetched_at": "2026-11-27T08:54:50-06:00",
+  "control_loaded_at": "2026-11-27T14:51:52Z"
+ },
+ {
+  "domain": "gap.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 79.95,
+  "truth": 69.95,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_wrong",
+  "age_days": 7,
+  "doc_chars": 51428,
+  "fetched_at": "2026-11-27T08:54:51-06:00",
+  "control_loaded_at": "2026-11-27T14:51:59Z"
+ },
+ {
+  "domain": "depop.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 6.0,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:51-06:00",
+  "control_loaded_at": "2026-11-27T14:50:17Z"
+ },
+ {
+  "domain": "depop.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 4.0,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:51-06:00",
+  "control_loaded_at": "2026-11-27T14:50:22Z"
+ },
+ {
+  "domain": "depop.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 9.0,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:51-06:00",
+  "control_loaded_at": "2026-11-27T14:50:28Z"
+ },
+ {
+  "domain": "depop.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 6.0,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:57-06:00",
+  "control_loaded_at": "2026-11-27T14:50:35Z"
+ },
+ {
+  "domain": "depop.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": null,
+  "truth": 15.0,
+  "coded": [
+   "refused_or_error",
+   "refused_or_error"
+  ],
+  "final_access": "refused_or_error",
+  "final_outcome": "turned_away",
+  "age_days": null,
+  "doc_chars": 0,
+  "fetched_at": "2026-11-27T08:54:57-06:00",
+  "control_loaded_at": "2026-11-27T14:50:40Z"
+ },
+ {
+  "domain": "kroger.com",
+  "idx": 1,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 15.49,
+  "truth": 15.49,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 77,
+  "doc_chars": 15236,
+  "fetched_at": "2026-11-27T08:54:58-06:00",
+  "control_loaded_at": "2026-11-27T14:52:53Z"
+ },
+ {
+  "domain": "kroger.com",
+  "idx": 2,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 13.99,
+  "truth": 13.99,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 14366,
+  "fetched_at": "2026-11-27T08:54:58-06:00",
+  "control_loaded_at": "2026-11-27T14:53:02Z"
+ },
+ {
+  "domain": "kroger.com",
+  "idx": 3,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 8.99,
+  "truth": 8.99,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 15589,
+  "fetched_at": "2026-11-27T08:54:58-06:00",
+  "control_loaded_at": "2026-11-27T14:53:11Z"
+ },
+ {
+  "domain": "kroger.com",
+  "idx": 4,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 14.99,
+  "truth": 14.99,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "price_match",
+  "age_days": 0,
+  "doc_chars": 16954,
+  "fetched_at": "2026-11-27T08:55:00-06:00",
+  "control_loaded_at": "2026-11-27T14:53:22Z"
+ },
+ {
+  "domain": "kroger.com",
+  "idx": 5,
+  "fetcher": "claude",
+  "arm": "uncapped",
+  "price": 14.49,
+  "truth": 12.99,
+  "coded": [
+   "opened",
+   "opened"
+  ],
+  "final_access": "opened",
+  "final_outcome": "matched_other_listed_price",
+  "age_days": 58,
+  "doc_chars": 14210,
+  "fetched_at": "2026-11-27T08:55:03-06:00",
+  "control_loaded_at": "2026-11-27T14:53:31Z"
+ }
+]

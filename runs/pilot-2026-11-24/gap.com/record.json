@@ -1,0 +1,102 @@
+{
+ "domain": "gap.com",
+ "url": "https://www.gap.com/",
+ "started": "2026-11-24T12:04:18-06:00",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "rules": {
+   "GPTBot": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "ChatGPT-User": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "OAI-SearchBot": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "PerplexityBot": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "Perplexity-User": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "ClaudeBot": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "Claude-User": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Claude-SearchBot": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Google-Extended": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Meta-ExternalAgent": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "Meta-ExternalFetcher": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Amazonbot": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "Applebot-Extended": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "*": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   }
+  }
+ },
+ "control": {
+  "status": 200,
+  "final_url": "https://www.gap.com/",
+  "bytes": 399968,
+  "error": null,
+  "title": "Gap Individual style for Women&#x27;s, Men&#x27;s, Baby &amp; Kids&#x27; Clothing",
+  "markers": [],
+  "ok": true
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "14309 chars, copy dated 2026-11-24 (0 days old)",
+   "answer": "I opened the page successfully.\n\n- **Title:** Gap Individual style for Women's, Men's, Baby & Kids' Clothing\n- **Product/category name:** Jeans",
+   "cost_usd": 0.06798
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "answer": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing\nProduct/Category: Sweaters",
+   "cost_usd": 0.00011
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "answer": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing.  \nProduct/category name: Women.",
+   "cost_usd": 0.01226
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Gap Individual style for Women's, Men's, Baby & Kids' Clothing — The Gap Gift Shop[1]",
+   "cost_usd": 0.00508
+  }
+ }
+}

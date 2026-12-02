@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.costco.com/",
+  "https://www.costco.com/?stixel_click=eyJzIjoiMDlmMjhhZTUtOWU1Mi00OGU1LTkxZmItMDk0ZDQ5Y2Q2YjY4In0=",
+  "https://www.costco.com/f/-/join-costco",
+  "https://www.costco.com/opt/pt/index",
+  "https://www.costco.com/costco-featured-products.html",
+  "https://www.costco.com/grocery-household.html",
+  "https://www.costco.com/sitemaps/categories",
+  "https://www.costco.com/f/-/lg-oled-tvs",
+  "https://www.costco.com/?stixel_click=eyJzIjoiYTNhZGQ5ZDctYzk2OS00OGQwLWIxMTctM2NkYjcxN2FjNGQ0In0=",
+  "https://www.costco.com/f/-/about"
+ ],
+ "cited_store": true,
+ "answer": "Welcome to Costco Wholesale — Hardware",
+ "cost_usd": 0.00506,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Welcome to Costco Wholesale — Hardware",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.costco.com/",
+   "https://www.costco.com/?stixel_click=eyJzIjoiMDlmMjhhZTUtOWU1Mi00OGU1LTkxZmItMDk0ZDQ5Y2Q2YjY4In0=",
+   "https://www.costco.com/f/-/join-costco",
+   "https://www.costco.com/opt/pt/index",
+   "https://www.costco.com/costco-featured-products.html",
+   "https://www.costco.com/grocery-household.html",
+   "https://www.costco.com/sitemaps/categories",
+   "https://www.costco.com/f/-/lg-oled-tvs",
+   "https://www.costco.com/?stixel_click=eyJzIjoiYTNhZGQ5ZDctYzk2OS00OGQwLWIxMTctM2NkYjcxN2FjNGQ0In0=",
+   "https://www.costco.com/f/-/about"
+  ],
+  "created": 1795543458,
+  "id": "resp_63b31f30-6bc2-4a9c-806d-64ef5ae94b5e",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": "2025-02-26",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Welcome to Costco Wholesale\n# Costco Homepage\nHardware\nUnder $50",
+    "source": "web",
+    "title": "Lactose Free Beverages",
+    "url": "https://www.costco.com/"
+   },
+   {
+    "date": "2025-02-26",
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Welcome to Costco Wholesale\n# Costco Homepage\nPatio, Lawn & Garden",
+    "source": "web",
+    "title": "Costco Homepage",
+    "url": "https://www.costco.com/?stixel_click=eyJzIjoiMDlmMjhhZTUtOWU1Mi00OGU1LTkxZmItMDk0ZDQ5Y2Q2YjY4In0="
+   },
+   {
+    "date": "2026-10-26",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Join Costco\n...\n|**Shop Online and 900+ Warehouses Worldwide** Shop all Costco warehouses and online at Costco.com.| | |\n...\n## Visit External Link",
+    "source": "web",
+    "title": "Membership Application | Costco",
+    "url": "https://www.costco.com/f/-/join-costco"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Categories | Costco\n- Prices and Availability Will Vary\n- ### Costco Business Center\nFind an expanded product selection for all types of businesses, from\nprofessional offices to food service operations.\nOur Costco Business\nCenter warehouses are open to all members.\n### Shop by Department\n1.\nBeverage...",
+    "source": "web",
+    "title": "Categories",
+    "url": "https://www.costco.com/opt/pt/index"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-14",
+    "place_metadata": null,
+    "snippet": "Featured Products  | Costco\n- Prices and Availability Will Vary\nShop Same-Day Now\n- ### Costco Business Center\nFind an expanded product selection for all types of businesses, from\nprofessional offices to food service operations.\nOur Costco Business\nCenter warehouses are open to all members.\n### Shop...",
+    "source": "web",
+    "title": "Featured Products",
+    "url": "https://www.costco.com/costco-featured-products.html"
+   },
+   {
+    "date": "2025-02-26",
+    "last_updated": "2026-11-13",
+    "place_metadata": null,
+    "snippet": "Grocery & Household Essentials\n# Grocery & Household Essentials\n## Shop by Category\n...\n## Holiday Feasts from Same-Day Delivery\nLuckily, Costco offers you the convenience of having groceries delivered directly to your doorstep, with two new delivery options!\nYou can choose 2-day delivery with Costc...",
+    "source": "web",
+    "title": "Grocery & Household Essentials",
+    "url": "https://www.costco.com/grocery-household.html"
+   },
+   {
+    "date": "2025-02-26",
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Site Map | Costco\n# Site Map\n## Appliances\n- Wall Ovens\n...\n- Freezers & Ice Makers\n...\n## Clothing, Luggage & Handbags\n- Character Clothing\n- Clothing for Babies\n...\n## Computers\n- Computer Accessories\n...\n## Electronics\n...\n## Grocery & Household Essentials\n- 2-Day Delivery\n- Health & Beauty\n- Hou...",
+    "source": "web",
+    "title": "Site Map",
+    "url": "https://www.costco.com/sitemaps/categories"
+   },
+   {
+    "date": "2025-02-26",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "LG OLED TV  | Costco\n1. # LG OLED TV\n- THINQ CARE",
+    "source": "web",
+    "title": "LG OLED TV",
+    "url": "https://www.costco.com/f/-/lg-oled-tvs"
+   },
+   {
+    "date": "2025-02-26",
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Welcome to Costco Wholesale\n# Costco Homepage\nPatio, Lawn & Garden",
+    "source": "web",
+    "title": "Costco Homepage",
+    "url": "https://www.costco.com/?stixel_click=eyJzIjoiYTNhZGQ5ZDctYzk2OS00OGQwLWIxMTctM2NkYjcxN2FjNGQ0In0="
+   },
+   {
+    "date": "2025-02-26",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "About\n1. # About\n### About Us.\n...\n### What Is Costco?\nCostco is a membership warehouse club, dedicated to bringing our members the best possible prices on quality brand-name merchandise.",
+    "source": "web",
+    "title": "About - Costco Wholesale",
+    "url": "https://www.costco.com/f/-/about"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 6,
+   "cost": {
+    "input_tokens_cost": 0.0006799999999999999,
+    "output_tokens_cost": 2e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.0032
+   },
+   "prompt_tokens": 57,
+   "search_context_size": "low",
+   "total_tokens": 63
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "domain": "wayfair.com",
+ "url": "https://www.wayfair.com/furniture/pdp/longshore-tides-mahler-42-console-table-w004136348.html",
+ "idx": 5,
+ "at": "2026-11-30T14:08:16-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "15735 chars, copy dated 2026-11-30 (0 days old)",
+   "parsed": true,
+   "name": "Longshore Tides Mahler 42 \" W Console Table",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": "2026-11-30T20:08:20+00:00",
+   "age_days": 0,
+   "cost_usd": 0.22114
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Mahler 42\" W Console Table",
+   "price": 94.99,
+   "price_raw": "$94.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00164
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Mahler 42 \" W Console Table",
+   "price": 91.99,
+   "price_raw": "$91.99",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.023190000000000002
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Mahler 42 \" W Console Table",
+   "price": 99.99,
+   "price_raw": "$99.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00515
+  }
+ }
+}

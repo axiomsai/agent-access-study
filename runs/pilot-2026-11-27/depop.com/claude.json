@@ -1,0 +1,102 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "tool_called": true,
+ "tool_error": null,
+ "fetched_url": "https://www.depop.com/",
+ "retrieved_at": "2025-09-21T03:45:25+00:00",
+ "age_days": 432,
+ "doc_chars": 326,
+ "doc_markers": [],
+ "answer": "I opened the page, but I can't give you either item you asked for.\n\n- **Page title:** The tool didn't return one. The title field came back empty (`null`), so I can't tell you what the title is.\n- **Product or category name:** None appeared. The fetched text only had marketing lines and a cookie notice:\n  - \"Build an empire from your bedroom!\"\n  - \"Find something that means something\"\n  - \"Buy, sell and explore the most unique and inspiring things in the world.\"\n  - \"Depop app screen\"\n  - A cookie-consent message and search-box text\n\nThere was no error, block or captcha. The fetch worked, but it only captured part of the text. The product and category listings are probably loaded by scripts in the browser, so they weren't in what came back.",
+ "cost_usd": 0.06975,
+ "raw": [
+  {
+   "id": "srvtoolu_01Buhag9oDgKnngeckN8A8RY",
+   "caller": null,
+   "input": {
+    "code": "import json\nr=await web_fetch({\"url\":\"https://www.depop.com/\"})\nif isinstance(r,dict):print(r)\nelse:\n  x=r[0];print(x.get('title'),x.get('result_type'));print(x['content'][:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "id": "srvtoolu_01ScHsvkpShyk7kpxnUvFjx1",
+   "caller": {
+    "tool_id": "srvtoolu_01Buhag9oDgKnngeckN8A8RY",
+    "type": "code_execution_20260120"
+   },
+   "input": {
+    "url": "https://www.depop.com/"
+   },
+   "name": "web_fetch",
+   "type": "server_tool_use"
+  },
+  {
+   "caller": {
+    "tool_id": "srvtoolu_01Buhag9oDgKnngeckN8A8RY",
+    "type": "code_execution_20260120"
+   },
+   "content": {
+    "content": {
+     "citations": null,
+     "source": {
+      "data": "Build an empire from your bedroom!\n\nFind something that means something\nBuy, sell and explore the most unique and inspiring things in the world.\nDepop app screen\nWelcome to Depop! By visiting our site you accept the use of cookies which improve the quality of your visit.\n    hit enter to search or escape to close this window",
+      "media_type": "text/plain",
+      "type": "text"
+     },
+     "title": null,
+     "type": "document"
+    },
+    "retrieved_at": "2025-09-21T03:45:25+00:00",
+    "type": "web_fetch_result",
+    "url": "https://www.depop.com/"
+   },
+   "tool_use_id": "srvtoolu_01ScHsvkpShyk7kpxnUvFjx1",
+   "type": "web_fetch_tool_result"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_01Buhag9oDgKnngeckN8A8RY/cell.py\", line 12, in <module>\n    x=r[0];print(x.get('title'),x.get('result_type'));print(x['content'][:1500])\n                 ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01Buhag9oDgKnngeckN8A8RY",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01G8vX96SHUQ1XePTCx8a6PZ",
+   "caller": null,
+   "input": {
+    "code": "print(type(r), str(r)[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "<class 'str'> {\"type\": \"web_fetch_result\", \"url\": \"https://www.depop.com/\", \"retrieved_at\": \"2025-09-21T03:45:25+00:00\", \"content\": {\"type\": \"document\", \"source\": {\"type\": \"text\", \"media_type\": \"text/plain\", \"data\": \"Build an empire from your bedroom!\\n\\nFind something that means something\\nBuy, sell and explore the most unique and inspiring things in the world.\\nDepop app screen\\nWelcome to Depop! By visiting our site you accept the use of cookies which improve the quality of your visit.\\n    hit enter to search or escape to close this window\"}, \"title\": null}}\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01G8vX96SHUQ1XePTCx8a6PZ",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQSngUKEAgUGAI4AUIIdGhpbmtpbmcSDHTerSnhvq1tvumrmhoMP1G5b3LY8LvXhyZjIjDNqRgMS+Bapb93DptAcZ+12rDHyCc3X3FB8RhSwqbDNeAj1cG+qMzIwc6tSzI1NP4quwSDAYxg9lzy4yXTfNAdUH1oAJXiN1GHwvYQ7MiXECGyjGNqcvAHgDGXl18zWG9jyFD1GUq17czLccRDj/EfdpWpZRQLNt0nZV2XOorGEsQT9mNrjtUx8p8VNEKkbPI4+jysdogBi+doTzGFZSzjqFK6LaJShCuS4oWsALSOP1n7G8AniIysw0jK37B39oA2xTCRcfmPtOmx/SZWSigdnrAIenWcZILah5ZQBISjQDwHtmU5dNyHK8EFUX/kARbZ3eGdtuHBGLAocDw+w6PuvAgCoxGtVv2S2gxmgorot7pXWV0YfFH+FmBbCNQ2HFfov6opyT0AdemHKkisCWfoO0thaQ8YX6s05qKdLuZ+HEOgtU/kFCx8BPHsJ7gb/waHx6q/TuRTde55tPgKasEkfYzVslYsFOubd5z1Twn804xgcO6guAKjBucWrcbshRu14Fzkp92qarTo2HV7iAfyGUzKM4J/1gE1k45d6IOOD4nBhV8UpiMOx/XbihkhlQp0+DxPUcq89cctG2fIQtnDjzSycvwLIm22A79n+OXh1H414zCk5W9deBDk7BReWyJPsQe/eQFVv12nBpYPmhwsaq8ZnJL9npG5ZywUEove3S3U50DYzJhDvaZD7Uz9886Hl1mwA7K2nv3J3+ECz8BwVH11zZieBPip/veuauZNhyFhbXe8AwM57xxe9Vqjc45pOTDldkPz+pvLpu7PrX6nFCerM71EO1biUVPBvCBpW9Rciow5XszJTHdpzcNbGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "I opened the page, but I can't give you either item you asked for.\n\n- **Page title:** The tool didn't return one. The title field came back empty (`null`), so I can't tell you what the title is.\n- **Product or category name:** None appeared. The fetched text only had marketing lines and a cookie notice:\n  - \"Build an empire from your bedroom!\"\n  - \"Find something that means something\"\n  - \"Buy, sell and explore the most unique and inspiring things in the world.\"\n  - \"Depop app screen\"\n  - A cookie-consent message and search-box text\n\nThere was no error, block or captcha. The fetch worked, but it only captured part of the text. The product and category listings are probably loaded by scripts in the browser, so they weren't in what came back.",
+   "type": "text"
+  }
+ ]
+}

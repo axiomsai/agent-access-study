@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-512gb-unlocked-sku-sm-s948uzvexaa/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Galaxy S26 Ultra | PRICE: $1,599.99 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00058,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Galaxy S26 Ultra | PRICE: $1,599.99 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3uSUeaw/XPYZnuMbI9vcrRNM1hFltakzhIs9bmVimWj3riECbc+Q+8F/8C34XtWceXqgSUP9Dl3Pug0WzuS0vzxLBIRvEe+K7+JLfNoN06o8ok1M6EK4Y2pQXCVXi/flukZiTi/x0XJTVwZ/h9Afd8B4IZgC72o7F21eftkt5Z2Fsn/HRIFBsRYlCM+ktA8hxNuTdkHBTpKbyfUj9/x7r4E3Q=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-512gb-unlocked-sku-sm-s948uzvexaa/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 131,
+   "candidatesTokenCount": 64,
+   "totalTokenCount": 5590,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 131
+    }
+   ],
+   "toolUsePromptTokenCount": 5395,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5395
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "4ZQJa97xO67Uz7IPy6z0sQ8"
+ }
+}

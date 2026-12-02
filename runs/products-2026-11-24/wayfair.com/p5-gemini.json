@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.wayfair.com/furniture/pdp/longshore-tides-mahler-42-console-table-w004136348.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Mahler 42 \" W Console Table | PRICE: $107.99 | STOCK: OUT OF STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00183,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Mahler 42 \" W Console Table | PRICE: $107.99 | STOCK: OUT OF STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRM/535jHNZ+e8qbu65nBb1MkK6iIZe+4FW5cTDknruufegGJmetc+/PwLsPfU62UN/FDrOB4+AbMVaGlGSYCroG6gFXZ92txVMX3isziKxHVaaNTW1rgY7ZLn5Lmy32CDANdQEe0XiFWLWvbwVN8WUKjyW6X+7ZFp65YakWvuwW4+5pqkV4YNYnyRc+ifdjZXOWpRd6pg2mRcfP6KjTnmJI6A=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.wayfair.com/furniture/pdp/longshore-tides-mahler-42-console-table-w004136348.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 149,
+   "candidatesTokenCount": 85,
+   "totalTokenCount": 18073,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 149
+    }
+   ],
+   "toolUsePromptTokenCount": 17839,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 17839
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "PdcFa67-J5ucz7IPgNii4Qk"
+ }
+}

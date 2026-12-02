@@ -1,0 +1,80 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.costco.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Welcome to Costco Wholesale\nProduct/Category: Appliances",
+ "finish": "STOP",
+ "cost_usd": 0.00037,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Welcome to Costco Wholesale\nProduct/Category: Appliances",
+       "thoughtSignature": "ErcBCrQBAVjVB3sBdbbTIALv3r9XU0eVoUIy2MKzQ6fUKSJTKjkehD+7RP51CoSa2OJbBLHcg0wV9BHC7wYFOYn5BR18rvDjl74d0D8nXti0SrVmiDRKO+rf3UCpyhATKI/CsnPX1vbsAkcIZ9lVi6IUxWCIyvM6I6E9jRPqFYmq83QEW/tobb1GLsSWZlM1dHroulFaoZ4iUBtMmSLPMbXLNkuvMi1j8XKt+ImD38qP7/T6mJBF61pz"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.costco.com/",
+        "title": "Welcome to Costco Wholesale"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "startIndex": 35,
+        "endIndex": 63,
+        "text": "Product/Category: Appliances"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.costco.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 37,
+   "totalTokenCount": 3624,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 3525,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3525
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "bdINa-H5M-fYkPIPzZLxgQQ"
+ }
+}

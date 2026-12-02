@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walmart.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Walmart\nProduct/Category: Electronics",
+ "finish": "STOP",
+ "cost_usd": 5e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Walmart\nProduct/Category: Electronics",
+       "thoughtSignature": "ErcBCrQBAVjVB3u74SsxfUV4P4sar8apm5s6AH12KBUnYicg7YoSHTjSMww0aElw9yqekK1jLhK0BATBMUEpdnVpHtkd33xeMnh0tyvZjNzs/lz9PTFt11pdXsJOPROxc1nFjs9UCGps/2lPtgbNBg679E3GyHBwUm5+5P4rsxhAdhyHf52hYfU48Hf/0/2Fpcez3MVg7AEYnSEGd2NB0MkatPPiIoyUn84X/EXIHeyZeQPsgLt0B03l"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walmart.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 29,
+   "totalTokenCount": 428,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 337,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 337
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "WNINa9q_Mqicur8PlP2K2Q4"
+ }
+}

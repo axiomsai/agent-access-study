@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.homedepot.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** The Home Depot\n**Category Name:** Appliances",
+ "finish": "STOP",
+ "cost_usd": 0.00044,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** The Home Depot\n**Category Name:** Appliances",
+       "thoughtSignature": "EqkBCqYBAVjVB3sjmJuCo7+/fSPuCmKd8grgBT92pOpwrKKQ36WHYtfPnCeNwJaCNmsN9vQbcwjLn+TnBLjrC2QQxpUriBZNvVkfcR1EzVSneq5AtB18fgmj5Ki5ErV47sr8utzrLgT6qhNKFzw3pxC6ZafDlk7keWbwT0QUkxaZID5Iu8NqDf8tN7N137+Pdt1ja/2er2M1OWSPnEEesMRtWDaK/4kN8bOaPQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.homedepot.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 64,
+   "candidatesTokenCount": 35,
+   "totalTokenCount": 4337,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 64
+    }
+   ],
+   "toolUsePromptTokenCount": 4238,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4238
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "UtINa6_2LcqMzLEPs6_Q4Ag"
+ }
+}

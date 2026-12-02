@@ -1,0 +1,60 @@
+{
+ "domain": "kroger.com",
+ "url": "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009422",
+ "idx": 1,
+ "at": "2026-11-27T08:45:24-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "17461 chars, copy dated 2026-11-27 (0 days old)",
+   "parsed": true,
+   "name": "Maxwell House Original Roast Ground Coffee, Canister",
+   "price": 15.49,
+   "price_raw": "$15.49",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": "2026-11-27T14:45:29+00:00",
+   "age_days": 0,
+   "cost_usd": 0.1075
+  },
+  "gemini": {
+   "verdict": "blocked",
+   "why": "URL_RETRIEVAL_STATUS_ERROR",
+   "parsed": true,
+   "name": "NONE",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: the reason (blocked)",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 8e-05
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Maxwell House Original Roast Ground Coffee, Canister",
+   "price": 14.99,
+   "price_raw": "$14.99",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01191
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Maxwell House Original Roast Ground Coffee, Canister",
+   "price": 15.49,
+   "price_raw": "$15.49",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00515
+  }
+ }
+}

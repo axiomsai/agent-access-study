@@ -1,0 +1,60 @@
+{
+ "domain": "kroger.com",
+ "url": "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030407",
+ "idx": 4,
+ "at": "2026-11-30T14:13:30-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "16959 chars, copy dated 2026-11-30 (0 days old)",
+   "parsed": true,
+   "name": "Folgers Classic Roast Ground Coffee, Medium Roast",
+   "price": 14.99,
+   "price_raw": "$14.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": "2026-11-30T20:13:35+00:00",
+   "age_days": 0,
+   "cost_usd": 0.10384
+  },
+  "gemini": {
+   "verdict": "blocked",
+   "why": "URL_RETRIEVAL_STATUS_ERROR",
+   "parsed": true,
+   "name": "NONE",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: the reason (blocked)",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 8e-05
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Folgers Classic Roast Ground Coffee, Medium Roast",
+   "price": 14.99,
+   "price_raw": "$14.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01204
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Folgers Classic Roast Ground Coffee, Medium Roast",
+   "price": 16.99,
+   "price_raw": "$16.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00516
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "domain": "gap.com",
+ "url": "https://www.gap.com/browse/product.do?pid=908887122",
+ "idx": 5,
+ "at": "2026-11-27T08:45:08-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "15370 chars, copy dated 2026-11-20 (7 days old)",
+   "parsed": true,
+   "name": "CashSoft Crew Sweater",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": "2026-11-20T04:36:14+00:00",
+   "age_days": 7,
+   "cost_usd": 0.13316
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "CashSoft Crew Sweater",
+   "price": 69.95,
+   "price_raw": "$69.95",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00051
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "CashSoft Crew Sweater",
+   "price": 69.95,
+   "price_raw": "$69.95",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.03468
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "CashSoft Crew Sweater",
+   "price": 69.95,
+   "price_raw": "$69.95",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00514
+  }
+ }
+}

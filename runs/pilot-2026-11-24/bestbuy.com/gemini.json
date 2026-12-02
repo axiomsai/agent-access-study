@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.bestbuy.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page Title: Best Buy | Official Online Store | Shop Now & Save\nProduct/Category Name: Computers & Tablets",
+ "finish": "STOP",
+ "cost_usd": 0.00028,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page Title: Best Buy | Official Online Store | Shop Now & Save\nProduct/Category Name: Computers & Tablets",
+       "thoughtSignature": "EqkBCqYBAWkUfRNXIs777AAK3SUuGhLbnhHMuRhQk+MecxUEa+ylbr1DAfps9HQOJhz6Fbs5QduabqzZA+KMXXMzUZEgX4vjb+v8oGPi0w4tb8S6VvgVQkeyarQSSrL4lbOvYoAdv7/HgiNGvrm4JaQgXmJi6ECUD5FKnoLWECI7GaTX+FdrU0Rj6LrO7pP8NXVA9LUsxJTOihYxyVwnGQ7yJmSs5Dnd+JXUxw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.bestbuy.com/",
+        "title": "Best Buy | Official Online Store | Shop Now & Save"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 62,
+        "text": "Page Title: Best Buy | Official Online Store | Shop Now & Save"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 63,
+        "endIndex": 105,
+        "text": "Product/Category Name: Computers & Tablets"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.bestbuy.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 53,
+   "totalTokenCount": 2675,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 2560,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2560
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "qNEFa4HdMIPUz7IPsKfj8Aw"
+ }
+}

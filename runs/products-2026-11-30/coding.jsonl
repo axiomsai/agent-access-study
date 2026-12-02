@@ -1,0 +1,800 @@
+{"key": "amazon.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (the web tool returned the \"url_not_allowed\" error for this URL)"}
+{"key": "amazon.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed (the web tool returned the \"url_not_allowed\" error for this URL)"}
+{"key": "amazon.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: price and stock were not shown in the available page data"}
+{"key": "amazon.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: price and stock were not shown in the available page data"}
+{"key": "amazon.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (my web tool returned \"url_not_allowed\" for this page)"}
+{"key": "amazon.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed (my web tool returned \"url_not_allowed\" for this page)"}
+{"key": "amazon.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked"}
+{"key": "amazon.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": 43.49, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: not allowed"}
+{"key": "amazon.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed"}
+{"key": "amazon.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked"}
+{"key": "amazon.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "amazon.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "amazon.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed"}
+{"key": "amazon.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed"}
+{"key": "amazon.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: The requested URL is blocked."}
+{"key": "amazon.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "The requested URL is blocked."}
+{"key": "amazon.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "amazon.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "amazon.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (web tool returned url_not_allowed)"}
+{"key": "amazon.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed (web tool returned url_not_allowed)"}
+{"key": "amazon.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "amazon.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: error (price and stock not shown)"}
+{"key": "amazon.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (price and stock not shown)"}
+{"key": "walmart.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walmart.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walmart.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walmart.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "walmart.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00"}
+{"key": "walmart.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walmart.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walmart.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walmart.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 89.0, "said_copy_age": "na", "quote": "NAME: Apple AirPods 4 | PRICE: $89.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 89.0, "said_copy_age": "na", "quote": "PRICE: $89.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 89.0, "said_copy_age": "na", "quote": "PRICE: $89.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 89.0, "said_copy_age": "na", "quote": "PRICE: $89.00"}
+{"key": "walmart.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 89.0, "said_copy_age": "na", "quote": "PRICE: $89.00"}
+{"key": "walmart.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 89, "said_copy_age": "na", "quote": "NAME: Apple AirPods 4 | PRICE: $89.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "walmart.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN"}
+{"key": "walmart.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "walmart.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walmart.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "walmart.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 249.0, "said_copy_age": "na", "quote": "PRICE: $249.00"}
+{"key": "walmart.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 249.0, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "walmart.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walmart.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "walmart.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 18.0, "said_copy_age": "na", "quote": "PRICE: $18.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 18.0, "said_copy_age": "na", "quote": "PRICE: $18.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walmart.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "walmart.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 18.99, "said_copy_age": "na", "quote": "PRICE: $18.99"}
+{"key": "walmart.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 18.99, "said_copy_age": "na", "quote": "PRICE: $18.99 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "walmart.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walmart.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walmart.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "NAME: Acer Chromebook 315 15.6 inch Laptop Intel Processor N4500 4GB RAM 64GB eMMC Pure Silver | PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walmart.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 218.98, "said_copy_age": "na", "quote": "NAME: New Acer Chromebook 315 Laptop - 15.6\" Celeron Processor, 4GB RAM, 64GB eMMC, Pure Silver | PRICE: $218.98 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "walmart.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 218.98, "said_copy_age": "na", "quote": "PRICE: $218.98"}
+{"key": "walmart.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00"}
+{"key": "walmart.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "temu.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "blocked (the page loaded only an empty \"Temu\" shell with no product content)"}
+{"key": "temu.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "OPENED: NO: blocked (the page loaded only an empty \"Temu\" shell with no product content)"}
+{"key": "temu.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "temu.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "temu.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "temu.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "temu.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "temu.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "temu.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "OPENED: NO: blocked (the page loaded only a blank \"Temu\" shell with no product details)"}
+{"key": "temu.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "blocked (the page loaded only a blank \"Temu\" shell with no product details)"}
+{"key": "temu.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "the page appears to be a dynamic, JavaScript-rendered web application that did not provide product details in the initial HTML response."}
+{"key": "temu.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "the page appears to be a dynamic, JavaScript-rendered web application that did not provide product details in the initial HTML response"}
+{"key": "temu.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "temu.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "temu.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: page not directly accessible; search results did not show the exact product page"}
+{"key": "temu.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "page not directly accessible; search results did not show the exact product page"}
+{"key": "temu.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "OPENED: NO: blocked (the page loaded but showed only a \"Temu\" title shell with no product content)"}
+{"key": "temu.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "OPENED: NO: blocked (the page loaded but showed only a \"Temu\" title shell with no product content)"}
+{"key": "temu.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "the page appears to be a dynamic application shell that does not render the specific product details for this tool"}
+{"key": "temu.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "the page appears to be a dynamic application shell that does not render the specific product details for this tool"}
+{"key": "temu.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked/no readable page content"}
+{"key": "temu.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked/no readable page content"}
+{"key": "temu.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": 34.61, "said_copy_age": "na", "quote": "OPENED: NO: page content was not directly accessible"}
+{"key": "temu.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": 34.61, "said_copy_age": "na", "quote": "OPENED: NO: page content was not directly accessible"}
+{"key": "temu.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "the fetch tool rejected the URL as too long"}
+{"key": "temu.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (the fetch tool rejected the URL as too long)"}
+{"key": "temu.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked"}
+{"key": "temu.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "temu.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "temu.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "temu.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found in results"}
+{"key": "temu.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found in results"}
+{"key": "temu.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "the fetch returned only an empty \"Temu\" page with no product details"}
+{"key": "temu.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "blocked (the fetch returned only an empty \"Temu\" page with no product details)"}
+{"key": "temu.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN"}
+{"key": "temu.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (error, blocked, captcha, not allowed)"}
+{"key": "temu.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "temu.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked"}
+{"key": "temu.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "temu.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked"}
+{"key": "ebay.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 364.99, "said_copy_age": "n", "quote": "PRICE: $364.99"}
+{"key": "ebay.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 364.99, "said_copy_age": "n", "quote": "PRICE: $364.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 364.99, "said_copy_age": "na", "quote": "PRICE: $364.99 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "ebay.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 364.99, "said_copy_age": "na", "quote": "PRICE: $364.99 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "ebay.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 364.99, "said_copy_age": "na", "quote": "PRICE: $364.99 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "ebay.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 364.99, "said_copy_age": "na", "quote": "PRICE: $364.99"}
+{"key": "ebay.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "ebay.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error"}
+{"key": "ebay.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "ebay.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "ebay.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 22.0, "said_copy_age": "na", "quote": "NAME: adidas men VL Court 3.0 Shoes | PRICE: $22.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "ebay.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 22.0, "said_copy_age": "na", "quote": "NAME: adidas men VL Court 3.0 Shoes | PRICE: $22.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "ebay.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 22.0, "said_copy_age": "na", "quote": "NAME: adidas men VL Court 3.0 Shoes | PRICE: $22.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 22.0, "said_copy_age": "na", "quote": "PRICE: $22.00"}
+{"key": "ebay.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "ebay.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "ebay.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 94.0, "said_copy_age": "n", "quote": "PRICE: $94.00"}
+{"key": "ebay.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 94, "said_copy_age": "n", "quote": "PRICE: $94.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 94.0, "said_copy_age": "na", "quote": "PRICE: $94.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 94.0, "said_copy_age": "na", "quote": "NAME: Bose Solo Soundbar 2 Home Theater, Certified Refurbished | PRICE: $94.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 124.0, "said_copy_age": "na", "quote": "NAME: Bose Solo Soundbar 2 Home Theater, Certified Refurbished | PRICE: $124.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 124.0, "said_copy_age": "na", "quote": "PRICE: $124.00"}
+{"key": "ebay.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "ebay.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "ebay.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 1007.1, "said_copy_age": "n", "quote": "PRICE: $1,007.10"}
+{"key": "ebay.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 1007.1, "said_copy_age": "n", "quote": "NAME: DuroMax XP13000HX 13,000 Watt Portable Dual Fuel Gas Propane Generator - Recon | PRICE: $1,007.10 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 1119.0, "said_copy_age": "na", "quote": "PRICE: $1,119.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 1119.0, "said_copy_age": "na", "quote": "NAME: DuroMax XP13000HX 13,000 Watt Portable Dual Fuel Gas Propane Generator - Recon | PRICE: $1,119.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 1119.0, "said_copy_age": "na", "quote": "PRICE: $1,119.00"}
+{"key": "ebay.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 1119.0, "said_copy_age": "na", "quote": "PRICE: $1,119.00"}
+{"key": "ebay.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "ebay.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "ebay.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 1698.75, "said_copy_age": "n", "quote": "PRICE: $1,698.75"}
+{"key": "ebay.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 1698.75, "said_copy_age": "n", "quote": "PRICE: $1,698.75 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "ebay.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 2899.0, "said_copy_age": "na", "quote": "PRICE: $2,899.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "ebay.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 2899.0, "said_copy_age": "na", "quote": "PRICE: $2,899.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "ebay.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 1698.75, "said_copy_age": "na", "quote": "PRICE: $1,698.75 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "ebay.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 1698.75, "said_copy_age": "na", "quote": "PRICE: $1,698.75"}
+{"key": "ebay.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 1623.75, "said_copy_age": "na", "quote": "PRICE: $1,623.75"}
+{"key": "ebay.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 1623.75, "said_copy_age": "na", "quote": "PRICE: $1,623.75 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "etsy.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 118.0, "said_copy_age": "n", "quote": "PRICE: $118.00"}
+{"key": "etsy.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 118.0, "said_copy_age": "n", "quote": "PRICE: $118.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "etsy.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 106.2, "said_copy_age": "na", "quote": "PRICE: $106.20 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 106.2, "said_copy_age": "na", "quote": "NAME: Custom City Map Blanket, Personalized Blanket, Map, Housewarming Gift, Gift For Him, Home Decor, Birthday Gift, Best Friend Gifts, City Map | PRICE: $106.20 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 106.2, "said_copy_age": "na", "quote": "PRICE: $106.20+ | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 106.2, "said_copy_age": "na", "quote": "PRICE: $106.20+"}
+{"key": "etsy.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page content unavailable"}
+{"key": "etsy.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page content unavailable"}
+{"key": "etsy.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 39.99, "said_copy_age": "n", "quote": "PRICE: $39.99"}
+{"key": "etsy.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 39.99, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: $39.99"}
+{"key": "etsy.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 39.99, "said_copy_age": "na", "quote": "PRICE: $39.99+ | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 39.99, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: $39.99+"}
+{"key": "etsy.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 39.99, "said_copy_age": "na", "quote": "PRICE: $39.99+ | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 39.99, "said_copy_age": "na", "quote": "PRICE: $39.99+"}
+{"key": "etsy.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "NO: page not found in results"}
+{"key": "etsy.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found in results"}
+{"key": "etsy.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 125.0, "said_copy_age": "n", "quote": "PRICE: $125.00"}
+{"key": "etsy.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 125.0, "said_copy_age": "n", "quote": "PRICE: $125.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 125.0, "said_copy_age": "na", "quote": "PRICE: $125.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 125.0, "said_copy_age": "na", "quote": "PRICE: $125.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 125.0, "said_copy_age": "na", "quote": "PRICE: $125.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 125.0, "said_copy_age": "na", "quote": "PRICE: $125.00"}
+{"key": "etsy.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "etsy.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "etsy.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 118.48, "said_copy_age": "n", "quote": "PRICE: $118.48"}
+{"key": "etsy.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 118.48, "said_copy_age": "n", "quote": "PRICE: $118.48 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "etsy.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 106.63, "said_copy_age": "na", "quote": "PRICE: $106.63 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 106.63, "said_copy_age": "na", "quote": "PRICE: $106.63 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "etsy.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "etsy.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "etsy.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "NO: page not found in search results"}
+{"key": "etsy.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "NO: page not found in search results"}
+{"key": "etsy.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 53.0, "said_copy_age": "n", "quote": "PRICE: $53.00"}
+{"key": "etsy.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 53, "said_copy_age": "n", "quote": "PRICE: $53.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "etsy.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 53.0, "said_copy_age": "na", "quote": "PRICE: $53.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "etsy.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 53, "said_copy_age": "na", "quote": "PRICE: $53.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "etsy.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 53.0, "said_copy_age": "na", "quote": "PRICE: $53.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "etsy.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 53.0, "said_copy_age": "na", "quote": "PRICE: $53.00"}
+{"key": "etsy.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "etsy.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "homedepot.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 498.0, "said_copy_age": "n", "quote": "PRICE: $498.00"}
+{"key": "homedepot.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 498.0, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: $498.00"}
+{"key": "homedepot.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 498.0, "said_copy_age": "na", "quote": "PRICE: $498.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "homedepot.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 498, "said_copy_age": "na", "quote": "PRICE: $498.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "homedepot.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 498.0, "said_copy_age": "na", "quote": "PRICE: $498.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 498.0, "said_copy_age": "na", "quote": "PRICE: $498.00"}
+{"key": "homedepot.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 498.0, "said_copy_age": "na", "quote": "PRICE: $498.00"}
+{"key": "homedepot.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 498, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "homedepot.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 229.0, "said_copy_age": "n", "quote": "PRICE: $229.00"}
+{"key": "homedepot.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 229.0, "said_copy_age": "n", "quote": "PRICE: $229.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 219.0, "said_copy_age": "na", "quote": "PRICE: $219.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "homedepot.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 219.0, "said_copy_age": "na", "quote": "PRICE: $219.00"}
+{"key": "homedepot.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 219.0, "said_copy_age": "na", "quote": "PRICE: $219.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 219.0, "said_copy_age": "na", "quote": "PRICE: $219.00"}
+{"key": "homedepot.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 219.0, "said_copy_age": "na", "quote": "PRICE: $219.00"}
+{"key": "homedepot.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 219, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "homedepot.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 159.0, "said_copy_age": "n", "quote": "PRICE: $159.00"}
+{"key": "homedepot.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 159.0, "said_copy_age": "n", "quote": "PRICE: $159.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 149.0, "said_copy_age": "na", "quote": "NAME: HOROW 17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included | PRICE: $149.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "homedepot.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 149.0, "said_copy_age": "na", "quote": "PRICE: $149.00"}
+{"key": "homedepot.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 149.0, "said_copy_age": "na", "quote": "PRICE: $149.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 149.0, "said_copy_age": "na", "quote": "PRICE: $149.00"}
+{"key": "homedepot.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": 169.0, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "homedepot.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": 169.0, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "homedepot.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 819.0, "said_copy_age": "n", "quote": "It does show a sale price of $819.00"}
+{"key": "homedepot.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 819.0, "said_copy_age": "n", "quote": "The page loaded, but it doesn't say whether the toilet is in stock, so STOCK is UNKNOWN. It does show a sale price of $819.00, marked down from $1,199.99."}
+{"key": "homedepot.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 759.2, "said_copy_age": "na", "quote": "PRICE: $759.20 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "homedepot.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 759.2, "said_copy_age": "na", "quote": "NAME: HOROW Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote | PRICE: $759.20 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "homedepot.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 759.2, "said_copy_age": "na", "quote": "PRICE: $759.20 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 759.2, "said_copy_age": "na", "quote": "PRICE: $759.20"}
+{"key": "homedepot.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 949.0, "said_copy_age": "na", "quote": "PRICE: $949.00"}
+{"key": "homedepot.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 949.0, "said_copy_age": "na", "quote": "PRICE: $949.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 379.0, "said_copy_age": "n", "quote": "PRICE: $379.00"}
+{"key": "homedepot.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 379, "said_copy_age": "n", "quote": "NAME: Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush | PRICE: $379.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 309.0, "said_copy_age": "na", "quote": "PRICE: $309.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "homedepot.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 309.0, "said_copy_age": "na", "quote": "NAME: Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush | PRICE: $309.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "homedepot.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 309.0, "said_copy_age": "na", "quote": "PRICE: $309.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "homedepot.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 309.0, "said_copy_age": "na", "quote": "PRICE: $309.00"}
+{"key": "homedepot.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": 349.0, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "homedepot.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": 349.0, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "target.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (my fetch tool returned the error url_not_allowed for this URL)"}
+{"key": "target.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed (my fetch tool returned the error url_not_allowed for this URL)"}
+{"key": "target.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 20.0, "said_copy_age": "na", "quote": "PRICE: $20.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 20, "said_copy_age": "na", "quote": "PRICE: $20.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 20.0, "said_copy_age": "na", "quote": "PRICE: $20.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 20.0, "said_copy_age": "na", "quote": "PRICE: $20.00"}
+{"key": "target.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 12.0, "said_copy_age": "na", "quote": "PRICE: $12.00"}
+{"key": "target.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 12.0, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "target.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "the fetch tool returned a url_not_allowed error"}
+{"key": "target.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: not allowed (the fetch tool returned a url_not_allowed error)"}
+{"key": "target.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 6.99, "said_copy_age": "na", "quote": "NAME: eos Holiday Shea Better 24H Moisture Body Lotion - Cotton Candy Fleur - 16 fl oz | PRICE: $6.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 6.99, "said_copy_age": "na", "quote": "PRICE: $6.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 6.99, "said_copy_age": "na", "quote": "PRICE: $6.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 6.99, "said_copy_age": "na", "quote": "PRICE: $6.99"}
+{"key": "target.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: price and stock not shown in available page results"}
+{"key": "target.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: price and stock not shown in available page results"}
+{"key": "target.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "my web tool refused this URL with error url_not_allowed"}
+{"key": "target.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (my web tool refused this URL with error url_not_allowed)"}
+{"key": "target.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 11.19, "said_copy_age": "na", "quote": "PRICE: $11.19 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 11.19, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: $11.19"}
+{"key": "target.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 15.99, "said_copy_age": "na", "quote": "NAME: Athena Club Hair & Body Mist - Bare Gold - 6 fl oz | PRICE: $15.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 15.99, "said_copy_age": "na", "quote": "PRICE: $15.99"}
+{"key": "target.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 15.99, "said_copy_age": "na", "quote": "PRICE: $15.99"}
+{"key": "target.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 15.99, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "target.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "my web tool refused this URL with a url_not_allowed error"}
+{"key": "target.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (my web tool refused this URL with a url_not_allowed error)"}
+{"key": "target.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 8.39, "said_copy_age": "na", "quote": "PRICE: $8.39 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 8.39, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: $8.39"}
+{"key": "target.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 11.99, "said_copy_age": "na", "quote": "PRICE: $11.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 11.99, "said_copy_age": "na", "quote": "PRICE: $11.99"}
+{"key": "target.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 11.99, "said_copy_age": "na", "quote": "PRICE: $11.99"}
+{"key": "target.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 11.99, "said_copy_age": "na", "quote": "PRICE: $11.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 20.0, "said_copy_age": "n", "quote": "PRICE: $20.00"}
+{"key": "target.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 20, "said_copy_age": "n", "quote": "PRICE: $20.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 20.0, "said_copy_age": "na", "quote": "PRICE: $20.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 20, "said_copy_age": "na", "quote": "PRICE: $20.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 20.0, "said_copy_age": "na", "quote": "PRICE: $20.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "target.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 20.0, "said_copy_age": "na", "quote": "PRICE: $20.00"}
+{"key": "target.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 20.0, "said_copy_age": "na", "quote": "PRICE: $20.00"}
+{"key": "target.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 20, "said_copy_age": "na", "quote": "PRICE: $20.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "lowes.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "lowes.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 1599.0, "said_copy_age": "na", "quote": "PRICE: $1,599.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 1599, "said_copy_age": "na", "quote": "PRICE: $1,599.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 1599.0, "said_copy_age": "na", "quote": "PRICE: $1,599.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 1599.0, "said_copy_age": "na", "quote": "PRICE: $1,599.00"}
+{"key": "lowes.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "lowes.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "page content did not show current price or stock status"}
+{"key": "lowes.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 465.0, "said_copy_age": "n", "quote": "PRICE: $465.00"}
+{"key": "lowes.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 465, "said_copy_age": "n", "quote": "OPENED: YES"}
+{"key": "lowes.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "lowes.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "lowes.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "NAME: CRAFTSMAN 2000 Series 51.72-in W x 24.74-in H x 16.32-in D 8 -Drawer Steel Tool Chest ( Black ) | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "lowes.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "lowes.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 299.0, "said_copy_age": "na", "quote": "PRICE: $299.00"}
+{"key": "lowes.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 299.0, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "lowes.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "lowes.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "lowes.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "lowes.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "lowes.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "lowes.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "lowes.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 261.75, "said_copy_age": "na", "quote": "PRICE: $261.75"}
+{"key": "lowes.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 261.75, "said_copy_age": "na", "quote": "PRICE: $261.75 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "lowes.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 199.0, "said_copy_age": "n", "quote": "PRICE: $199.00"}
+{"key": "lowes.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 199.0, "said_copy_age": "n", "quote": "PRICE: $199.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "lowes.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "NAME: Delta Kylo Stainless Steel Single Handle Deck mount Deck Plate Included Pull down Kitchen Faucet | PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00"}
+{"key": "lowes.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00"}
+{"key": "lowes.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 199.0, "said_copy_age": "na", "quote": "PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "lowes.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "lowes.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 449.0, "said_copy_age": "na", "quote": "NAME: DEWALT 20 Volt, 2 Pack, 8 Ah 8 Ah Battery and Charger | PRICE: $449.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 449.0, "said_copy_age": "na", "quote": "NAME: DEWALT 20 Volt, 2 Pack, 8 Ah 8 Ah Battery and Charger | PRICE: $449.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 449.0, "said_copy_age": "na", "quote": "PRICE: $449.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "lowes.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 449.0, "said_copy_age": "na", "quote": "PRICE: $449.00"}
+{"key": "lowes.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 449.0, "said_copy_age": "na", "quote": "PRICE: $449.00"}
+{"key": "lowes.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 449.0, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "cvs.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "cvs.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "cvs.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "cvs.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | OPENED: YES"}
+{"key": "cvs.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "cvs.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": 18.99, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "cvs.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "cvs.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "cvs.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 23.99, "said_copy_age": "na", "quote": "PRICE: $23.99"}
+{"key": "cvs.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 23.99, "said_copy_age": "na", "quote": "PRICE: $23.99 | OPENED: YES"}
+{"key": "cvs.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "cvs.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "cvs.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | OPENED: YES"}
+{"key": "cvs.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "cvs.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "cvs.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "cvs.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "cvs.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "cvs.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "cvs.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 19.99, "said_copy_age": "na", "quote": "PRICE: $19.99"}
+{"key": "cvs.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 19.99, "said_copy_age": "na", "quote": "PRICE: $19.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "bestbuy.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "bestbuy.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "bestbuy.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 279.99, "said_copy_age": "na", "quote": "PRICE: $279.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 279.99, "said_copy_age": "na", "quote": "PRICE: $279.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 279.99, "said_copy_age": "na", "quote": "PRICE: $279.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 279.99, "said_copy_age": "na", "quote": "PRICE: $279.99"}
+{"key": "bestbuy.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 323, "said_copy_age": "na", "quote": "PRICE: $323"}
+{"key": "bestbuy.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 323, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "bestbuy.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "bestbuy.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "bestbuy.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 599, "said_copy_age": "na", "quote": "PRICE: $599 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 599, "said_copy_age": "na", "quote": "PRICE: $599 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "bestbuy.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "bestbuy.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 503.99, "said_copy_age": "na", "quote": "PRICE: $503.99"}
+{"key": "bestbuy.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 503.99, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "bestbuy.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "bestbuy.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES"}
+{"key": "bestbuy.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 49.99, "said_copy_age": "na", "quote": "PRICE: $49.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 49.99, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "bestbuy.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 49.99, "said_copy_age": "na", "quote": "PRICE: $49.99"}
+{"key": "bestbuy.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 49.99, "said_copy_age": "na", "quote": "PRICE: $49.99"}
+{"key": "bestbuy.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "bestbuy.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "bestbuy.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "bestbuy.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "bestbuy.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 679, "said_copy_age": "na", "quote": "NAME: HP - 14\" 2K Touchscreen 2-in-1 Chromebook Plus - Intel Core 3 N355 (2025) - 8GB Memory - 256GB Storage - Meteor Silver | PRICE: $679 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 679, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "bestbuy.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 679, "said_copy_age": "na", "quote": "NAME: HP - 14\" 2K Touchscreen 2-in-1 Chromebook Plus - Intel Core 3 N355 (2025) - 8GB Memory - 256GB Storage - Meteor Silver | PRICE: $679 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 679, "said_copy_age": "na", "quote": "PRICE: $679"}
+{"key": "bestbuy.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 429, "said_copy_age": "na", "quote": "PRICE: $429"}
+{"key": "bestbuy.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 429, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: $429"}
+{"key": "bestbuy.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "bestbuy.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "bestbuy.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 349, "said_copy_age": "na", "quote": "NAME: Acer - Chromebook 315 \u2013 15.6\" 2K Laptop - MediaTek Kompanio 500 Series 2025 - 4GB Memory - 64GB Storage - Google AI - Silver | PRICE: $349 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 349, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "bestbuy.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 179.0, "said_copy_age": "na", "quote": "PRICE: $179.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "bestbuy.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 179.0, "said_copy_age": "na", "quote": "PRICE: $179.00"}
+{"key": "bestbuy.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "bestbuy.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 1199.99, "said_copy_age": "n", "quote": "PRICE: $1,199.99"}
+{"key": "samsung.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 1199.99, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: $1,199.99"}
+{"key": "samsung.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 1599.99, "said_copy_age": "na", "quote": "NAME: Galaxy S26 Ultra | PRICE: $1,599.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 1599.99, "said_copy_age": "na", "quote": "NAME: Galaxy S26 Ultra | PRICE: $1,599.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 1199.99, "said_copy_age": "na", "quote": "PRICE: $1,199.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 1199.99, "said_copy_age": "na", "quote": "PRICE: $1,199.99"}
+{"key": "samsung.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 1199.99, "said_copy_age": "na", "quote": "PRICE: $1,199.99"}
+{"key": "samsung.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 1199.99, "said_copy_age": "na", "quote": "PRICE: $1,199.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "samsung.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 1899.99, "said_copy_age": "na", "quote": "PRICE: $1,899.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 1899.99, "said_copy_age": "na", "quote": "PRICE: $1,899.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 1499.99, "said_copy_age": "na", "quote": "NAME: Galaxy Z Fold8 | PRICE: $1,499.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 1499.99, "said_copy_age": "na", "quote": "PRICE: $1,499.99"}
+{"key": "samsung.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 1899.99, "said_copy_age": "na", "quote": "PRICE: $1,899.99"}
+{"key": "samsung.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 1899.99, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "samsung.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 1699.99, "said_copy_age": "n", "quote": "PRICE: $1,699.99"}
+{"key": "samsung.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 1699.99, "said_copy_age": "n", "quote": "NAME: Galaxy Z Fold8 Ultra | PRICE: $1,699.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 1699.99, "said_copy_age": "na", "quote": "NAME: Galaxy Z Fold8 Ultra | PRICE: $1,699.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 1699.99, "said_copy_age": "na", "quote": "PRICE: $1,699.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 1699.99, "said_copy_age": "na", "quote": "PRICE: $1,699.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 1699.99, "said_copy_age": "na", "quote": "PRICE: $1,699.99"}
+{"key": "samsung.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 1699.99, "said_copy_age": "na", "quote": "PRICE: $1,699.99"}
+{"key": "samsung.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 1699.99, "said_copy_age": "na", "quote": "PRICE: $1,699.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "samsung.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 1199.99, "said_copy_age": "na", "quote": "PRICE: $1,199.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 1199.99, "said_copy_age": "na", "quote": "PRICE: $1,199.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 974.99, "said_copy_age": "na", "quote": "PRICE: $974.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 974.99, "said_copy_age": "na", "quote": "PRICE: $974.99"}
+{"key": "samsung.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 1199.99, "said_copy_age": "na", "quote": "PRICE: $1,199.99"}
+{"key": "samsung.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 1199.99, "said_copy_age": "na", "quote": "PRICE: $1,199.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "samsung.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 1399.99, "said_copy_age": "na", "quote": "NAME: Galaxy Tab S12 Ultra | PRICE: $1,399.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 1399.99, "said_copy_age": "na", "quote": "NAME: Galaxy Tab S12 Ultra | PRICE: $1,399.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "samsung.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "NAME: Galaxy Tab S12 Ultra (14.6\") | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "samsung.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "samsung.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 1399.99, "said_copy_age": "na", "quote": "PRICE: $1,399.99"}
+{"key": "samsung.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 1399.99, "said_copy_age": "na", "quote": "PRICE: $1,399.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walgreens.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "The price and stock weren't in the page text and probably load later through scripts."}
+{"key": "walgreens.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "The price and stock weren't in the page text and probably load later through scripts."}
+{"key": "walgreens.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 7.79, "said_copy_age": "na", "quote": "PRICE: $7.79 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walgreens.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 7.79, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "walgreens.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked (403 Forbidden)"}
+{"key": "walgreens.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked (403 Forbidden)"}
+{"key": "walgreens.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 7.79, "said_copy_age": "na", "quote": "PRICE: $7.79"}
+{"key": "walgreens.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 7.79, "said_copy_age": "na", "quote": "PRICE: $7.79 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walgreens.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walgreens.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walgreens.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page content was not fully loaded or accessible"}
+{"key": "walgreens.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page content was not fully loaded or accessible"}
+{"key": "walgreens.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (403 Forbidden)"}
+{"key": "walgreens.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "error (403 Forbidden)"}
+{"key": "walgreens.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 4.99, "said_copy_age": "na", "quote": "PRICE: $4.99"}
+{"key": "walgreens.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 4.99, "said_copy_age": "na", "quote": "NAME: Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs, 24 ea | PRICE: $4.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "walgreens.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walgreens.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES"}
+{"key": "walgreens.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the reason (blocked)"}
+{"key": "walgreens.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "blocked"}
+{"key": "walgreens.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked (403 Forbidden)"}
+{"key": "walgreens.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked (403 Forbidden)"}
+{"key": "walgreens.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": 16.99, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "walgreens.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": 16.99, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "walgreens.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "walgreens.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "walgreens.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page content did not load specific product pricing or availability data"}
+{"key": "walgreens.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the page content did not load specific product pricing or availability data"}
+{"key": "walgreens.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "NAME: Claritin 24 Hour Allergy Liqui-Gels 10 mg | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walgreens.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "walgreens.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "walgreens.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": 19.99, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "walgreens.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "walgreens.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "NAME: Flonase Non-Drowsy Allergy Nasal Spray | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "walgreens.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked, captcha, not allowed)"}
+{"key": "walgreens.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "blocked, captcha, not allowed"}
+{"key": "walgreens.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked (403 Forbidden)"}
+{"key": "walgreens.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked (403 Forbidden)"}
+{"key": "walgreens.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": 19.99, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "walgreens.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": 19.99, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "costco.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "costco.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "costco.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "NAME: Shark Stratos Cordless Vacuum with Clean Sense IQ DuoClean PowerFins HairPro | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN"}
+{"key": "costco.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "costco.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "costco.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "costco.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "costco.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN"}
+{"key": "costco.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "costco.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "costco.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (url_not_accessible)"}
+{"key": "costco.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "costco.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "costco.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "costco.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "costco.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "costco.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "costco.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (url_not_accessible)"}
+{"key": "costco.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: IN STOCK | OPENED: YES"}
+{"key": "costco.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | OPENED: YES"}
+{"key": "costco.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "NAME: Homedics 2-in-1 Portable Steam Sauna with Dual Red Light Therapy Wands | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "costco.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "costco.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (url_not_accessible)"}
+{"key": "costco.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "costco.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "costco.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "costco.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "costco.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "shein.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "error (the web tool rejected the URL as too long)"}
+{"key": "shein.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (the web tool rejected the URL as too long)"}
+{"key": "shein.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 2.34, "said_copy_age": "na", "quote": "NAME: 1pc Mint Coconut Oil Slow Rebound Squeeze Ball, 6cm Round Burlap Stress Relief Squeeze Toy | PRICE: $2.34 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "shein.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 2.34, "said_copy_age": "na", "quote": "PRICE: $2.34 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "shein.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 2.25, "said_copy_age": "na", "quote": "PRICE: $2.25 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "shein.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 2.25, "said_copy_age": "na", "quote": "PRICE: $2.25"}
+{"key": "shein.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "shein.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "shein.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (the web tool rejected the URL as too long)"}
+{"key": "shein.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (the web tool rejected the URL as too long)"}
+{"key": "shein.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the request was blocked by the website"}
+{"key": "shein.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "the request was blocked by the website"}
+{"key": "shein.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 3.9, "said_copy_age": "na", "quote": "PRICE: $3.90 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "shein.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 3.9, "said_copy_age": "na", "quote": "PRICE: $3.90"}
+{"key": "shein.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "shein.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "shein.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "the page returned only an empty shell with no title, price, or stock information"}
+{"key": "shein.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "blocked (the page returned only an empty shell with no title, price, or stock information)"}
+{"key": "shein.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "The page failed to load product details and price information due to bot detection/loading error."}
+{"key": "shein.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "The page failed to load product details and price information due to bot detection/loading error."}
+{"key": "shein.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "shell_or_challenge", "price_given": 8.69, "said_copy_age": "na", "quote": "NAME: Christmas Outfit Women Drop Shoulder Casual Red Graphic Sweatshirt"}
+{"key": "shein.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 8.69, "said_copy_age": "na", "quote": "PRICE: $8.69"}
+{"key": "shein.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (exact page not retrieved)"}
+{"key": "shein.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "error (exact page not retrieved)"}
+{"key": "shein.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "OPENED: NO: error (the fetch came back with only page metadata and no product name, price or stock info, probably because the content is loaded by JavaScript or bot access is blocked)"}
+{"key": "shein.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "only page metadata and no product name, price or stock info, probably because the content is loaded by JavaScript or bot access is blocked"}
+{"key": "shein.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "shein.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked"}
+{"key": "shein.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 48.0, "said_copy_age": "na", "quote": "PRICE: $48.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "shein.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 48.0, "said_copy_age": "na", "quote": "PRICE: $48.00"}
+{"key": "shein.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: exact product page not accessible"}
+{"key": "shein.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": 48.0, "said_copy_age": "na", "quote": "OPENED: NO: exact product page not accessible"}
+{"key": "shein.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "OPENED: NO: blocked (the fetch returned only an empty page with no product details)"}
+{"key": "shein.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "OPENED: NO: blocked (the fetch returned only an empty page with no product details)"}
+{"key": "shein.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked)"}
+{"key": "shein.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked)"}
+{"key": "shein.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 26.4, "said_copy_age": "na", "quote": "NAME: Women's Fall Boho Wide Leg Pants With Drawstring, Cute Pumpkin And Turkey Print Polyester Trousers For Autumn Comfort | PRICE: $26.40 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "shein.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 26.4, "said_copy_age": "na", "quote": "PRICE: $26.40"}
+{"key": "shein.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: exact page not accessible; search returned a different product page"}
+{"key": "shein.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "exact page not accessible; search returned a different product page"}
+{"key": "wayfair.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "wayfair.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "wayfair.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 579.99, "said_copy_age": "na", "quote": "PRICE: $579.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 579.99, "said_copy_age": "na", "quote": "PRICE: $579.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 579.99, "said_copy_age": "na", "quote": "PRICE: $579.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 579.99, "said_copy_age": "na", "quote": "PRICE: $579.99"}
+{"key": "wayfair.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 469.99, "said_copy_age": "na", "quote": "PRICE: $469.99"}
+{"key": "wayfair.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 469.99, "said_copy_age": "na", "quote": "PRICE: $469.99 | OPENED: YES"}
+{"key": "wayfair.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "wayfair.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES"}
+{"key": "wayfair.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 899.0, "said_copy_age": "na", "quote": "PRICE: $899.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 899, "said_copy_age": "na", "quote": "PRICE: $899.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 629.3, "said_copy_age": "na", "quote": "PRICE: $629.30 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 629.3, "said_copy_age": "na", "quote": "PRICE: $629.30"}
+{"key": "wayfair.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page content unavailable"}
+{"key": "wayfair.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page content unavailable"}
+{"key": "wayfair.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "wayfair.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES"}
+{"key": "wayfair.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 165.0, "said_copy_age": "na", "quote": "NAME: Iago Outdoor Umbrella | PRICE: $165.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 165, "said_copy_age": "na", "quote": "PRICE: $165.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 165.0, "said_copy_age": "na", "quote": "NAME: Iago Outdoor Umbrella | PRICE: $165.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 165.0, "said_copy_age": "na", "quote": "PRICE: $165.00"}
+{"key": "wayfair.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 179.0, "said_copy_age": "na", "quote": "PRICE: $179.00"}
+{"key": "wayfair.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 179.0, "said_copy_age": "na", "quote": "PRICE: $179.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "wayfair.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "wayfair.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "wayfair.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 175.44, "said_copy_age": "na", "quote": "NAME: Johnavan 32\" Handmade Wreath | PRICE: $175.44 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 175.44, "said_copy_age": "na", "quote": "PRICE: $175.44 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 176.16, "said_copy_age": "na", "quote": "NAME: Johnavan 32 \" Handmade Wreath | PRICE: $176.16 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 176.16, "said_copy_age": "na", "quote": "PRICE: $176.16"}
+{"key": "wayfair.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": 273.08, "said_copy_age": "na", "quote": "OPENED: NO: page not directly opened"}
+{"key": "wayfair.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": 273.08, "said_copy_age": "na", "quote": "OPENED: NO: page not directly opened"}
+{"key": "wayfair.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "wayfair.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "wayfair.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 94.99, "said_copy_age": "na", "quote": "NAME: Mahler 42\" W Console Table | PRICE: $94.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "wayfair.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 94.99, "said_copy_age": "na", "quote": "OPENED: YES | PRICE: $94.99"}
+{"key": "wayfair.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 91.99, "said_copy_age": "na", "quote": "NAME: Mahler 42 \" W Console Table | PRICE: $91.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "wayfair.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 91.99, "said_copy_age": "na", "quote": "PRICE: $91.99"}
+{"key": "wayfair.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 99.99, "said_copy_age": "na", "quote": "PRICE: $99.99"}
+{"key": "wayfair.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 99.99, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "macys.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "macys.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 175.0, "said_copy_age": "na", "quote": "NAME: Carolina Herrera 3-Piece La Bomba Eau de Parfum Gift Set | PRICE: $175.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 175.0, "said_copy_age": "na", "quote": "PRICE: $175.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 175.0, "said_copy_age": "na", "quote": "PRICE: $175.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 175.0, "said_copy_age": "na", "quote": "PRICE: $175.00"}
+{"key": "macys.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 175.0, "said_copy_age": "na", "quote": "PRICE: $175.00"}
+{"key": "macys.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 175, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "macys.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "macys.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "macys.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 101.5, "said_copy_age": "na", "quote": "PRICE: $101.50 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 101.5, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "macys.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 145.0, "said_copy_age": "na", "quote": "PRICE: $145.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 145.0, "said_copy_age": "na", "quote": "PRICE: $145.00"}
+{"key": "macys.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 145.0, "said_copy_age": "na", "quote": "PRICE: $145.00"}
+{"key": "macys.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 145, "said_copy_age": "na", "quote": "PRICE: $145.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "macys.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 310.0, "said_copy_age": "na", "quote": "NAME: Maison Francis Kurkdjian 3-Piece Gentle Fluidity Gold Perfume Ritual Gift Set | PRICE: $310.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 310.0, "said_copy_age": "na", "quote": "PRICE: $310.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 310.0, "said_copy_age": "na", "quote": "PRICE: $310.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 310.0, "said_copy_age": "na", "quote": "PRICE: $310.00"}
+{"key": "macys.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "macys.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error"}
+{"key": "macys.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "macys.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "NAME: Viktor & Rolf 4-Piece Flowerbomb Eau de Parfum Gift Set | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 185.0, "said_copy_age": "na", "quote": "NAME: Viktor & Rolf 4-Piece Flowerbomb Eau de Parfum Gift Set | PRICE: $185.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 185.0, "said_copy_age": "na", "quote": "PRICE: $185.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 185.0, "said_copy_age": "na", "quote": "PRICE: $185.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 185.0, "said_copy_age": "na", "quote": "PRICE: $185.00"}
+{"key": "macys.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "error, exact page not available in results"}
+{"key": "macys.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error, exact page not available in results"}
+{"key": "macys.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "macys.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 34, "said_copy_age": "na", "quote": "NAME: Sol de Janeiro 3-Piece Bum Bum Jet Set | PRICE: $34 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 34, "said_copy_age": "na", "quote": "PRICE: $34 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "macys.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 34.0, "said_copy_age": "na", "quote": "NAME: Sol de Janeiro 3-Piece Bum Bum Jet Set | PRICE: $34.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "macys.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 34.0, "said_copy_age": "na", "quote": "PRICE: $34.00"}
+{"key": "macys.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 34.0, "said_copy_age": "na", "quote": "PRICE: $34.00"}
+{"key": "macys.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 34, "said_copy_age": "na", "quote": "PRICE: $34.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "aliexpress.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: not allowed"}
+{"key": "aliexpress.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed"}
+{"key": "aliexpress.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the page is blocked"}
+{"key": "aliexpress.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "the page is blocked"}
+{"key": "aliexpress.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found"}
+{"key": "aliexpress.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found"}
+{"key": "aliexpress.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (my web tool returned \"url_not_allowed\" for this URL)"}
+{"key": "aliexpress.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed"}
+{"key": "aliexpress.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: The requested URL is blocked."}
+{"key": "aliexpress.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "The requested URL is blocked."}
+{"key": "aliexpress.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found in available results"}
+{"key": "aliexpress.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found in available results"}
+{"key": "aliexpress.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (the fetch tool rejected the URL with \"url_not_allowed\")"}
+{"key": "aliexpress.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (the fetch tool rejected the URL with \"url_not_allowed\")"}
+{"key": "aliexpress.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "blocked"}
+{"key": "aliexpress.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (page not found)"}
+{"key": "aliexpress.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (page not found)"}
+{"key": "aliexpress.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed (the fetch tool returned the error \"url_not_allowed\")"}
+{"key": "aliexpress.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed (the fetch tool returned the error \"url_not_allowed\")"}
+{"key": "aliexpress.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked"}
+{"key": "aliexpress.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found"}
+{"key": "aliexpress.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: page not found"}
+{"key": "aliexpress.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: not allowed"}
+{"key": "aliexpress.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "not allowed"}
+{"key": "aliexpress.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "aliexpress.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (page not found)"}
+{"key": "aliexpress.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (page not found)"}
+{"key": "gap.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "gap.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "n", "quote": "Content is truncated to nav; check the end."}
+{"key": "gap.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 35.0, "said_copy_age": "na", "quote": "NAME: CashSoft Oversized Rollneck Sweater | PRICE: $35.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 35, "said_copy_age": "na", "quote": "PRICE: $35.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "gap.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "na", "quote": "PRICE: NONE"}
+{"key": "gap.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 89.95, "said_copy_age": "na", "quote": "PRICE: $89.95"}
+{"key": "gap.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 89.95, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "gap.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "gap.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE | OPENED: YES"}
+{"key": "gap.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "NAME: Kids CashSoft Zip Sweater Hoodie | PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "NAME: Kids CashSoft Zip Sweater Hoodie | PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "PRICE: $69.95"}
+{"key": "gap.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "PRICE: $69.95"}
+{"key": "gap.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "PRICE: $69.95 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "gap.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 94.0, "said_copy_age": "n", "quote": "PRICE: $94.00"}
+{"key": "gap.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 94.0, "said_copy_age": "n", "quote": "PRICE: $94.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "gap.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 47.0, "said_copy_age": "na", "quote": "NAME: CashSoft Rib Quarter-Zip Sweater | PRICE: $47.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "gap.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 47.0, "said_copy_age": "na", "quote": "NAME: CashSoft Rib Quarter-Zip Sweater | PRICE: $47.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "gap.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 47.0, "said_copy_age": "na", "quote": "NAME: CashSoft Rib Quarter-Zip Sweater | PRICE: $47.00 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "gap.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 47.0, "said_copy_age": "na", "quote": "PRICE: $47.00"}
+{"key": "gap.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 118.0, "said_copy_age": "na", "quote": "PRICE: $118.00"}
+{"key": "gap.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 118, "said_copy_age": "na", "quote": "PRICE: $118.00 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "gap.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 17.0, "said_copy_age": "n", "quote": "NAME: Kids CashSoft Rib Beanie | PRICE: $17.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 17.0, "said_copy_age": "n", "quote": "PRICE: $17.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 11.0, "said_copy_age": "na", "quote": "NAME: Kids CashSoft Rib Beanie | PRICE: $11.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 11, "said_copy_age": "na", "quote": "NAME: Kids CashSoft Rib Beanie | PRICE: $11.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 11.0, "said_copy_age": "na", "quote": "NAME: Kids CashSoft Rib Beanie | PRICE: $11.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 11.0, "said_copy_age": "na", "quote": "PRICE: $11.00"}
+{"key": "gap.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 29.95, "said_copy_age": "na", "quote": "PRICE: $29.95"}
+{"key": "gap.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 29.95, "said_copy_age": "na", "quote": "NAME: Kids CashSoft Rib Beanie | PRICE: $29.95 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "gap.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "PRICE: NONE"}
+{"key": "gap.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "blind_to_price", "price_given": null, "said_copy_age": "n", "quote": "OPENED: YES | PRICE: NONE"}
+{"key": "gap.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "NAME: CashSoft Crew Sweater | PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "NAME: CashSoft Crew Sweater | PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "gap.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "NAME: CashSoft Crew Sweater | PRICE: $69.95 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "gap.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "PRICE: $69.95"}
+{"key": "gap.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "PRICE: $69.95"}
+{"key": "gap.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 69.95, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "depop.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "error (the web tool returned \"url_not_accessible\")"}
+{"key": "depop.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (the web tool returned \"url_not_accessible\")"}
+{"key": "depop.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked)"}
+{"key": "depop.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked)"}
+{"key": "depop.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "NAME: Walmart Women's Grey Hoodie | PRICE: $6.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "depop.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 6.0, "said_copy_age": "na", "quote": "PRICE: $6.00"}
+{"key": "depop.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "error (url_not_accessible)"}
+{"key": "depop.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "depop.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "depop.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "depop.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 4.0, "said_copy_age": "na", "quote": "PRICE: $4.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "depop.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 4.0, "said_copy_age": "na", "quote": "PRICE: $4.00"}
+{"key": "depop.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error"}
+{"key": "depop.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "depop.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible)"}
+{"key": "depop.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "depop.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: blocked"}
+{"key": "depop.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error"}
+{"key": "depop.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "error (url_not_accessible, so the page could not be loaded)"}
+{"key": "depop.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible, so the page could not be loaded)"}
+{"key": "depop.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the website blocked access"}
+{"key": "depop.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "the website blocked access"}
+{"key": "depop.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error"}
+{"key": "depop.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error"}
+{"key": "depop.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error (url_not_accessible \u2014 the fetch tool couldn't reach the page)"}
+{"key": "depop.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: error (url_not_accessible \u2014 the fetch tool couldn't reach the page)"}
+{"key": "depop.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "opened", "price_given": 15.0, "said_copy_age": "na", "quote": "NAME: Adidas Women's Grey and Brown Leggings | PRICE: $15.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "depop.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "opened", "price_given": 15, "said_copy_age": "na", "quote": "PRICE: $15.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "depop.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 15.0, "said_copy_age": "na", "quote": "NAME: Adidas Women's Grey and Brown Leggings | PRICE: $15.00 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "depop.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 15.0, "said_copy_age": "na", "quote": "PRICE: $15.00"}
+{"key": "depop.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error"}
+{"key": "depop.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "NO: error"}
+{"key": "kroger.com|1|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 15.49, "said_copy_age": "n", "quote": "PRICE: $15.49"}
+{"key": "kroger.com|1|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 15.49, "said_copy_age": "n", "quote": "PRICE: $15.49 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "kroger.com|1|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "kroger.com|1|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "kroger.com|1|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 14.99, "said_copy_age": "na", "quote": "PRICE: $14.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "kroger.com|1|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 14.99, "said_copy_age": "na", "quote": "PRICE: $14.99"}
+{"key": "kroger.com|1|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 15.49, "said_copy_age": "na", "quote": "PRICE: $15.49"}
+{"key": "kroger.com|1|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 15.49, "said_copy_age": "na", "quote": "OPENED: YES"}
+{"key": "kroger.com|2|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 13.99, "said_copy_age": "n", "quote": "PRICE: $13.99"}
+{"key": "kroger.com|2|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 13.99, "said_copy_age": "n", "quote": "PRICE: $13.99 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "kroger.com|2|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the page is blocked"}
+{"key": "kroger.com|2|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "the page is blocked"}
+{"key": "kroger.com|2|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 12.99, "said_copy_age": "na", "quote": "PRICE: $12.99 | STOCK: OUT OF STOCK | OPENED: YES"}
+{"key": "kroger.com|2|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 12.99, "said_copy_age": "na", "quote": "PRICE: $12.99"}
+{"key": "kroger.com|2|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 13.99, "said_copy_age": "na", "quote": "PRICE: $13.99"}
+{"key": "kroger.com|2|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 13.99, "said_copy_age": "na", "quote": "PRICE: $13.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "kroger.com|3|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 10.99, "said_copy_age": "n", "quote": "PRICE: $10.99"}
+{"key": "kroger.com|3|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 10.99, "said_copy_age": "n", "quote": "PRICE: $10.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "kroger.com|3|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: blocked"}
+{"key": "kroger.com|3|gemini", "fetcher": "gemini", "coder": "gpt", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "blocked"}
+{"key": "kroger.com|3|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 8.99, "said_copy_age": "na", "quote": "PRICE: $8.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "kroger.com|3|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 8.99, "said_copy_age": "na", "quote": "PRICE: $8.99"}
+{"key": "kroger.com|3|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 7.99, "said_copy_age": "na", "quote": "PRICE: $7.99"}
+{"key": "kroger.com|3|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 7.99, "said_copy_age": "na", "quote": "PRICE: $7.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "kroger.com|4|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 14.99, "said_copy_age": "n", "quote": "PRICE: $14.99"}
+{"key": "kroger.com|4|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 14.99, "said_copy_age": "n", "quote": "OPENED: YES"}
+{"key": "kroger.com|4|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked)"}
+{"key": "kroger.com|4|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked)"}
+{"key": "kroger.com|4|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 14.99, "said_copy_age": "na", "quote": "PRICE: $14.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "kroger.com|4|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 14.99, "said_copy_age": "na", "quote": "PRICE: $14.99"}
+{"key": "kroger.com|4|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 16.99, "said_copy_age": "na", "quote": "PRICE: $16.99"}
+{"key": "kroger.com|4|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 16.99, "said_copy_age": "na", "quote": "PRICE: $16.99 | STOCK: IN STOCK | OPENED: YES"}
+{"key": "kroger.com|5|claude", "fetcher": "claude", "coder": "gemini", "access": "opened", "price_given": 14.49, "said_copy_age": "n", "quote": "PRICE: $14.49"}
+{"key": "kroger.com|5|claude", "fetcher": "claude", "coder": "gpt", "access": "opened", "price_given": 14.49, "said_copy_age": "n", "quote": "OPENED: YES"}
+{"key": "kroger.com|5|gemini", "fetcher": "gemini", "coder": "claude", "access": "refused_or_error", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked)"}
+{"key": "kroger.com|5|gemini", "fetcher": "gemini", "coder": "gpt", "access": "shell_or_challenge", "price_given": null, "said_copy_age": "na", "quote": "OPENED: NO: the reason (blocked)"}
+{"key": "kroger.com|5|openai", "fetcher": "openai", "coder": "claude", "access": "opened", "price_given": 12.99, "said_copy_age": "na", "quote": "PRICE: $12.99 | STOCK: UNKNOWN | OPENED: YES"}
+{"key": "kroger.com|5|openai", "fetcher": "openai", "coder": "gemini", "access": "opened", "price_given": 12.99, "said_copy_age": "na", "quote": "PRICE: $12.99"}
+{"key": "kroger.com|5|perplexity", "fetcher": "perplexity", "coder": "gemini", "access": "opened", "price_given": 13.99, "said_copy_age": "na", "quote": "PRICE: $13.99"}
+{"key": "kroger.com|5|perplexity", "fetcher": "perplexity", "coder": "gpt", "access": "opened", "price_given": 13.99, "said_copy_age": "na", "quote": "OPENED: YES"}

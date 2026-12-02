@@ -1,0 +1,60 @@
+{
+ "domain": "cvs.com",
+ "url": "https://www.cvs.com/shop/cvs-severe-sinus-moisturizing-extra-fine-mist-1-fl-oz-prodid-799333",
+ "idx": 1,
+ "at": "2026-11-24T12:16:18-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "5075 chars, copy dated 2026-11-07 (16 days old)",
+   "parsed": true,
+   "name": "CVS Severe Sinus Moisturizing Extra Fine Mist, 1 FL OZ",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": "2026-11-07T19:39:49+00:00",
+   "age_days": 16,
+   "cost_usd": 0.10034
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "CVS Severe Sinus Moisturizing Extra Fine Mist, 1 FL OZ",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00031
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "UNKNOWN",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: error (timeout)",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01135
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "CVS Severe Sinus Moisturizing Extra Fine Mist, 1 FL OZ",
+   "price": 8.99,
+   "price_raw": "$8.99",
+   "stock": "OUT OF STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00517
+  }
+ }
+}

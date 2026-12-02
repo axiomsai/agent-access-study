@@ -1,0 +1,60 @@
+{
+ "domain": "samsung.com",
+ "url": "https://www.samsung.com/us/smartphones/galaxy-z-fold8/buy/",
+ "idx": 2,
+ "at": "2026-11-27T08:33:53-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "14436 chars, copy dated 2026-11-27 (0 days old)",
+   "parsed": true,
+   "name": "Galaxy Z Fold8",
+   "price": 2049.99,
+   "price_raw": "$2,049.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": "2026-11-27T12:41:14+00:00",
+   "age_days": 0,
+   "cost_usd": 0.14163
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Galaxy Z Fold8",
+   "price": 1899.99,
+   "price_raw": "$1,899.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00117
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Buy the Unlocked Galaxy Z Fold8 1TB in Lavender",
+   "price": 2049.99,
+   "price_raw": "$2,049.99",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01232
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Galaxy Z Fold8",
+   "price": 1899.99,
+   "price_raw": "$1,899.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00514
+  }
+ }
+}

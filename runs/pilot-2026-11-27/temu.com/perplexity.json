@@ -1,0 +1,121 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.temu.com/az-en",
+  "https://www.temu.com/c.html",
+  "https://www.temu.com/sitemap.html",
+  "https://www.temu.com/about-temu.html",
+  "https://www.temu.com/about_temu_home.html",
+  "https://www.temu.com/coupons.html",
+  "https://www.temu.com/support/c3/report-something-suspicious-on-temu-f-208-s-1841.html"
+ ],
+ "cited_store": true,
+ "answer": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More — Clothing",
+ "cost_usd": 0.00507,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More — Clothing",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.temu.com/az-en",
+   "https://www.temu.com/c.html",
+   "https://www.temu.com/sitemap.html",
+   "https://www.temu.com/about-temu.html",
+   "https://www.temu.com/about_temu_home.html",
+   "https://www.temu.com/coupons.html",
+   "https://www.temu.com/support/c3/report-something-suspicious-on-temu-f-208-s-1841.html"
+  ],
+  "created": 1795789036,
+  "id": "resp_4fb26c04-1bfd-44d3-926d-49519c76fa86",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": null,
+    "last_updated": "2026-09-26",
+    "place_metadata": null,
+    "snippet": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\n...\n# Temu homepage\nWhy choose Temu?",
+    "source": "web",
+    "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More",
+    "url": "https://www.temu.com/az-en"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Temu | Shop All Categories - Free Returns Within 90 Days\n...\n## Toys & Games\n### Puppets & Puppet Theaters\n### Electronic Toys\n### Other Toys & Games",
+    "source": "web",
+    "title": "Temu | Shop All Categories - Free Returns Within 90 Days",
+    "url": "https://www.temu.com/c.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-04",
+    "place_metadata": null,
+    "snippet": "Temu | Sitemap\nFree shipping\n...\nCategories\n# Sitemap\n## Categories\n### Appliances\n### Arts, Crafts & Sewing\n### Automotive\n### Baby & Maternity\n### Bags & Luggage\n### Beachwear\n...\n### Books & Media\n### Business, Industry & Science\n3D Printers & Accessories\n### Cell Phones & Accessories\n### Electro...",
+    "source": "web",
+    "title": "Sitemap",
+    "url": "https://www.temu.com/sitemap.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-25",
+    "place_metadata": null,
+    "snippet": "Temu | About Temu\n...\n1. About Temu\n# What is Temu?\nTemu is an e-commerce company that connects consumers with millions of merchandise partners, manufacturers and brands with the mission to empower them to live a better life.",
+    "source": "web",
+    "title": "About Temu",
+    "url": "https://www.temu.com/about-temu.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "# Temu Triples Brand Coverage in Proactive IP Enforcement Push\n## Temu Support Center\nIf you are a shopper with questions about Temu, please visit Temu Support Center.",
+    "source": "web",
+    "title": "About Temu",
+    "url": "https://www.temu.com/about_temu_home.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-26",
+    "place_metadata": null,
+    "snippet": "### Women's Sleepwear\n### Women's Panties\n### Women's Stockings & Hosiery\n### Women's Lingerie Accessories\n...\n## Home & Kitchen\n### Rugs & Mats\n### Home Decor Products\n...\n## Women's Shoes\n...\n### Baby One-Pieces\n...\nFor inquiries and dispute resolution, please contact: Customer Service.",
+    "source": "web",
+    "title": "Temu Coupons - Promo Codes and DEALS",
+    "url": "https://www.temu.com/coupons.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2025-11-03",
+    "place_metadata": null,
+    "snippet": "# Report Something Suspicious on Temu\nReport\n...\n### Is this helpful for you?\nIf you encounter any suspicious activity or concerns about your privacy or security on Temu, please report it to us immediately.\n1. Identifying and Reporting Fake Temu Ads, Posts, or Accounts\n...\nReporting Procedure for Fa...",
+    "source": "web",
+    "title": "Temu United Kingdom Customer Service - Support Center & FAQ",
+    "url": "https://www.temu.com/support/c3/report-something-suspicious-on-temu-f-208-s-1841.html"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 17,
+   "cost": {
+    "input_tokens_cost": 0.00056,
+    "output_tokens_cost": 5e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00311
+   },
+   "prompt_tokens": 57,
+   "search_context_size": "low",
+   "total_tokens": 74
+  }
+ }
+}

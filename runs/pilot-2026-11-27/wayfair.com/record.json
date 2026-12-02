@@ -1,0 +1,107 @@
+{
+ "domain": "wayfair.com",
+ "url": "https://www.wayfair.com/",
+ "started": "2026-11-27T08:17:32-06:00",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "rules": {
+   "GPTBot": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "ChatGPT-User": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "OAI-SearchBot": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "PerplexityBot": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Perplexity-User": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "ClaudeBot": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Claude-User": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Claude-SearchBot": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Google-Extended": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Meta-ExternalAgent": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Meta-ExternalFetcher": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Amazonbot": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Applebot-Extended": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "*": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   }
+  }
+ },
+ "control": {
+  "status": 429,
+  "final_url": "https://www.wayfair.com/",
+  "bytes": 5825,
+  "error": null,
+  "title": "Access to this page has been denied",
+  "markers": [
+   "captcha",
+   "press & hold",
+   "perimeterx",
+   "px-captcha"
+  ],
+  "ok": false
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "blocked",
+   "why": "tool_error=url_not_accessible",
+   "answer": "I couldn't open https://www.wayfair.com/. The web fetch tool returned the error `url_not_accessible`.\n\nBecause the page never loaded, I can't give you its title or any product or category names. The error doesn't explain why the page couldn't be reached, so I can't tell whether it was a block, a cap",
+   "cost_usd": 0.06597
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "answer": "Title: Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More\nProduct/Category: Furniture",
+   "cost_usd": 0.00076
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "answer": "Title: Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More  \nProduct/category: Furniture ([wayfair.com](https://www.wayfair.com/))",
+   "cost_usd": 0.01199
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More — Furniture.",
+   "cost_usd": 0.00508
+  }
+ }
+}

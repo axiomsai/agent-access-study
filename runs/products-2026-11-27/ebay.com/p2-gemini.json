@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.ebay.com/itm/157751149633",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: adidas men VL Court 3.0 Shoes | PRICE: $22.00 | STOCK: OUT OF STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00106,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: adidas men VL Court 3.0 Shoes | PRICE: $22.00 | STOCK: OUT OF STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3tIgDzwHXlv0Xe294pEMC4cwnmG/4mRl+mNIKiXAwlUw6SpTYL0n3xiUOkTc02gZ3uZHA4YKkq97V8fWESEBB1CWNim5cNI6l/BSCFyvVrwnlBx0iY5Sg1u0BSmK9vODyqNlSPebK7qydDng6RX4eeYP1C9ZApQg76+jigf0iKFmW7Da7JQ9LJQ5bXJwULr7UrqFLFYLmU2OKzrOT/XQJgkLA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.ebay.com/itm/157751149633",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 129,
+   "candidatesTokenCount": 64,
+   "totalTokenCount": 10384,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 129
+    }
+   ],
+   "toolUsePromptTokenCount": 10191,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10191
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "epIJa-jrEJXVz7IP_4zEwAU"
+ }
+}

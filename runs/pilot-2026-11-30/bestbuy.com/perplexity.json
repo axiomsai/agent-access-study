@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.bestbuy.com/",
+  "https://www.bestbuy.com/black-friday",
+  "https://www.bestbuy.com/top-deals",
+  "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=45&id=pcat17071&st=categoryid$cat00000",
+  "https://www.bestbuy.com/top-deals-b",
+  "https://www.bestbuy.com/site/shop/category",
+  "https://www.bestbuy.com/site/all-electronics-on-sale/all-apple-on-sale/pcmcat1688758488330.c?id=pcmcat1688758488330",
+  "https://www.bestbuy.com/customer/myaccount",
+  "https://www.bestbuy.com/site/electronics/gift-ideas/abcat0010000.c?id=abcat0010000",
+  "https://www.bestbuy.com/site/store-locator/"
+ ],
+ "cited_store": true,
+ "answer": "Best Buy | Official Online Store | Shop Now & Save\n\nSave up to 50%",
+ "cost_usd": 0.00508,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Best Buy | Official Online Store | Shop Now & Save\n\nSave up to 50%",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.bestbuy.com/",
+   "https://www.bestbuy.com/black-friday",
+   "https://www.bestbuy.com/top-deals",
+   "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=45&id=pcat17071&st=categoryid$cat00000",
+   "https://www.bestbuy.com/top-deals-b",
+   "https://www.bestbuy.com/site/shop/category",
+   "https://www.bestbuy.com/site/all-electronics-on-sale/all-apple-on-sale/pcmcat1688758488330.c?id=pcmcat1688758488330",
+   "https://www.bestbuy.com/customer/myaccount",
+   "https://www.bestbuy.com/site/electronics/gift-ideas/abcat0010000.c?id=abcat0010000",
+   "https://www.bestbuy.com/site/store-locator/"
+  ],
+  "created": 1796067974,
+  "id": "resp_464a89d1-be57-4127-b41a-34d04d715b43",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": null,
+    "last_updated": "2026-11-30",
+    "place_metadata": null,
+    "snippet": "Best Buy | Official Online Store | Shop Now & Save\n## Save up to 50%\n...\n## Shop deals by category",
+    "source": "web",
+    "title": "Save up to 50%",
+    "url": "https://www.bestbuy.com/"
+   },
+   {
+    "date": "2026-11-27",
+    "last_updated": "2026-11-27",
+    "place_metadata": null,
+    "snippet": "Best Buy Black Friday Deals 2026.\nThe sale starts now!\n1643 County Road B2Roseville, MN 55113Open until 10 pm\n# Black Friday Deals 2026\n## Shop deals by category\n- Shop Top 100 Deals\n...\n- Exclusive Member Deals",
+    "source": "web",
+    "title": "Black Friday Deals 2026",
+    "url": "https://www.bestbuy.com/black-friday"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-29",
+    "place_metadata": null,
+    "snippet": "Top Deals & Featured Offers on Electronics - Best Buy\n45575 Dulles Eastern PlzSte 188Sterling, VA 20166Open until 9 pm",
+    "source": "web",
+    "title": "Top Deals & Featured Offers on Electronics",
+    "url": "https://www.bestbuy.com/top-deals"
+   },
+   {
+    "date": "2026-10-19",
+    "last_updated": "2026-11-12",
+    "place_metadata": null,
+    "snippet": "Best Buy | Official Online Store | Shop Now & Save\n# Best Buy\n## Filters\n## Get it fast\nShipping · Get it today55423\n## Sold & shipped by\n## Category\n...\n## Best Buy (768186)\nOpen-Box\nSort by:\n- ### PLAUD - Note Pro Smart AI Voice/Audio Recorder - Black\n...\n### Samsung - 65\" Class S95H OLED 4K Glare...",
+    "source": "web",
+    "title": "Official Online Store | Shop Now & Save - Best Buy",
+    "url": "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=45&id=pcat17071&st=categoryid$cat00000"
+   },
+   {
+    "date": "2022-11-15",
+    "last_updated": "2026-10-10",
+    "place_metadata": null,
+    "snippet": "Top Deals & Featured Offers on Electronics - Best Buy\n…\n## Shop deals by category\n## Featured deals",
+    "source": "web",
+    "title": "Top Deals & Featured Offers on Electronics",
+    "url": "https://www.bestbuy.com/top-deals-b"
+   },
+   {
+    "date": "2022-11-15",
+    "last_updated": "2026-10-24",
+    "place_metadata": null,
+    "snippet": "Product Collections - Best Buy\n1. Home/\n2. Categories\n# Product Collections\n## Theme Categories\nappliances automotive baby cameras, camcorders & drones cell phones collectibles & memorabilia computers & tablets electric transportation fitness, sports & outdoors gift cards headphones health, wellness...",
+    "source": "web",
+    "title": "Category Directories",
+    "url": "https://www.bestbuy.com/site/shop/category"
+   },
+   {
+    "date": "2026-10-19",
+    "last_updated": "2026-11-30",
+    "place_metadata": null,
+    "snippet": "Cyber Monday Apple Deals 2026 - Best Buy\n# Apple Deals\nAll Electronics Deals\nApple Deals\n## Apple Deals (1524)\n## Filters\n## Sold & shipped by\n## Category\n## Brand\n...\n## Model Family\nApple iPhone 17 Pro Max\nApple iPhone 17 Pro\n...\n## Graphics Type\nBest Selling\n- ### Apple - AirPods Pro 3, Wireless ...",
+    "source": "web",
+    "title": "Apple Deals",
+    "url": "https://www.bestbuy.com/site/all-electronics-on-sale/all-apple-on-sale/pcmcat1688758488330.c?id=pcmcat1688758488330"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-27",
+    "place_metadata": null,
+    "snippet": "Membership\nMember Offers\n...\n## Get more with a Best Buy account\n...\nAccount Home - Best Buy",
+    "source": "web",
+    "title": "Account",
+    "url": "https://www.bestbuy.com/customer/myaccount"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-30",
+    "place_metadata": null,
+    "snippet": "Gift Ideas 2026: Best Gifts to Give This Year - Best Buy\n# Gift Ideas\n## Top 26 Tech Gifts of 2026\nYour go-to list of our most innovative gifts.",
+    "source": "web",
+    "title": "Gift Ideas 2026: Best Gifts to Give This Year - Best Buy",
+    "url": "https://www.bestbuy.com/site/electronics/gift-ideas/abcat0010000.c?id=abcat0010000"
+   },
+   {
+    "date": "2022-11-15",
+    "last_updated": "2026-11-07",
+    "place_metadata": null,
+    "snippet": "Best Buy Store Locator: Store Hours, Directions & Events\n## Find stores that have what you need\nSelect a category, and we’ll show you which stores have it available.\n- a/v cables and connectors\n- a/v component racks and shelving\n...\n## Tysons Corner\n- Store**5**\n…\n## Frederick\n26.3 miles away\n7300 G...",
+    "source": "web",
+    "title": "Best Buy Store Locator: Store Hours, Directions & Events",
+    "url": "https://www.bestbuy.com/site/store-locator/"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 18,
+   "cost": {
+    "input_tokens_cost": 0.0006699999999999999,
+    "output_tokens_cost": 5e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00322
+   },
+   "prompt_tokens": 57,
+   "search_context_size": "low",
+   "total_tokens": 75
+  }
+ }
+}

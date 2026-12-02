@@ -1,0 +1,80 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.homedepot.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** The Home Depot\n**Category Name:** Appliances",
+ "finish": "STOP",
+ "cost_usd": 0.00042,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** The Home Depot\n**Category Name:** Appliances",
+       "thoughtSignature": "EqkBCqYBAVjVB3sLt8UqxRZ5tN2bZUU6zWectHKV/fBVEFrx7Y9HeGhE0PL4XpIL9WlbjUnDFYMRLefMLQX0wTkkKGCaq2aGafATj8V+y1A3c0vbQmbrY4+mUFilJgM/k5aChaObBSXtGifZB0a73YvvdgoIy5FBbTecXy58l+RLmh8iTxHlswOqvfA1uI8Bg9UYy2iJDJDature9C3IStBKOc9ieciKrHGnfg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.homedepot.com/",
+        "title": "The Home Depot"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "startIndex": 31,
+        "endIndex": 60,
+        "text": "**Category Name:** Appliances"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.homedepot.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 64,
+   "candidatesTokenCount": 40,
+   "totalTokenCount": 4115,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 64
+    }
+   ],
+   "toolUsePromptTokenCount": 4011,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4011
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "45AJa7y0Ooa_qtsPj5KL-Qg"
+ }
+}

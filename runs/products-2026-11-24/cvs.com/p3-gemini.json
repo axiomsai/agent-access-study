@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.cvs.com/shop/gr-ns-imm-n-daily-immunity-gummies-sugar-free-12-servings-prodid-833507",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Grüns Immün Daily Immunity Gummies, Sugar-Free, 12 Servings | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00031,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Grüns Immün Daily Immunity Gummies, Sugar-Free, 12 Servings | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRNohU5MbbmNd4Ge0uPAh0Hqd71IeJo20GSDe8LJFqvXoplOa509jlElBJ6xZ0fpppMWaOAnLUKNwO4ZkzGC9IL4JMe7WhJK9dDRFWA53PTnIcGm0RT5F5ApQCeNpg0GjTnHPc6WRGndW/HHlt6fLAw/M1+kvdAPL7GGfPFu310hXtGPMsNQ7+PoDcj1uK1aXAjsyZCkrhD1K+tAHnwv5uaozw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.cvs.com/shop/gr-ns-imm-n-daily-immunity-gummies-sugar-free-12-servings-prodid-833507",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 152,
+   "candidatesTokenCount": 89,
+   "totalTokenCount": 2847,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 152
+    }
+   ],
+   "toolUsePromptTokenCount": 2606,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2606
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ftQFa8_8GbmHqtsPnp2gqQo"
+ }
+}

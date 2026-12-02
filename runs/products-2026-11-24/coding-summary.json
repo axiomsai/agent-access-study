@@ -1,0 +1,62 @@
+{
+ "items": 400,
+ "spend_usd": 0.154,
+ "agreement": {
+  "access_agree": 380,
+  "access_disagree": 20,
+  "said_n": 71
+ },
+ "access_by_fetcher": {
+  "claude": {
+   "refused_or_error": 29,
+   "blind_to_price": 35,
+   "shell_or_challenge": 7,
+   "opened": 29
+  },
+  "gemini": {
+   "refused_or_error": 14,
+   "DISPUTE:refused_or_error/shell_or_challenge": 6,
+   "opened": 62,
+   "blind_to_price": 11,
+   "shell_or_challenge": 7
+  },
+  "openai": {
+   "refused_or_error": 14,
+   "DISPUTE:refused_or_error/shell_or_challenge": 5,
+   "blind_to_price": 24,
+   "opened": 55,
+   "DISPUTE:blind_to_price/shell_or_challenge": 1,
+   "DISPUTE:opened/shell_or_challenge": 1
+  },
+  "perplexity": {
+   "opened": 51,
+   "blind_to_price": 9,
+   "shell_or_challenge": 18,
+   "refused_or_error": 15,
+   "DISPUTE:shell_or_challenge/refused_or_error": 6,
+   "DISPUTE:blind_to_price/shell_or_challenge": 1
+  }
+ },
+ "disputes": [
+  "amazon.com|2|gemini",
+  "amazon.com|2|openai",
+  "amazon.com|3|gemini",
+  "amazon.com|5|openai",
+  "temu.com|1|openai",
+  "temu.com|3|openai",
+  "temu.com|4|gemini",
+  "temu.com|5|perplexity",
+  "homedepot.com|1|perplexity",
+  "lowes.com|1|perplexity",
+  "lowes.com|4|perplexity",
+  "shein.com|2|perplexity",
+  "shein.com|3|perplexity",
+  "aliexpress.com|1|openai",
+  "aliexpress.com|4|gemini",
+  "aliexpress.com|5|openai",
+  "aliexpress.com|5|perplexity",
+  "depop.com|1|openai",
+  "kroger.com|3|gemini",
+  "kroger.com|5|gemini"
+ ]
+}

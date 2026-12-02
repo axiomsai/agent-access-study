@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walgreens.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page Title: Walgreens: Pharmacy, Health & Wellness, Photo & More for You\n\nProduct or Category Name: Grocery & Beverages",
+ "finish": "STOP",
+ "cost_usd": 0.00066,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page Title: Walgreens: Pharmacy, Health & Wellness, Photo & More for You\n\nProduct or Category Name: Grocery & Beverages",
+       "thoughtSignature": "EqkBCqYBAWkUfROnqWigVla2Ylk6K3KDs/BgBsNV0wdx5V0LqICJX2jwtGRG5+9DtR+KjDBYCB024OLRWOv8/MktOsNvvSP+TpOg0jZ0VO+LSQjc3MXUYdZqW92fN9nHBGZBuwLOJENOAcpnlT5C1q03P6cGHf9QGZm982EellNBHtel4TgWA9FQIYR8YzH5IB51DpT4b6HNaUE3JoDWN3/CoFX9vtVfP9wuhg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.walgreens.com/",
+        "title": "Walgreens: Pharmacy, Health & Wellness, Photo & More for You"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 72,
+        "text": "Page Title: Walgreens: Pharmacy, Health & Wellness, Photo & More for You"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 74,
+        "endIndex": 119,
+        "text": "Product or Category Name: Grocery & Beverages"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walgreens.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 64,
+   "candidatesTokenCount": 57,
+   "totalTokenCount": 6458,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 64
+    }
+   ],
+   "toolUsePromptTokenCount": 6337,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6337
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "j9EFa9j7GvjVz7IP6P6TsQ0"
+ }
+}

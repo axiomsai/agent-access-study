@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.bestbuy.com/product/lenovo-ideapad-slim-3i-15-6-full-hd-laptop-intel-core-i5-1335u-2023-16gb-memory-256gb-storage-arctic-grey/JJGH3Q8PXV",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Core i5-1335U (2023) - 16GB Memory - 256GB Storage - Arctic Grey | PRICE: $599 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.0015,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Core i5-1335U (2023) - 16GB Memory - 256GB Storage - Arctic Grey | PRICE: $599 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "ErcBCrQBAVjVB3s72uN5NebHq39it4XlYrV3tOM7w3+Ibx+CR/jV+Ii07e91U/QpZnOx/JMEw0OBXwCvcBLd2BsjPU2LjkLd08N3H8cG4+fFbZgIXxnE+skWi3mshSgEpj/BQzpzPu+uKSwtYjRelnKOyjOxdWkhdcwtRDH76Cfz78AffF8XaJpSkPY15PyMtL+zn8aJT6CuDr86tqilx0Fo4otjPdqqAO7EX3jNUc5e4WWwwqtOIMLz"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.bestbuy.com/product/lenovo-ideapad-slim-3i-15-6-full-hd-laptop-intel-core-i5-1335u-2023-16gb-memory-256gb-storage-arctic-grey/JJGH3Q8PXV",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 182,
+   "candidatesTokenCount": 155,
+   "totalTokenCount": 14495,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 182
+    }
+   ],
+   "toolUsePromptTokenCount": 14158,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 14158
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "PtYNa_KHHurhkPIPnuil2AU"
+ }
+}

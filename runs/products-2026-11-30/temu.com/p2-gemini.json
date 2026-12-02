@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.temu.com/680-450-380-220-30-lbs-heavy-duty-foldable-utility-cart-4-all-terrain-wheels-durable-alloy--and-600d-oxford-cloth-no--height-adjustable-wagon-cart-suitable-for-camping-gardening-and--blue-red-g-601102220166532.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: 680/450/380/220/30 lbs Heavy Duty Foldable Utility Cart, 4 All-Terrain Wheels, Durable Alloy & 600D Oxford Cloth, No Height-Adjustable Wagon Cart, Suitable For Camping, Gardening, And Blue/Red | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page appears to be a dynamic, JavaScript-rendered web application that did not provide product details in the initial HTML response.",
+ "finish": "STOP",
+ "cost_usd": 0.00224,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: 680/450/380/220/30 lbs Heavy Duty Foldable Utility Cart, 4 All-Terrain Wheels, Durable Alloy & 600D Oxford Cloth, No Height-Adjustable Wagon Cart, Suitable For Camping, Gardening, And Blue/Red | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page appears to be a dynamic, JavaScript-rendered web application that did not provide product details in the initial HTML response.",
+       "thoughtSignature": "EqkBCqYBAVjVB3vzB2uHCQB5ZjPyAPDMmvWzb9/ND7Qiy6MlLALT6geqlqaEdYmEHJUXe0fQja1tU6nLWEvXWTaXwf8GoOxItVuJ/8XC5ORK8K48wminAp6eRFreNQEe30EmQA2OOs2/bIqEx9MsGw1JdnY4AqFtWw8rQm2o5LTqvuY6gY/E/WzoQNUtaK3rSF+CKbOYcaEvhOUZaBJcfFzRrfeS4JAgYzzZwA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.temu.com/680-450-380-220-30-lbs-heavy-duty-foldable-utility-cart-4-all-terrain-wheels-durable-alloy--and-600d-oxford-cloth-no--height-adjustable-wagon-cart-suitable-for-camping-gardening-and--blue-red-g-601102220166532.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 217,
+   "candidatesTokenCount": 226,
+   "totalTokenCount": 21766,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 217
+    }
+   ],
+   "toolUsePromptTokenCount": 21323,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 21323
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "4dINa4q2F6rP6tkPyr-uiA0"
+ }
+}

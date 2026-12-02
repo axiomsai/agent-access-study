@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.homedepot.com/p/HOROW-1-Piece-1-1-1-6-GPF-Dual-Flush-Elongated-Toilet-in-White-Seat-Included-HR-0038W/321046877",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: 1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included | PRICE: $269.00 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00125,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: 1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included | PRICE: $269.00 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRMyNZ8BkmXNr5RsGV6FR/ZF7UC5IvZKoPp0chraPy7rMRqBfwpHAMY4aioUedjwMAIdgS0Vz+JGtno/7gZs6omdWdF6UYOi8jPbQnZ6zBDTMxsML2PRFlaW0dwWDOfG3SeHjdOpvC+4UGUievHWR2GCW9YKTTqdxjIQ75yJpXB06NJ+JOjcL9rw8mLa2Nz1aAtWfHEJGPjNFagGTpG51bYzdQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.homedepot.com/p/HOROW-1-Piece-1-1-1-6-GPF-Dual-Flush-Elongated-Toilet-in-White-Seat-Included-HR-0038W/321046877",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 173,
+   "candidatesTokenCount": 123,
+   "totalTokenCount": 12087,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 173
+    }
+   ],
+   "toolUsePromptTokenCount": 11791,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 11791
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "QdMFa4GREuqfz7IP8OONiQ0"
+ }
+}

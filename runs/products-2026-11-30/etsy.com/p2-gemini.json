@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.etsy.com/listing/1145741800/personalized-wood-name-puzzle-acrylic",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Personalized Wood Name Puzzle, Acrylic Letters, Baby Shower Gift | PRICE: $39.99+ | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00058,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Personalized Wood Name Puzzle, Acrylic Letters, Baby Shower Gift | PRICE: $39.99+ | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3sHiiCOvkGcQ85G8681C9nTCKDS5zcmKVuy/TNqN/B0jojaDRqyL7H4cBVM7xQ8ugUI5yXFWk9zZ4QhnwpUm8hU66wg0zgzSLZYshBQkv9lEMLe7sjIOPgp4s0prEKfvJH6x1n0XowejYY1kSiZdY1ikieQ8skz5CWBaF5cEEPli7fwiiS1hB4gkbbf+8if0RBLMfVZrrRovTtsXkEhp9Lmog=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.etsy.com/listing/1145741800/personalized-wood-name-puzzle-acrylic",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 128,
+   "candidatesTokenCount": 65,
+   "totalTokenCount": 5626,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 128
+    }
+   ],
+   "toolUsePromptTokenCount": 5433,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5433
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "29MNa8TDKeuIzLEPhqmkyQY"
+ }
+}

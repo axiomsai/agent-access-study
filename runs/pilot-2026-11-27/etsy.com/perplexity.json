@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.etsy.com/market/etsy.com",
+  "https://www.etsy.com/about",
+  "https://www.etsy.com/market/www.esty.com",
+  "https://www.etsy.com/market/wwwetsycom",
+  "https://www.etsy.com/pages",
+  "https://help.etsy.com/hc/en-in/articles/115015654428-How-to-Resolve-a-Technical-Issue",
+  "https://community.etsy.com/t5/Technical-Issues/Cannot-connect-to-Etsy-due-to-reCAPTCHA-security-repeating/td-p/140347939",
+  "https://www.etsy.com/help/categories/seller",
+  "https://help.etsy.com/hc/en-us",
+  "https://help.etsy.com/hc/en-gb/articles/360001920447-What-is-Etsy"
+ ],
+ "cited_store": true,
+ "answer": "Etsy | Shop for handmade, vintage, custom, and unique gifts\n\nArt & Collectibles",
+ "cost_usd": 0.00508,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Etsy | Shop for handmade, vintage, custom, and unique gifts\n\nArt & Collectibles",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.etsy.com/market/etsy.com",
+   "https://www.etsy.com/about",
+   "https://www.etsy.com/market/www.esty.com",
+   "https://www.etsy.com/market/wwwetsycom",
+   "https://www.etsy.com/pages",
+   "https://help.etsy.com/hc/en-in/articles/115015654428-How-to-Resolve-a-Technical-Issue",
+   "https://community.etsy.com/t5/Technical-Issues/Cannot-connect-to-Etsy-due-to-reCAPTCHA-security-repeating/td-p/140347939",
+   "https://www.etsy.com/help/categories/seller",
+   "https://help.etsy.com/hc/en-us",
+   "https://help.etsy.com/hc/en-gb/articles/360001920447-What-is-Etsy"
+  ],
+  "created": 1795789035,
+  "id": "resp_4b4550a1-e0a4-4358-85d0-1432f87358cf",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": null,
+    "last_updated": "2026-11-19",
+    "place_metadata": null,
+    "snippet": "Etsy.com - Etsy\n# Etsy.com\n1,000+ items\nSort by: Relevancy Sort by: Relevancy\n...\n- Lowest Price\n- Highest Price",
+    "source": "web",
+    "title": "Etsy.com - Etsy",
+    "url": "https://www.etsy.com/market/etsy.com"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-21",
+    "place_metadata": null,
+    "snippet": "About Etsy\n# Keep Commerce Human\nEtsy is the global marketplace for unique and creative goods.\n...\n## How Etsy Works\nFor investor news and presentations, SEC filings and leadership and governance information, visit our Investor Relations site.\n...\n- ### I'm ready to shop.\nWhere do I begin?\nVisit ets...",
+    "source": "web",
+    "title": "About Etsy",
+    "url": "https://www.etsy.com/about"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-05-09",
+    "place_metadata": null,
+    "snippet": "Www.esty.com - Etsy\n# Www.esty.com\n6+ items\n- ## CV 278 -The winter forest -snowman\n...\n- ## 1/24th Scale Miniature Shop: DIY Room Box Kit",
+    "source": "web",
+    "title": "Www.esty.com - Etsy",
+    "url": "https://www.etsy.com/market/www.esty.com"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-21",
+    "place_metadata": null,
+    "snippet": "Www.etsy.com - Etsy\n# Www.etsy.com\n3,000+ items\nShow results for wwwetsycom instead.",
+    "source": "web",
+    "title": "Www.etsy.com - Etsy",
+    "url": "https://www.etsy.com/market/wwwetsycom"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-25",
+    "place_metadata": null,
+    "snippet": "Etsy Pages\n# Etsy Pages\nExplore the marketplace through your favorite tastemakers.\n## Art & Design\n- ### ART INSPIRATION | Ovation TV\n- ### BrocanteHome",
+    "source": "web",
+    "title": "Etsy Pages",
+    "url": "https://www.etsy.com/pages"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-26",
+    "place_metadata": null,
+    "snippet": "How to Resolve a Technical Issue – Etsy Help\n# How to Resolve a Technical Issue\n...\nMost technical issues on Etsy can be resolved using the steps in this article.\nIf you’re still having trouble, you can find help in our Technical Issues forum.\nIf you’re having trouble viewing Etsy, and the site or a...",
+    "source": "web",
+    "title": "How to Resolve a Technical Issue - Etsy Help",
+    "url": "https://help.etsy.com/hc/en-in/articles/115015654428-How-to-Resolve-a-Technical-Issue"
+   },
+   {
+    "date": "2023-12-31",
+    "last_updated": "2025-01-08",
+    "place_metadata": null,
+    "snippet": "Dear friends,\nI have a lot of troubles connecting to Etsy because of this security measure reCAPTCHA.\nNow I connected with another computer, but cannot work on orders from this other computer....\nreCAPTCHA just repeats endlessly and I still cannot connect!\nAny clues?\n...\nLike Chrome, Firefox, Safari...",
+    "source": "web",
+    "title": "Cannot connect to Etsy due to reCAPTCHA security repeating itself endlessly",
+    "url": "https://community.etsy.com/t5/Technical-Issues/Cannot-connect-to-Etsy-due-to-reCAPTCHA-security-repeating/td-p/140347939"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Etsy :: Your place to buy and sell all things handmade\n...\n# Complete Etsy Category List\n## What are the new categories?\n...\nThis is a comprehensive list of all the categories and sub-categories of the Etsy Marketplace.\n## Top Level Categories\n...\n- Art & Collectibles\n- Bags & Purses",
+    "source": "web",
+    "title": "Complete Etsy Category List",
+    "url": "https://www.etsy.com/help/categories/seller"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-28",
+    "place_metadata": null,
+    "snippet": "Etsy Help\n# How can we help?\nHaving problems with an order?\nReach out to the seller with a help request.",
+    "source": "web",
+    "title": "How can we help?",
+    "url": "https://help.etsy.com/hc/en-us"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-30",
+    "place_metadata": null,
+    "snippet": "What is Etsy?\n– Etsy\n...\n2. Shopping on Etsy\n3. Buying on Etsy\n...\n# What is Etsy?\n## How do I shop on Etsy?\nIf you have questions about an item or an order, contact the seller.",
+    "source": "web",
+    "title": "What is Etsy? – Etsy",
+    "url": "https://help.etsy.com/hc/en-gb/articles/360001920447-What-is-Etsy"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 19,
+   "cost": {
+    "input_tokens_cost": 0.00085,
+    "output_tokens_cost": 6e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00341
+   },
+   "prompt_tokens": 57,
+   "search_context_size": "low",
+   "total_tokens": 76
+  }
+ }
+}

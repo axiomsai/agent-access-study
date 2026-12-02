@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.macys.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\nProduct/Category: Women",
+ "finish": "STOP",
+ "cost_usd": 0.0005,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\nProduct/Category: Women",
+       "thoughtSignature": "EqkBCqYBAVjVB3u3Xp/k6p8awDgX6cWAJLaUETYKvsY/Je5OGxgVOY5kuOM/gnJ/F+EMjtipjQB6Zilsz5VwW+t7IB93Cs4Rj56EM3cIEgkEVXKy7k3Ruf6HhuaEWbSa8UPKknG4Wlm7aHThSyi6FaytDOMdOxlsnvk0Pc6NtQYEoEbMwbbZ1Fpn3Ed9Laeka5Zs7U79/HcGw7V25esJnNGHexJxCA3Ko22agw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.macys.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 45,
+   "totalTokenCount": 4884,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 4777,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4777
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "BpEJa83kK-acz7IP4vGf6A4"
+ }
+}

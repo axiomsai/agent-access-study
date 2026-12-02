@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.temu.com/3pcs-men-s-sweatpants-casual-athletic-lounge-pants-for-everyday--workout-relaxed-wear-g-606751487309340.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: 3pcs Men's Sweatpants Casual Athletic Lounge Pants | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: captcha",
+ "finish": "STOP",
+ "cost_usd": 0.00217,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: 3pcs Men's Sweatpants Casual Athletic Lounge Pants | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: captcha",
+       "thoughtSignature": "EqkBCqYBAWkUfRM3xEvXo4FA+Olmbc/v8rOgjat6wbRRv7QhxmKOkWkDJL0ri8oYvxRg9ErJXFNmbiC53U5kLMgEksSq7BBEqQCG7ZXh452G9EU2styP4rbwk0t4oZvwc1XCEa+BmgS0Vi0ciukR3UYMHj8akPE/yx1ON+eYNi0sus9JlRosdf3sjfj3M1a/0MDTh1cSkqvuhmP4v/DTgx2usxwaufIwPJqt6g=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.temu.com/3pcs-men-s-sweatpants-casual-athletic-lounge-pants-for-everyday--workout-relaxed-wear-g-606751487309340.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 167,
+   "candidatesTokenCount": 101,
+   "totalTokenCount": 21436,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 167
+    }
+   ],
+   "toolUsePromptTokenCount": 21168,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 21168
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "HtIFa7K3GPjVz7IP6P6TsQ0"
+ }
+}

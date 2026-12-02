@@ -1,0 +1,45 @@
+{
+ "domain": "lowes.com",
+ "url": "https://www.lowes.com/",
+ "started": "2026-11-27T08:17:13-06:00",
+ "robots": {
+  "status": 403,
+  "error": null,
+  "rules": {}
+ },
+ "control": {
+  "status": 200,
+  "final_url": "https://www.lowes.com/",
+  "bytes": 399877,
+  "error": null,
+  "title": "Lowe’s Home Improvement",
+  "markers": [],
+  "ok": true
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "10707 chars, copy dated 2026-11-27 (0 days old)",
+   "answer": "The page opened without errors, blocks or a captcha.\n\n- **Title:** Lowe's Home Improvement\n- **Category on the page:** Appliances (it's in the main navigation menu)",
+   "cost_usd": 0.12732
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "answer": "Page title: Lowe's Home Improvement\nProduct or category name: Appliances",
+   "cost_usd": 0.00036
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "answer": "Title: Lowe’s Home Improvement.  \nCategory: Appliances.",
+   "cost_usd": 0.01186
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Lowe’s Home Improvement — Doorbusters",
+   "cost_usd": 0.00507
+  }
+ }
+}

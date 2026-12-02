@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.gap.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing\nProduct/Category: Sweaters",
+ "finish": "STOP",
+ "cost_usd": 0.00011,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing\nProduct/Category: Sweaters",
+       "thoughtSignature": "EqkBCqYBAWkUfRNjWa2xvP3Rt/YVJRqOmBKSZ3iz9ddXsu6dHMrbqt4R7FaPY4WHGFsV+7l6dizunKw/uyyugzF+Rz/NFzcwFWea2Xi5H4ndo1LzZODJx2qLLMEGtS/iZnzL2HgzLql7mLc8cZWaVFoAXb81K5gLsjlGntBgNiJfRD6rE/xpel84stTz9lWS1pmcdxn+CAgVixkreliZuDEfyTCIt3NqjFB9gA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.gap.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 61,
+   "candidatesTokenCount": 45,
+   "totalTokenCount": 973,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 61
+    }
+   ],
+   "toolUsePromptTokenCount": 867,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 867
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "qtEFa-LMJ4Stz7IPpuOWuQ0"
+ }
+}

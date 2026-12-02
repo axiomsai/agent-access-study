@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.lowes.com/pd/DEWALT-20V-MAX-XR-8Ah-Starter-Kit-2-Pack/5016367079",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: DEWALT 20-Volt 2-Pack Battery/charger ( 8 Ah 8 Ah ) | PRICE: $449.00 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00104,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: DEWALT 20-Volt 2-Pack Battery/charger ( 8 Ah 8 Ah ) | PRICE: $449.00 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRMa/7p+3ypvySbcxm7pIZ6gQpkWdXOQhnB54le8lbBKoh3wcWb0FpyKjJzfvAiTpulj/Uiw5rJAwi7x2MrRNd7EqBO7cmUyLDUKlicB6EvwSG+shBT3qcWEzm6C1HPbxMT0AK7xhDIKifY4bf0hS8CmJ9Uqxv0AfJ8kwh7JU5NWQssIE4xIIdWesumhpRdNxqlziLBbnRWZ9KFnZDmBmXzWRQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.lowes.com/pd/DEWALT-20V-MAX-XR-8Ah-Starter-Kit-2-Pack/5016367079",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 151,
+   "candidatesTokenCount": 100,
+   "totalTokenCount": 10114,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 151
+    }
+   ],
+   "toolUsePromptTokenCount": 9863,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9863
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "f9QFa7i_C8qhz7IPrOKcyAw"
+ }
+}

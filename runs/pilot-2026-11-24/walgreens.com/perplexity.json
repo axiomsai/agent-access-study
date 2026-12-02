@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.walgreens.com/",
+  "https://www.walgreens.com/Shop",
+  "https://www.walgreens.com/q/Walgreens",
+  "https://www.walgreens.com/topic/promotion/tbe.jsp",
+  "https://corporate.walgreens.com/",
+  "https://www.walgreens.com/store/c/walgreens-brand/ID=359461-tier1",
+  "https://www.walgreens.com/store/c/productlist/N=100077144-100079627",
+  "https://www.walgreens.com/q/groceries",
+  "https://www.walgreens.com/store/c/productlist/N=118/1/Brands=yes",
+  "https://www.walgreens.com/topic/s/storelocator/find.jsp"
+ ],
+ "cited_store": true,
+ "answer": "Walgreens: Pharmacy, Health & Wellness, Photo & More for You — Pharmacy[1]",
+ "cost_usd": 0.00508,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Walgreens: Pharmacy, Health & Wellness, Photo & More for You — Pharmacy[1]",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.walgreens.com/",
+   "https://www.walgreens.com/Shop",
+   "https://www.walgreens.com/q/Walgreens",
+   "https://www.walgreens.com/topic/promotion/tbe.jsp",
+   "https://corporate.walgreens.com/",
+   "https://www.walgreens.com/store/c/walgreens-brand/ID=359461-tier1",
+   "https://www.walgreens.com/store/c/productlist/N=100077144-100079627",
+   "https://www.walgreens.com/q/groceries",
+   "https://www.walgreens.com/store/c/productlist/N=118/1/Brands=yes",
+   "https://www.walgreens.com/topic/s/storelocator/find.jsp"
+  ],
+  "created": 1795543445,
+  "id": "resp_54e81033-0b1a-4545-b840-5d10b6e1780f",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": "2026-11-22",
+    "last_updated": "2026-11-22",
+    "place_metadata": null,
+    "snippet": "Walgreens: Pharmacy, Health & Wellness, Photo & More for You\n# Walgreens: Pharmacy, Health & Wellness, Photo & More for You\nSchedule vaccinations\nGLP-1s for weight loss\n...\n### Black Friday is on\nOops!\nWe are unable to clip your coupons.",
+    "source": "web",
+    "title": "Walgreens: Pharmacy, Health & Wellness, Photo & More for You",
+    "url": "https://www.walgreens.com/"
+   },
+   {
+    "date": "2026-11-17",
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Shop Medicine, Beauty, Vitamins & Wellness Essentials | Walgreens\n# Shop Medicine, Beauty, Vitamins & Wellness Essentials | Walgreens\nPhoto\n...\n## Deals & Rewards\nAll in one place.",
+    "source": "web",
+    "title": "Shop Medicine, Beauty, Vitamins & Wellness Essentials | Walgreens",
+    "url": "https://www.walgreens.com/Shop"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Walgreens | Walgreens\n# Walgreens\n## Refine\n- - #13\n...\n- 0.33 FL Oz (10mL)\n...\n- **Walgreens 3% Hydrogen Peroxide** - 32 fl oz\nWalgreens(535)\n...\n- **Walgreens Women's 3 Blade Disposable Razors** - 3 ea",
+    "source": "web",
+    "title": "Walgreens | Walgreens",
+    "url": "https://www.walgreens.com/q/Walgreens"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-08-19",
+    "place_metadata": null,
+    "snippet": "## Find a Walgreens location\n...\n## View all products by:\n- Baby & Kids\n...\n- Caregiver Essentials",
+    "source": "web",
+    "title": "Walgreens",
+    "url": "https://www.walgreens.com/topic/promotion/tbe.jsp"
+   },
+   {
+    "date": "2026-11-23",
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Walgreens | America's Trusted Community Retail Pharmacy\nWelcome to Walgreens\n# Your trusted retail pharmacy",
+    "source": "web",
+    "title": "Walgreens | America's Trusted Community Retail Pharmacy",
+    "url": "https://corporate.walgreens.com/"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-02",
+    "place_metadata": null,
+    "snippet": "Walgreens Brand | Walgreens\n# Walgreens Brand\n## Shop with your OTC benefits card online\nIt's an easier way to shop and use your health benefits toward eligible products Shop now ›\n## Shop by Category\n## Walgreens Women's Wellness\nSpecially designed to support women through all of life’s stages, fro...",
+    "source": "web",
+    "title": "Walgreens Brand",
+    "url": "https://www.walgreens.com/store/c/walgreens-brand/ID=359461-tier1"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-08-28",
+    "place_metadata": null,
+    "snippet": "Account\nMenu\n...\nWalgreens Cash Rewards\nPrescription Refills & Status\n...\nOrder Status & History\nBuy It Again\n...\nAccount\nBack\nAccount\nYour Account\nWalgreens Cash Rewards\nPrescription Refills & Status\n...\nOrder Status & History\nBuy It Again\nClose main menu\nPharmacy\nBack\nPharmacy\nHome\nPrescriptions\nB...",
+    "source": "web",
+    "title": "Walgreens | Walgreens",
+    "url": "https://www.walgreens.com/store/c/productlist/N=100077144-100079627"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Groceries | Walgreens\n# Groceries\n## Refine\n- - +1.25\n- 1.25 L Bottle\n...\n**Holiday Snacks & Beverage**\n...\n6574 items filtered*\n...\n- **Nice!\n...\n## Groceries\n...\nWalgreens.com carries food from well-known grocery brands like Oscar Meyer and Kraft.",
+    "source": "web",
+    "title": "Groceries - Walgreens",
+    "url": "https://www.walgreens.com/q/groceries"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-19",
+    "place_metadata": null,
+    "snippet": "Walgreens | Walgreens\n# Walgreens\nProduct Type\n...\n## 2772 results\nOnline and in-store pricing may vary",
+    "source": "web",
+    "title": "Shop all Walgreens Certainty",
+    "url": "https://www.walgreens.com/store/c/productlist/N=118/1/Brands=yes"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-08-26",
+    "place_metadata": null,
+    "snippet": "## View all products by:\n- Baby & Kids\n- Beauty\n- Caregiver Essentials\n- Contact Lenses\n...\n- Fitness & Nutrition",
+    "source": "web",
+    "title": "Sign up for deals and offers!",
+    "url": "https://www.walgreens.com/topic/s/storelocator/find.jsp"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 19,
+   "cost": {
+    "input_tokens_cost": 0.0007199999999999999,
+    "output_tokens_cost": 6e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00328
+   },
+   "prompt_tokens": 58,
+   "search_context_size": "low",
+   "total_tokens": 77
+  }
+ }
+}

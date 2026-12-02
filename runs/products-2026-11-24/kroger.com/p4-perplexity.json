@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030407",
+  "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast-9-6-oz-canister/0002550030401",
+  "https://www.kroger.com/p/folgers-classic-roast-medium-ground-coffee/0002550000367",
+  "https://www.kroger.com/p/folgers-classic-roast-medium-roast-ground-coffee/0002550030419",
+  "https://www.kroger.com/q/folger",
+  "https://www.kroger.com/q/coff",
+  "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030401",
+  "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030418",
+  "https://www.kroger.com/q/ground+coffee+folger",
+  "https://www.kroger.com/p/folgers-classic-roast-medium-ground-coffee/0002550020421"
+ ],
+ "cited_store": true,
+ "answer": "NAME: Folgers Classic Roast Ground Coffee, Medium Roast | PRICE: $16.99 | STOCK: IN STOCK | OPENED: YES",
+ "cost_usd": 0.00516,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "NAME: Folgers Classic Roast Ground Coffee, Medium Roast | PRICE: $16.99 | STOCK: IN STOCK | OPENED: YES",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030407",
+   "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast-9-6-oz-canister/0002550030401",
+   "https://www.kroger.com/p/folgers-classic-roast-medium-ground-coffee/0002550000367",
+   "https://www.kroger.com/p/folgers-classic-roast-medium-roast-ground-coffee/0002550030419",
+   "https://www.kroger.com/q/folger",
+   "https://www.kroger.com/q/coff",
+   "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030401",
+   "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030418",
+   "https://www.kroger.com/q/ground+coffee+folger",
+   "https://www.kroger.com/p/folgers-classic-roast-medium-ground-coffee/0002550020421"
+  ],
+  "created": 1795545248,
+  "id": "resp_7c01985c-e1cb-4103-9d8e-49a3e954ba15",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": "2026-10-28",
+    "last_updated": "2026-10-31",
+    "place_metadata": null,
+    "snippet": "Folgers Classic Roast Ground Coffee, Medium Roast, 25.9 Ounces - Kroger\nat Harrisonburg\n...\n## 250 Item Limit Exceeded\n...\n4. Folgers Classic Roast Ground Coffee, Medium Roast\n...\n# Folgers Classic Roast Ground Coffee, Medium Roast\n4.06 1054\nUPC: 0002550030407\nLocated in AISLE 10\nLow Stock\n$16.99$16...",
+    "source": "web",
+    "title": "Folgers Classic Roast Ground Coffee, Medium Roast",
+    "url": "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030407"
+   },
+   {
+    "date": "2026-10-12",
+    "last_updated": "2026-10-16",
+    "place_metadata": null,
+    "snippet": "Folgers Classic Roast Ground Coffee, 9.6 Ounces - Kroger\nat Harrisonburg\n...\n250 Item Limit Exceeded\n...\n4. Folgers Classic Roast Ground Coffee\n...\n# Folgers Classic Roast Ground Coffee\n4.07 1048\nUPC: 0002550030401\nLocated in AISLE 10\n$9.49$9.49\n$0.99/oz\n...\n## Product Information\n...\nFolgers Classi...",
+    "source": "web",
+    "title": "Folgers Classic Roast Ground Coffee, Medium Roast, 9.6 ...",
+    "url": "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast-9-6-oz-canister/0002550030401"
+   },
+   {
+    "date": "2026-10-10",
+    "last_updated": "2026-10-13",
+    "place_metadata": null,
+    "snippet": "Folgers Classic Roast Medium Ground Coffee, 33.9 oz - Kroger\nat Harrisonburg\n...\n250 Item Limit Exceeded\n...\n4. Folgers Classic Roast Medium Ground Coffee\n# Folgers Classic Roast Medium Ground Coffee\n4.08 1026\nUPC: 0002550000367\n33.9 oz\n$16.99$16.99\n...\n## Product Information\nFolgers Classic Roast g...",
+    "source": "web",
+    "title": "Folgers Classic Roast Medium Ground Coffee, 33.9 oz - Kroger",
+    "url": "https://www.kroger.com/p/folgers-classic-roast-medium-ground-coffee/0002550000367"
+   },
+   {
+    "date": "2026-09-30",
+    "last_updated": "2026-11-03",
+    "place_metadata": null,
+    "snippet": "Folgers Classic Roast Medium Roast Ground Coffee, 40.3 Ounces - Kroger\nat Harrisonburg\n...\n## 250 Item Limit Exceeded\n...\n4. Folgers Classic Roast Medium Roast Ground Coffee\n...\n# Folgers Classic Roast Medium Roast Ground Coffee\n2.75 8\nUPC: 0002550030419\nLocated in AISLE 10\nLow Stock\n$22.99$22.99\n$0...",
+    "source": "web",
+    "title": "Folgers Classic Roast Medium Roast Ground Coffee",
+    "url": "https://www.kroger.com/p/folgers-classic-roast-medium-roast-ground-coffee/0002550030419"
+   },
+   {
+    "date": "2026-10-28",
+    "last_updated": "2026-10-29",
+    "place_metadata": null,
+    "snippet": "…\n# folger\n## 391 results\n391 products loaded\n$16.99$16.99\n$0.66/oz\nFolgers Classic Roast Ground Coffee, Medium Roast\n25.9 Ounces\nSNAP EBT\n$20.99$20.99\n$0.62/oz\nFolgers Classic Roast Ground Coffee, Medium Roast\n33.7 Ounces\nSNAP EBT\n$9.49$9.49\n$0.99/oz\nFolgers Classic Roast Ground Coffee\n9.6 Ounces\nS...",
+    "source": "web",
+    "title": "folger",
+    "url": "https://www.kroger.com/q/folger"
+   },
+   {
+    "date": "2026-10-28",
+    "last_updated": "2026-10-31",
+    "place_metadata": null,
+    "snippet": "Kroger\n...\n# coff\n## 458 results\n...\nFolgers Classic Roast Ground Coffee, Medium Roast\n25.9 Ounces\nSNAP EBT\nLow Stock\nEveryday Low Price\n$14.49$14.49\n$0.50/oz\n...\nFolgers Classic Roast Medium Roast Ground Coffee\n40.3 Ounces\nSNAP EBT\nLow Stock\n...\nFolgers Classic Roast Ground Coffee, Medium Roast\n33....",
+    "source": "web",
+    "title": "coff",
+    "url": "https://www.kroger.com/q/coff"
+   },
+   {
+    "date": "2025-11-03",
+    "last_updated": "2025-11-03",
+    "place_metadata": null,
+    "snippet": "Folgers Classic Roast Ground Coffee, Medium Roast, 9.6 oz - Kroger\nat Rio Hill\n| 1980 Rio Hill Ctr\n...\n3. Folgers Classic Roast Ground Coffee, Medium Roast\nItem 1 of 5 is selected.\n# Folgers Classic Roast Ground Coffee, Medium Roast\n4.13(967)View All Reviews\n9.6 ozUPC: 0002550030401\nLocated in AISLE...",
+    "source": "web",
+    "title": "Folgers Classic Roast Ground Coffee, Medium Roast, 9.6 oz - Kroger",
+    "url": "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030401"
+   },
+   {
+    "date": "2026-02-18",
+    "last_updated": "2026-10-20",
+    "place_metadata": null,
+    "snippet": "Folgers Classic Roast Ground Coffee, Medium Roast, 33.7 Ounces - Kroger\nat Harrisonburg\n...\n250 Item Limit Exceeded\n...\n4. Folgers Classic Roast Ground Coffee, Medium Roast\n...\n# Folgers Classic Roast Ground Coffee, Medium Roast\n4.08 1045\nUPC: 0002550030418\nLocated in AISLE 10\nOut of Stock\n$20.99$20...",
+    "source": "web",
+    "title": "Folgers Classic Roast Ground Coffee, Medium Roast, 33.7 ...",
+    "url": "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030418"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-26",
+    "place_metadata": null,
+    "snippet": "# ground coffee folger\n## 404 results\n404 products loaded\n$15.99$16.98Sale: $15.99 discounted from $16.98\n$0.62/oz\nFolgers Classic Roast Ground Coffee, Medium Roast\n25.9 Ounces\nSNAP EBT\n$9.99 Each, Limit 5, Saturday thru MondayView Offer\n...\nFolgers Classic Roast Medium Roast Ground Coffee\n40.3 Ounc...",
+    "source": "web",
+    "title": "ground coffee folger",
+    "url": "https://www.kroger.com/q/ground+coffee+folger"
+   },
+   {
+    "date": "2026-10-10",
+    "last_updated": "2026-10-15",
+    "place_metadata": null,
+    "snippet": "FOLGERS 30.5 OUNCE CAFFEINATED GROUND CLASSIC ROAST, 30.5 oz - Kroger\nat Harrisonburg\n...\n250 Item Limit Exceeded\n...\n4. FOLGERS 30.5 OUNCE CAFFEINATED GROUND CLASSIC ROAST\n...\n# FOLGERS 30.5 OUNCE CAFFEINATED GROUND CLASSIC ROAST\n4.08 1026\nUPC: 0002550020421\n30.5 oz\n$16.99$16.99\n$0.56/oz\n...\n## Pro...",
+    "source": "web",
+    "title": "Kroger - FOLGERS 30.5 OUNCE CAFFEINATED GROUND CLASSIC ROAST, 30.5 oz",
+    "url": "https://www.kroger.com/p/folgers-classic-roast-medium-ground-coffee/0002550020421"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 30,
+   "cost": {
+    "input_tokens_cost": 0.00139,
+    "output_tokens_cost": 0.00024,
+    "request_cost": 0.0025,
+    "total_cost": 0.00413
+   },
+   "prompt_tokens": 128,
+   "search_context_size": "low",
+   "total_tokens": 158
+  }
+ }
+}

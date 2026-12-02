@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.ebay.com/itm/395918484627",
+  "https://www.ebay.com/itm/305078067597",
+  "https://www.ebay.com/itm/375808778533",
+  "https://www.ebay.com/itm/145181740549",
+  "https://www.ebay.com/itm/256635953978",
+  "https://developer.ebay.com/DevZone/XML/Docs/Reference/eBay/extra/gtsllrlst.rspns.itmarry.itm.vrtns.vrtn.sllngstts.hghbddr.st.html",
+  "https://community.ebay.com/forum/ask-a-mentor-57913/topic/how-to-search-item-number-84156/",
+  "https://www.developer.ebay.com/devzone/merchant-data/CallRef/extra/ordrrprt.rspns.ordrarry.ordr.trnsctnarry.trnsctn.itm.st.html",
+  "https://www.developer.ebay.com/Devzone/XML/docs/Reference/eBay/extra/gtmybybyng.rspns.bdlst.itmarry.itm.st.html",
+  "https://developer.ebay.com/support/kb-article?KBid=2017"
+ ],
+ "cited_store": true,
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: error",
+ "cost_usd": 0.00513,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: error",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.ebay.com/itm/395918484627",
+   "https://www.ebay.com/itm/305078067597",
+   "https://www.ebay.com/itm/375808778533",
+   "https://www.ebay.com/itm/145181740549",
+   "https://www.ebay.com/itm/256635953978",
+   "https://developer.ebay.com/DevZone/XML/Docs/Reference/eBay/extra/gtsllrlst.rspns.itmarry.itm.vrtns.vrtn.sllngstts.hghbddr.st.html",
+   "https://community.ebay.com/forum/ask-a-mentor-57913/topic/how-to-search-item-number-84156/",
+   "https://www.developer.ebay.com/devzone/merchant-data/CallRef/extra/ordrrprt.rspns.ordrarry.ordr.trnsctnarry.trnsctn.itm.st.html",
+   "https://www.developer.ebay.com/Devzone/XML/docs/Reference/eBay/extra/gtmybybyng.rspns.bdlst.itmarry.itm.st.html",
+   "https://developer.ebay.com/support/kb-article?KBid=2017"
+  ],
+  "created": 1796068322,
+  "id": "resp_dc8f1dfe-ba8a-4ded-92ff-5c76f75e455c",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": "2025-01-01",
+    "last_updated": "2025-03-13",
+    "place_metadata": null,
+    "snippet": "## Coverage:Read item description or contact seller for details. See all detailsSee all details on coverage(Not eligible for eBay purchase protection programs)\nSeller assumes all responsibility for this listing.\neBay item number:395918484627",
+    "source": "web",
+    "title": "| eBay",
+    "url": "https://www.ebay.com/itm/395918484627"
+   },
+   {
+    "date": "2025-01-01",
+    "last_updated": "2025-03-14",
+    "place_metadata": null,
+    "snippet": "## Coverage:Read item description or contact seller for details. See all detailsSee all details on coverage(Not eligible for eBay purchase protection programs)\nSeller assumes all responsibility for this listing.\neBay item number:305078067597",
+    "source": "web",
+    "title": "| eBay",
+    "url": "https://www.ebay.com/itm/305078067597"
+   },
+   {
+    "date": "2025-02-12",
+    "last_updated": "2025-02-14",
+    "place_metadata": null,
+    "snippet": "Back to home page|Listed in category:\n...\nThis listing was ended by the seller on Wed, Feb 12 at 10:59 PM because the item is no longer available.\n...\n# 1US $19.79Condition:\n...\n## Shop with confidenceeBay Money Back GuaranteeGet the item you ordered or your money back. Learn moreeBay Money Back Gua...",
+    "source": "web",
+    "title": "1 | eBay",
+    "url": "https://www.ebay.com/itm/375808778533"
+   },
+   {
+    "date": "2025-03-01",
+    "last_updated": "2025-03-14",
+    "place_metadata": null,
+    "snippet": "Back to home page|Listed in category:\nShipping:US $2.85 eBay SpeedPAK Standard.\nInternational shipment of items may be subject to customs processing and additional charges.Located in: HN, ChinaDelivery:Estimated between Tue, Apr 1 and Mon, Apr 7 to 20147This item has an extended handling time and a ...",
+    "source": "web",
+    "title": "· | eBay",
+    "url": "https://www.ebay.com/itm/145181740549"
+   },
+   {
+    "date": "2025-01-01",
+    "last_updated": "2025-03-26",
+    "place_metadata": null,
+    "snippet": "## Coverage:Read item description or contact seller for details. See all detailsSee all details on coverage(Not eligible for eBay purchase protection programs)\nSeller assumes all responsibility for this listing.\neBay item number:256635953978",
+    "source": "web",
+    "title": "Oops! Looks like we're having trouble connecting to our server.",
+    "url": "https://www.ebay.com/itm/256635953978"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-02-25",
+    "place_metadata": null,
+    "snippet": "### Applicable values for GetSellerListResponse.ItemArray.Item.Variations.Variation.SellingStatus.HighBidder.Site\n...\n(http://www.ebay.com)",
+    "source": "web",
+    "title": "Applicable values for GetSellerListResponse.ItemArray.Item.Variations.Variation.SellingStatus.HighBidder.Site",
+    "url": "https://developer.ebay.com/DevZone/XML/Docs/Reference/eBay/extra/gtsllrlst.rspns.itmarry.itm.vrtns.vrtn.sllngstts.hghbddr.st.html"
+   },
+   {
+    "date": "2023-08-24",
+    "last_updated": "2026-11-30",
+    "place_metadata": null,
+    "snippet": "## Categories\n##### How to search item number\nIf the listing is current and indexed, you can search by item number by entering the number directly into the search bar.\nIf you are using a browser, you can open an item using a link like this:\nhttps://www.ebay.com/itm/234695653990\nJust paste your own i...",
+    "source": "web",
+    "title": "How to search item number | Ask a Mentor",
+    "url": "https://community.ebay.com/forum/ask-a-mentor-57913/topic/how-to-search-item-number-84156/"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-18",
+    "place_metadata": null,
+    "snippet": "Applicable values for OrderReportResponse.OrderArray.Order.TransactionArray.Transaction.Item.Site\n...\n### Applicable values for OrderReportResponse.OrderArray.Order.TransactionArray.Transaction.Item.Site",
+    "source": "web",
+    "title": "Applicable values for OrderReportResponse.OrderArray.Order.TransactionArray.Transaction.Item.Site",
+    "url": "https://www.developer.ebay.com/devzone/merchant-data/CallRef/extra/ordrrprt.rspns.ordrarry.ordr.trnsctnarry.trnsctn.itm.st.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-30",
+    "place_metadata": null,
+    "snippet": "Applicable values for GetMyeBayBuyingResponse.BidList.ItemArray.Item.Site\n### Applicable values for GetMyeBayBuyingResponse.BidList.ItemArray.Item.Site",
+    "source": "web",
+    "title": "Applicable values for GetMyeBayBuyingResponse.BidList.ItemArray.Item.Site",
+    "url": "https://www.developer.ebay.com/Devzone/XML/docs/Reference/eBay/extra/gtmybybyng.rspns.bdlst.itmarry.itm.st.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2025-11-03",
+    "place_metadata": null,
+    "snippet": "## Advanced Search\nYou can use GetMyeBaySelling api to retrieve the list of the eBay removed items showing in your My eBay Unsold view:\n...\n<Item> <BuyItNowPrice currencyID=\"AUD\">39.99</BuyItNowPrice> <ItemID>150748035733</ItemID> <ListingDetails> <ConvertedBuyItNowPrice currencyID=\"USD\">43.21</Conv...",
+    "source": "web",
+    "title": "Submit Feedback",
+    "url": "https://developer.ebay.com/support/kb-article?KBid=2017"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 18,
+   "cost": {
+    "input_tokens_cost": 0.00112,
+    "output_tokens_cost": 0.00019,
+    "request_cost": 0.0025,
+    "total_cost": 0.00381
+   },
+   "prompt_tokens": 114,
+   "search_context_size": "low",
+   "total_tokens": 132
+  }
+ }
+}

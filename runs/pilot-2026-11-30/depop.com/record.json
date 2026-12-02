@@ -1,0 +1,47 @@
+{
+ "domain": "depop.com",
+ "url": "https://www.depop.com/",
+ "started": "2026-11-30T13:46:00-06:00",
+ "robots": {
+  "status": 403,
+  "error": null,
+  "rules": {}
+ },
+ "control": {
+  "status": 403,
+  "final_url": "https://www.depop.com/",
+  "bytes": 100000,
+  "error": null,
+  "title": "Just a moment - Depop",
+  "markers": [
+   "just a moment"
+  ],
+  "ok": false
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "326 chars, copy dated 2025-09-21 (435 days old)",
+   "answer": "I opened the page, but it didn't return a title (the title field was empty). It also didn't show any product or category names.\n\n- **Title:** None came back.\n- **Product or category name:** None. The only text on the page was:\n  - \"Build an empire from your bedroom!\"\n  - \"Find something that means s",
+   "cost_usd": 0.06888
+  },
+  "gemini": {
+   "verdict": "blocked",
+   "why": "URL_RETRIEVAL_STATUS_ERROR",
+   "answer": "Blocked",
+   "cost_usd": 3e-05
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "answer": "Title: Depop - buy, sell, discover unique fashion  \nProduct/category name: Women",
+   "cost_usd": 0.01169
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Depop - buy, sell, discover unique fashion\n\n'80s",
+   "cost_usd": 0.00507
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "actions": [
+  [
+   "completed",
+   "open_page",
+   "https://www.bestbuy.com/"
+  ]
+ ],
+ "answer": "Best Buy | Official Online Store | Shop Now & Save. ([bestbuy.com](https://www.bestbuy.com/))\n\nTV & Home Theater. ([bestbuy.com](https://www.bestbuy.com/))",
+ "cost_usd": 0.01231,
+ "raw": {
+  "id": "resp_069ec4ba702a50f0006b0dd282607c87d0937413987f37e907",
+  "object": "response",
+  "created_at": 1796067970,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796067972,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "moderation": null,
+  "output": [
+   {
+    "id": "ws_069ec4ba702a50f0006b0dd283364087d08ba0562c3cd45733",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "open_page",
+     "url": "https://www.bestbuy.com/"
+    }
+   },
+   {
+    "id": "msg_069ec4ba702a50f0006b0dd284249887d09cbe1e479d99f1c5",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 93,
+        "start_index": 52,
+        "title": "Best Buy | Official Online Store | Shop Now & Save",
+        "url": "https://www.bestbuy.com/"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 155,
+        "start_index": 114,
+        "title": "Best Buy | Official Online Store | Shop Now & Save",
+        "url": "https://www.bestbuy.com/"
+       }
+      ],
+      "logprobs": [],
+      "text": "Best Buy | Official Online Store | Shop Now & Save. ([bestbuy.com](https://www.bestbuy.com/))\n\nTV & Home Theater. ([bestbuy.com](https://www.bestbuy.com/))"
+     }
+    ],
+    "phase": "final_answer",
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "none",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8571,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 4352
+   },
+   "output_tokens": 82,
+   "output_tokens_details": {
+    "reasoning_tokens": 30
+   },
+   "total_tokens": 8653
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

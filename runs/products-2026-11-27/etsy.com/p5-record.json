@@ -1,0 +1,60 @@
+{
+ "domain": "etsy.com",
+ "url": "https://www.etsy.com/listing/1736171915",
+ "idx": 5,
+ "at": "2026-11-27T08:23:56-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "16216 chars, copy dated 2026-11-27 (0 days old)",
+   "parsed": true,
+   "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+   "price": 53.0,
+   "price_raw": "$53.00",
+   "stock": "OUT OF STOCK",
+   "opened": "YES",
+   "retrieved_at": "2026-11-27T14:24:00+00:00",
+   "age_days": 0,
+   "cost_usd": 0.13028
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+   "price": 53.0,
+   "price_raw": "$53.00",
+   "stock": "OUT OF STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00235
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+   "price": 53.0,
+   "price_raw": "$53.00",
+   "stock": "OUT OF STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01224
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00514
+  }
+ }
+}

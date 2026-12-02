@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.kroger.com/p/kroger-original-medium-roast-ground-coffee/0001111015000",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page is blocked",
+ "finish": "STOP",
+ "cost_usd": 8e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page is blocked",
+       "thoughtSignature": "EqkBCqYBAVjVB3thC9QwaKhILGi9BYFtdAfbf5r2AL2NsSl+ZrlWESAOHXjgNGivmZAy6E1ZmV+wwL4cKx63o0XpdKSbHCFYBxYmmN4h3++al0aUjSRWw1z3/usL/vkpFR7ftkiZTRs5bTpKZdOoQOkb5NgMLO0Elnx6ubtxBeb3M4VEUYA8pV3gDqAJz6YsHukiiSRtmI7Q3TLpgZ0MiqGekf1rt2pW1ZmPqQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.kroger.com/p/kroger-original-medium-roast-ground-coffee/0001111015000",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 145,
+   "candidatesTokenCount": 71,
+   "totalTokenCount": 547,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 145
+    }
+   ],
+   "toolUsePromptTokenCount": 331,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 331
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "lJcJa-VYs4uq2w-op5BQ"
+ }
+}

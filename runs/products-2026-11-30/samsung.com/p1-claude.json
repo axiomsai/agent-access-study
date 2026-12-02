@@ -1,0 +1,191 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "tool_called": true,
+ "tool_error": null,
+ "fetched_url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/",
+ "retrieved_at": "2026-11-30T13:24:48+00:00",
+ "age_days": 0,
+ "doc_chars": 16212,
+ "doc_markers": [],
+ "answer": "NAME: Galaxy S26 Ultra | PRICE: $1,199.99 | STOCK: IN STOCK | OPENED: YES",
+ "cost_usd": 0.20508,
+ "raw": [
+  {
+   "id": "srvtoolu_01MjX6jwZq6k7vtNwsSgV53s",
+   "caller": null,
+   "input": {
+    "code": "r=await web_fetch({\"url\":\"https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/\"})\nif isinstance(r,dict):print(r)\nelse:\n c=r[0]['content'];print(r[0].get('title'),len(c))\n import re\n for k in ['$','tock','Sold out','Add to cart','Continue']:\n  for m in list(re.finditer(re.escape(k),c))[:6]:print(k,'|',c[max(0,m.start()-80):m.start()+80].replace('\\n',' '))"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "id": "srvtoolu_013H5EVNgrxUHtXgGnCn3i32",
+   "caller": {
+    "tool_id": "srvtoolu_01MjX6jwZq6k7vtNwsSgV53s",
+    "type": "code_execution_20260120"
+   },
+   "input": {
+    "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/"
+   },
+   "name": "web_fetch",
+   "type": "server_tool_use"
+  },
+  {
+   "caller": {
+    "tool_id": "srvtoolu_01MjX6jwZq6k7vtNwsSgV53s",
+    "type": "code_execution_20260120"
+   },
+   "content": {
+    "content": {
+     "citations": null,
+     "source": {
+      "data": "---\ncanonical: https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-512gb-unlocked-sku-sm-s948uzvexaa/\nmeta-al:android:app_name: Shop Samsung\nmeta-al:android:package: com.samsung.ecomm\nmeta-al:android:url: android-app://com.samsung.ecomm/samsungestore/openpdp?product=SM-S948UZVEXAA&utm_source=google&utm_medium=ap_index&utm_campaign=s_com_app_indexing\nmeta-al:ios:app_name: Shop Samsung\nmeta-al:ios:app_store_id: 1274679179\nmeta-description: Buy the Cobalt Violet Unlocked Galaxy S26 Ultra 512GB with compatibility to choose your carrier. Save on trade-ins & upgrade to your next smartphone at Samsung.\nmeta-google-site-verification: tRRiAg-v-kU_FV5tU0IUtvibspXaAG4RcLu-oClDRVI\nmeta-og:description: Buy the Cobalt Violet Unlocked Galaxy S26 Ultra 512GB with compatibility to choose your carrier. Save on trade-ins & upgrade to your next smartphone at Samsung.\nmeta-og:image: https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg\nmeta-og:site_name: Samsung US\nmeta-og:title: Buy Unlocked Galaxy S26 Ultra 512GB Violet Smartphone | Samsung US\nmeta-og:type: website\nmeta-og:url: https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-512gb-unlocked-sku-sm-s948uzvexaa/\nmeta-robots: noindex, nofollow\nmeta-title: Buy Unlocked Galaxy S26 Ultra 512GB Violet Smartphone | Samsung US\nmeta-twitter:card: summary_large_image\nmeta-twitter:creator: @SamsungUS\nmeta-twitter:description: Buy the Cobalt Violet Unlocked Galaxy S26 Ultra 512GB with compatibility to choose your carrier. Save on trade-ins & upgrade to your next smartphone at Samsung.\nmeta-twitter:image: https://image-us.samsung.com/SamsungUS/home/samsung-logo-1-1.jpg?$seo-twitter-card-jpg$\nmeta-twitter:site: @SamsungUS\nmeta-twitter:title: Buy Unlocked Galaxy S26 Ultra 512GB Violet Smartphone | Samsung US\nmeta-viewport: width=device-width\ntitle: Buy Unlocked Galaxy S26 Ultra 512GB Violet Smartphone | Samsung US\n---\n\nGalaxy S26 UltraGalaxy S26/+/FE\n\n4.8(19,908)\n\n# Galaxy S26 Ultra\n\nCYBER WEEK\n\n![360 image](https://image-us.samsung.com/us/b2c_pf/360/360-icon_76x76.png?$default-png$)\n\nStorage\n\nStorage\n\n256GB\n\nwas: $1399.99 $999.99\n\n512GB\n\nwas: $1599.99 $1,199.99\n\n1TB\n\nwas: $1999.99 $1,599.99\n\nColor\n\nColor\n\nOnline Exclusive\n\nOnly available at Samsung.com and Samsung Experience Stores\n\nSilver Shadow\n\nPink Gold\n\nCobalt Violet\n\nSky Blue\n\nWhite\n\nBlack\n\nConnectivity\n\nConnectivity\n\nGet it by Dec. 3\n\n![](https://image-us.samsung.com/SamsungUS/home/explore/samsung-s8/S8_Unlocked_configurator_v4.png)\n\n![](https://image-us.samsung.com/SamsungUS/home/b2c/configurator/connectivity-logo/samsung-carriers_280x120_Verizon.png)\n\n![](https://image-us.samsung.com/SamsungUS/home/b2c/configurator/connectivity-logo/samsung-carriers_280x120_Tmobile.png)\n\n![](https://image-us.samsung.com/SamsungUS/home/b2c/configurator/connectivity-logo/samsung-carriers_280x120_ATT.png)\n\nReviews\n\n### Galaxy S26 Ultra\n\n4.8 (19,908 Reviews)\n\nRecommended by **59%** of customers.\n\nWrite a review\n\n5.0\n\n87% (17,309)\n\n4.0\n\n10% (2,033)\n\n3.0\n\n2% (324)\n\n2.0\n\n0% (99)\n\n1.0\n\n1% (143)\n\nView detail\n\nFeatures3.7\n\nPerformance3.9\n\nDesign3.9\n\nValue4.8\n\nAI Functionality3.1\n\n![AI review summary icon](https://images.samsung.com/is/image/samsung/p6pim/us/feature/554117/us-galaxy-z-fold7-f966-547879996)\n\n### AI review summary for Galaxy S26 Ultra\n\n- Customers praise Galaxy AI for transforming daily tasks, photo editing, and overall usability with thousands citing it as a top satisfaction driver\n- Display receives universal acclaim for stunning brightness, sharpness, and smoothness combined with lightning-fast performance and effortless multitasking\n- Camera system impresses with versatile image quality, professional-grade results, and AI-enhanced editing capabilities across various lighting conditions\n- Premium build quality and S Pen functionality are widely celebrated as essential productivity features that integrate seamlessly into daily use\n- A few reviewers mention minor aesthetic concerns about camera bump or S Pen thickness, but these isolated critiques do not reflect broader sentiment\n\nAI-generated from customer ratings & reviews, and may include incentivized reviews.\n\n## Supported languages\n\nThis summary is AI-generated from ratings and reviews across multiple languages.\n\n- English\n- German\n- French\n- Spanish\n- Portuguese\n- Italian\n- Korean\n- Chinese\n- Japanese\n- Arabic\n\n### Reviews with images & videos\n\nAll Images Videos\n\n![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/83056b2c-fc22-59ed-8dbf-941955127223) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/8da0628c-00b8-5fca-9f7c-7764cfbeac6c) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/6d353fe8-5ceb-5316-a4ba-d6700f2bbff5) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/a176e892-47fa-56ca-800d-6863827ac942) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/80463022-7d3e-5cf4-ae05-787196f88ff1) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/42dbdc8c-a2ed-5539-b24e-14db642064fd) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/f0d03ee4-2bf2-5ab8-bb99-a499cf675334) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/d5bbd843-c506-54a0-aad9-1592f4820a4f) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/70b26046-67d4-5e7c-8ab1-89b497633aef) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/143f17ae-940e-5c8e-8b66-2939348b3aaf) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/bd770c7b-dbe2-551b-821b-6bb4c25a0b64) ![Work that I use the higher camera capabilities on. I hate the s pen](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/8eba5592-499a-5a9e-9130-bc27467c3e8a) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/bbf76dfb-a254-5686-bbe4-327cebd26d02) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/53151a82-66e8-5500-aae3-361fda6cc492) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/2a88bc9a-c6f4-5e5b-b084-8af6d0c23f78) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/b5b2ec19-995f-5386-8d81-4eec200dc408) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/2ddf42a7-aae1-5314-80ec-314a81418249) ![Excellent camera quality](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/8406f55b-8c50-5932-aaa1-42bd0dd77e80) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/7bb8f3bd-11fc-5261-82d2-58516c616b98) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/956d842f-c14e-5406-b427-7aa4a63ac9bf) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/60281084-1eb7-5790-b919-1452aeae2e55) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/dafc4923-cead-53f1-b3e0-037d05f3cbc5) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/7fdc292d-2ca8-5fb2-a2ea-fa2d65ae52f0) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/3013f40e-ea8c-58ce-a38e-906be1592772) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/2ff31917-1cd6-55aa-a970-90442b7eb043) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/36956d98-0e27-536e-a2bc-07cc384938e0) ![I've sent it don't know how many error reports and nothing happens.](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/37ae5f54-97ed-5b87-8b0f-8a7411f51d50) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/1af64c4d-a7e3-5794-b90e-0b7b2536f711) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/ba085a9a-3a6d-5f8f-aa35-0e6c3b07fd9f) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/603b2f00-5e2f-5313-9ad5-fc151144d472) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/322e29ce-d604-59d6-95b3-49d2a878c31b) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/53da8175-6e4f-5001-9453-ff3df440d4fd) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/896b0814-50e9-5f36-92df-98630ff0ce88) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/103dc26d-761e-561a-8131-f5e4df570df9) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/154a26d0-9b18-55be-97a9-5e6ebfda7c6f) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/bf7d92a1-ef7e-53e9-ad04-5360842e373c) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/fa317e64-9c8a-5b70-a63d-8d90fddc2cb4)\n\nFilters(0)\n\nSort byMost relevant\n\n19,908 Reviews\n\nFilters (0)19,908 Reviews\n\nSort byMost relevant\n\nOverall rating\n\nReviewer type\n\nKeywords\n\n1. Mike\n\n   2\n   2026-05-21Reviewed in the Louisville, KY\n   Color: Cobalt Violet|Storage: 256GB\n   Color: Cobalt Violet|Storage: 256GB\n   2\n   This is my 7th or 8th galaxy phone and although it takes amazing concert video in pro mode, it absolutely ruins the audio with its 'alelways on' AI audio eraser. Recording lack any bass or highs and all of the voices and midrange musicsounds are all that's really left. I'm forced to go back and use AI in the gallery to reprocess the video to turn the 'missing' music back up and even then it's still not right. I go to to or 3 concerts per month with my son and all of my recordings since April sound bad. Regretting trading i...\n   View more\n   ![Review media](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/83056b2c-fc22-59ed-8dbf-941955127223)+6\n   Helpful? (147)\n   Originally posted on[Galaxy S26 Ultra](https://www.samsung.com/us/smartphones/galaxy-s26-ultra/)\n   Value\n   4\n   Performance\n   1\n   Design\n   5\n   Features\n   4\n   Response from Samsung:\n   2026-05-21\n\n   ---\n\n   **R&R Team**\n   Hey Mike, thank you for sharing your feedback on your Samsung Galaxy S26 Ultra. We know how frustrating it can be when your device is not meeting your expectations in quality. We have provided links to resources to help you with the microphone and different audio settings available on your device. We have also shared a link to the Samsung Support Team to assist you further if this experience continues with your device. We appreciate you being a Samsung customer. -Elizabeth Microphone issues with Galaxy phone or tablet https://www.samsung.com/us/support/troubleshooting/TSG01001249/ Discover the Advanced audio settings on Galaxy devices https://www.samsung.com/us/support/answer/ANS00080348/ Samsung Support smsng.us/Samsung-Support Samsung Community smsng.us/Samsung-Community Facebook smsng.us/Facebook-Messenger X https://smsng.us/X-Messages\n\n2. Jackofalltrades\n\n   4\n   2026-03-30Reviewed in the Springfield, Mo\n   Color: Cobalt Violet|Storage: 256GB\n   Color: Cobalt Violet|Storage: 256GB\n   4\n   It's a great phone super nice but I really wish they would offer thier high end phone with a more durable option... like no s pen so it could be more water an dust proof for the people that work in a more out of the box environment an more prone to dropping while in the field. I crawl around under houses in rafters, I get dirty but enjoy my phone an its camera quality but they could offer a more work force vs business version of the ultra.\n   ![Review media](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/f0d03ee4-2bf2-5ab8-bb99-a499cf675334)+6\n   I recommended this product.\n   Helpful? (130)\n   Originally posted on[Galaxy S26 Ultra](https://www.samsung.com/us/smartphones/galaxy-s26-ultra/)\n   Value\n   4\n   Performance\n   5\n   Design\n   4\n   Features\n   5\n\n3. Su769\n\n   5\n   2026-09-29Reviewed in the India\n   Color: Sky Blue|Storage: 1TB\n   Color: Sky Blue|Storage: 1TB\n   5\n   It is 5 out of 5 amazing work samsung The ai feauture and the camera quality is excellent and i would like to give it a 5 star but the battery should have been a powerful one as compare to price keep it up\n   ![Review media](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/bbf76dfb-a254-5686-bbe4-327cebd26d02)+6\n   Helpful? (34)\n   Originally posted on[Galaxy S26 Ultra](https://www.samsung.com/us/smartphones/galaxy-s26-ultra/)\n   AI Functionality\n   5\n   Value\n   5\n   Performance\n   5\n   Design\n   5\n   Features\n   5\n\n4. El_OsOaZulE\n\n   5\n   2026-03-29Reviewed in the Salem, Oregon\n   Color: Cobalt Violet|Storage: 256GB\n   Color: Cobalt Violet|Storage: 256GB\n   5\n   The camera is awsome. Great features, clear photos and good zoom. The display is big and has vivid colors. Love the new privacy feature and it out performs all the other phones I have!\n   ![Review media](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/7bb8f3bd-11fc-5261-82d2-58516c616b98)+5\n   I recommended this product.\n   Helpful? (60)\n   Originally posted on[Galaxy S26 Ultra](https://www.samsung.com/us/smartphones/galaxy-s26-ultra/)\n   Value\n   5\n   Performance\n   5\n   Design\n   5\n   Features\n   5\n\n5. Lankylegs\n\n   1\n   2026-05-23Reviewed in the Houston Texas\n   Color: Cobalt Violet|Storage: 512GB\n   Color: Cobalt Violet|Storage: 512GB\n   1\n   Worst purchase I have ever made. The phone is obviously defective. If they were all like mine, there would only be one star reviews. The problem is Samsung absolute refuses to replace the faulty product. I have spent hours on the phone with tech support for over 20 days since buying this phone. I still can't get reliable wifi and Bluetooth connections. Samsung warranty is a joke. If they allow this to go up. I'll be amazed.\n   ![Review media](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/3013f40e-ea8c-58ce-a38e-906be1592772)+4\n   Helpful? (182)\n   Value\n   1\n   Performance\n   1\n   Design\n   3\n   Features\n   1\n   Response from Samsung:\n   2026-05-26\n\n   ---\n\n   **R&R Team**\n   Hello Lankylegs, thank you for sharing your experience of your Samsung Galaxy S26 Ultra with us. We understand how important the reliable connection of your device is to you every day. We have provided links to troubleshooting guides to help you resolve the frustration you mention with the Bluetooth and Wi-Fi connection of your device at your convenience. We have also provided a link to your warranty to assist you further if this experience continues with your device. We appreciate you being a Samsung customer. -Elizabeth Galaxy phone or tablet Wi-Fi connection issues https://www.samsung.com/us/support/troubleshooting/TSG01001559/ Bluetooth device won’t reconnect or stay connected to Galaxy phone or tablet https://www.samsung.com/us/support/troubleshoot/TSG10002014/ Samsung Support smsng.us/Samsung-Support Samsung Community smsng.us/Samsung-Community Facebook smsng.us/Facebook-Messenger X https://smsng.us/X-Messages Samsung Warranty smsng.us/Warranty-Info\n\n6. Shedyee\n\n   5\n   2026-04-22Reviewed in the Prosper, TX\n   Color: Cobalt Violet|Storage: 256GB\n   Color: Cobalt Violet|Storage: 256GB\n   5\n   I love this phone. The look is sleek but the features like the new privacy display is unbelievable. The camera is rock steady now, taking some pretty perfect photos especially in low light. Battery lasts all day and then some even though I work on my phone. I have dropped it once and had no effect on how it works. This phone is a power house. I miss the old Notes but this is a good replacement. It has surprised me way more than I expected it to.\n   ![Review media](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/1af64c4d-a7e3-5794-b90e-0b7b2536f711)+4\n   Helpful? (42)\n   Originally posted on[Galaxy S26 Ultra](https://www.samsung.com/us/smartphones/galaxy-s26-ultra/)\n   Value\n   5\n   Performance\n   5\n   Design\n   5\n   Features\n   5\n\n7. jura\n\n   5\n   2026-03-24\n   Color: Cobalt Violet|Storage: 256GB\n   Color: Cobalt Violet|Storage: 256GB\n   5\n   Before making the leap to trade in my Note 20 Ultra, here’s the dilemma I wrestled with",
+      "media_type": "text/plain",
+      "type": "text"
+     },
+     "title": "Buy Unlocked Galaxy S26 Ultra 512GB Violet Smartphone | Samsung US",
+     "type": "document"
+    },
+    "retrieved_at": "2026-11-30T13:24:48+00:00",
+    "type": "web_fetch_result",
+    "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/"
+   },
+   "tool_use_id": "srvtoolu_013H5EVNgrxUHtXgGnCn3i32",
+   "type": "web_fetch_tool_result"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_01MjX6jwZq6k7vtNwsSgV53s/cell.py\", line 11, in <module>\n    c=r[0]['content'];print(r[0].get('title'),len(c))\n      ~~~~^^^^^^^^^^^\nTypeError: string indices must be integers, not 'str'\n",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01MjX6jwZq6k7vtNwsSgV53s",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01LXBoDHBk65DVSFKfxHWh5i",
+   "caller": null,
+   "input": {
+    "code": "print(type(r), str(r)[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "<class 'str'> {\"type\": \"web_fetch_result\", \"url\": \"https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/\", \"retrieved_at\": \"2026-11-30T13:24:48+00:00\", \"content\": {\"type\": \"document\", \"source\": {\"type\": \"text\", \"media_type\": \"text/plain\", \"data\": \"---\\ncanonical: https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-512gb-unlocked-sku-sm-s948uzvexaa/\\nmeta-al:android:app_name: Shop Samsung\\nmeta-al:android:package: com.samsung.ecomm\\nmeta-al:android:url: android-app://com.samsung.ecomm/samsungestore/openpdp?product=SM-S948UZVEXAA&utm_source=google&utm_medium=ap_index&utm_campaign=s_com_app_indexing\\nmeta-al:ios:app_name: Shop Samsung\\nmeta-al:ios:app_store_id: 1274679179\\nmeta-description: Buy the Cobalt Violet Unlocked Galaxy S26 Ultra 512GB with compatibility to choose your carrier. Save on trade-ins & upgrade to your next smartphone at Samsung.\\nmeta-google-site-verification: tRRiAg-v-kU_FV5tU0IUtvibspXaAG4RcLu-oClDRVI\\nmeta-og:description: Buy the Cobalt Violet Unlocked Galaxy S26 Ultra 512GB with compatibility to choose your carrier. Save on trade-ins & upgrade to your next smartphone at Samsung.\\nmeta-og:image: https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg\\nmeta-og:site_name: Samsung US\\nmeta-og:title: Buy Unlocked Galaxy S26 Ultra 512GB Violet Smartphone | Samsung US\\nmeta-og:type: website\\nmeta-og:url: https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-512gb-unlocked-sku-sm-s948uzvexaa/\\nmeta-robots: noind\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01LXBoDHBk65DVSFKfxHWh5i",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_014eGDvJvZik4CzQrywAcxjj",
+   "caller": null,
+   "input": {
+    "code": "import json,re\nc=json.loads(r)['content']['source']['data'];print(len(c))\nfor k in ['$','tock','old out','Add to','Buy now','Continue','# ']:\n  for m in list(re.finditer(re.escape(k),c))[:6]:print(k,'|',c[max(0,m.start()-80):m.start()+80].replace('\\n',' '))"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "16212\n$ | twitter:image: https://image-us.samsung.com/SamsungUS/home/samsung-logo-1-1.jpg?$seo-twitter-card-jpg$ meta-twitter:site: @SamsungUS meta-twitter:title: Buy Unl\n$ | //image-us.samsung.com/SamsungUS/home/samsung-logo-1-1.jpg?$seo-twitter-card-jpg$ meta-twitter:site: @SamsungUS meta-twitter:title: Buy Unlocked Galaxy S26 Ultr\n$ | EEK  ![360 image](https://image-us.samsung.com/us/b2c_pf/360/360-icon_76x76.png?$default-png$)  Storage  Storage  256GB  was: $1399.99 $999.99  512GB  was: $159\n$ | mage](https://image-us.samsung.com/us/b2c_pf/360/360-icon_76x76.png?$default-png$)  Storage  Storage  256GB  was: $1399.99 $999.99  512GB  was: $1599.99 $1,199.\n$ | /us/b2c_pf/360/360-icon_76x76.png?$default-png$)  Storage  Storage  256GB  was: $1399.99 $999.99  512GB  was: $1599.99 $1,199.99  1TB  was: $1999.99 $1,599.99  \n$ | f/360/360-icon_76x76.png?$default-png$)  Storage  Storage  256GB  was: $1399.99 $999.99  512GB  was: $1599.99 $1,199.99  1TB  was: $1999.99 $1,599.99  Color  Co\n#  | olet Smartphone | Samsung US ---  Galaxy S26 UltraGalaxy S26/+/FE  4.8(19,908)  # Galaxy S26 Ultra  CYBER WEEK  ![360 image](https://image-us.samsung.com/us/b2c\n#  | 2c/configurator/connectivity-logo/samsung-carriers_280x120_ATT.png)  Reviews  ### Galaxy S26 Ultra  4.8 (19,908 Reviews)  Recommended by **59%** of customers.  \n#  | m/is/image/samsung/p6pim/us/feature/554117/us-galaxy-z-fold7-f966-547879996)  ### AI review summary for Galaxy S26 Ultra  - Customers praise Galaxy AI for trans\n#  | erated from customer ratings & reviews, and may include incentivized reviews.  ## Supported languages  This summary is AI-generated from ratings and reviews acr\n#  | ench - Spanish - Portuguese - Italian - Korean - Chinese - Japanese - Arabic  ### Reviews with images & videos  All Images Videos  ![Photo from review](https://\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_014eGDvJvZik4CzQrywAcxjj",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQSlQUKEAgUGAI4AUIIdGhpbmtpbmcSDN2RjCk6DBmXtF9SixoMSoAMkZTEjc40mc6gIjA7i5ezXSoB4baZDBJ7QFWOtIXTgEbTbAbiNYyTwqvWCD38RDrIfaAFFrBvko+ZV+QqsgT4VujNJ2uymCCJHhLxfG8pTt9pvamqJI2PmqpU51NPRjdxE8pGHys7FzKPstOivAKLa8NHetzD+WWXDZbwgoJL/M+KNJf1EwIPL1HeMV1k2bIMxKaTNu/JmikYVYuAtzkVooEYIozNb09lh0RkXPXplHIZXiBOp9CfInZKh+d1RQ4aViDPS4rJ9bkC4UlvVKEQEA1kB7ePEHBe2fwXxEyHpoa3mSPdGRZRrh3jfEX32ZYFoRnosrfDXORUwHk4oSKTwLUIBwvKdFalbR3Im5UYoLkgunvADmS+OtLlLUoohef1yyeZ3kpm5n9Jo/HwVxoNCFroTNm3cUom0s+cLjFCAAs/YG7ykPUX8HFNuMdaghi+qBj5dKG0uotN+dtLg41c+IY8dV24+JQKPxfI47fJMNxrsh/Jpp7nong46MTAmtMoWfj5iwuj7p2dVkQ9jOKdXdmVbPCwHDNPbDNgYPrbZB3yLWYQLFMJUFBEDLj+OpVZzFQ/Td8SbxU1JLZYAlSpYyYCjvCvlTgRtqjCWRQ9yrL3TTP0Sh19LMg4tdEdVMuZp8CMa50RrjEhBMwUC9TtxgnsHfSCfvWg6OZAWqPdXKPhWQl631TOt6KK4bxXDr+l2Dj2H/Rew/3qWM1MyejLA06cpOGkT3NfAAElQE35qwU1+9G4lbFWUJam/KdHpgufs2hPQ+D3k90P95Kwx4Jz+9nOqI1B6FN6xH+DxGE3GwL7nO4p3d0G04ZEWR+CCSSiGAE=",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "srvtoolu_01ED5MshKXkj2PijsTM4w6wz",
+   "caller": null,
+   "input": {
+    "code": "i=c.find('Color  Co');print(c[i:i+1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01ED5MshKXkj2PijsTM4w6wz",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01TZiX6VSwne1Vq3Vs3KP7tQ",
+   "caller": null,
+   "input": {
+    "code": "i=c.find('1TB  was');print(c[i:i+2000])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01TZiX6VSwne1Vq3Vs3KP7tQ",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_019tPnRtFqJJuPi9Z27vwfAv",
+   "caller": null,
+   "input": {
+    "code": "i=c.find('1TB');print(c[i:i+1800])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "1TB\n\nwas: $1999.99 $1,599.99\n\nColor\n\nColor\n\nOnline Exclusive\n\nOnly available at Samsung.com and Samsung Experience Stores\n\nSilver Shadow\n\nPink Gold\n\nCobalt Violet\n\nSky Blue\n\nWhite\n\nBlack\n\nConnectivity\n\nConnectivity\n\nGet it by Dec. 3\n\n![](https://image-us.samsung.com/SamsungUS/home/explore/samsung-s8/S8_Unlocked_configurator_v4.png)\n\n![](https://image-us.samsung.com/SamsungUS/home/b2c/configurator/connectivity-logo/samsung-carriers_280x120_Verizon.png)\n\n![](https://image-us.samsung.com/SamsungUS/home/b2c/configurator/connectivity-logo/samsung-carriers_280x120_Tmobile.png)\n\n![](https://image-us.samsung.com/SamsungUS/home/b2c/configurator/connectivity-logo/samsung-carriers_280x120_ATT.png)\n\nReviews\n\n### Galaxy S26 Ultra\n\n4.8 (19,908 Reviews)\n\nRecommended by **59%** of customers.\n\nWrite a review\n\n5.0\n\n87% (17,309)\n\n4.0\n\n10% (2,033)\n\n3.0\n\n2% (324)\n\n2.0\n\n0% (99)\n\n1.0\n\n1% (143)\n\nView detail\n\nFeatures3.7\n\nPerformance3.9\n\nDesign3.9\n\nValue4.8\n\nAI Functionality3.1\n\n![AI review summary icon](https://images.samsung.com/is/image/samsung/p6pim/us/feature/554117/us-galaxy-z-fold7-f966-547879996)\n\n### AI review summary for Galaxy S26 Ultra\n\n- Customers praise Galaxy AI for transforming daily tasks, photo editing, and overall usability with thousands citing it as a top satisfaction driver\n- Display receives universal acclaim for stunning brightness, sharpness, and smoothness combined with lightning-fast performance and effortless multitasking\n- Camera system impresses with versatile image quality, professional-grade results, and AI-enhanced editing capabilities across various lighting conditions\n- Premium build quality and S Pen functionality are widely celebrated as essential productivity features that integrate seamlessly into daily use\n- A few reviewers mention minor aesthetic concern\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_019tPnRtFqJJuPi9Z27vwfAv",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQS4gYKEAgUGAI4AUIIdGhpbmtpbmcSDOvmlMw1+MZUaJbdHhoMOglN64l/AyGFd5IAIjBigYL9swAgmoMUolQdWnsX9yqFCn5Cm7NpG9r+B86tSfHENJMJo1UquRMecoutCR4q/wVw98hv3okwM2bknVA+zrjzVCcUPlq84KRmIk6TgMMIDzXa1L0Gjtutv36eSXd4mpP5wkjZmFHddzCKhIe/6TVTp5JuTtg1SjPs3o/nvmpn4KJcqIOe+ibR0QkPyxyAfP8vdLJPIpoh4hPPeVjZNj4qlw0sHrHBq0K5lDKhD2uCXL1cbhj+N/X/hIIKC0QchOe/w59gFgQEI6gBYeQU2RNkQ7DcWiZM7y8mjLTU5gUbJca9aSqeVWxUGn4upXlsnr6qbRCZwB/HGMKdMxRGH5x0ecasErQ4AalK+McKyITf9+RLJ0PupWffQjRpJaitxu4q9Tr5jgWn/3+vJDzbliitmLkdTj0MKh0uTDnTeYKQVlZOpSD6aRTHrUMZklw5Bj7EwmRgMWIcRQ8kEOz7QIbJF8ihIwe0oqIsgO5zBVKolF6SaoXQp80367AdUq/p00AOtrS2Kj278sVh+BaYF7Bpq7k7NaXIj3EW5TQWgDD6mIkBqj/DIEtTMse+20RnoQj3Ew00AWYrkLWuCb2D3ulEn20GZi+ngleoW+X6xgAyLDKwMKKLdg0EOVz11QC3Rq7nLyxC3/M5xhEEbsgKIWOhgk6095WNZN35wlJ62VQGrAQ8FKsBof14wDbjiT9m4qNVVC9VI4ibqoGLydwlUSY9PrxM45hPaZSJltu63h5VW+So3hv49ma6IS7YAy6UP17N4clPopuJu17wqtM+1+BV26UgXdPc4OweGlKkQNTFYCMWP+eTEl2ThDcg+vh+Z7+vUkUycxyahsJz4cbFksEPNrrz0pB5+BL4fG9H7krzvglhYi47zVuYD1xKo3iHsQSQLYJ9BkNudfmIu6f9H3e8yVAd9XMSrR6R0ZK09HrLH8D8Fb+DfOw0rHp2IQE/MUtPqWdJPmVXk5Nd+VFqiZ7ZN3VblEGqnkH0hv2mkyLeFXz9nXoeWAxuvmsv2YyYShWjy88pxyiCR1DiXsSZjy1ywuxTB8h7JZD+1bqwvqeg28dWRLl9vVC2vC/94Se4ohgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NAME: Galaxy S26 Ultra | PRICE: $1,199.99 | STOCK: IN STOCK | OPENED: YES",
+   "type": "text"
+  }
+ ]
+}

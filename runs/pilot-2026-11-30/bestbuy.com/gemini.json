@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.bestbuy.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Best Buy | Official Online Store | Shop Now & Save\n\n**Category Name:** TV & Home Theater",
+ "finish": "STOP",
+ "cost_usd": 0.00083,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Best Buy | Official Online Store | Shop Now & Save\n\n**Category Name:** TV & Home Theater",
+       "thoughtSignature": "EqkBCqYBAVjVB3trIXiLpfwtayEdLFRZeOnYHVmT21EYd7yjmvQjKs3t2ITcLXkSyX0s+VsVKd6Sx7Yn1gZpeEc9Cz5fTozZLGcQ5jBkDuM5QNYhpPz5w5owMA3lTFXNqBkaqsuMfpiRe7eBiBeLwcbi+ZVj9PuqOvsP3E/5rDoLVsMLkQQxp+16DPAWIhFK9mJiR1sXHhWXK5WwngnP4pkMFs8rs6hUk1GYMw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.bestbuy.com/",
+        "title": "Best Buy | Official Online Store | Shop Now & Save"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 66,
+        "text": "**Page Title:** Best Buy | Official Online Store | Shop Now & Save"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 68,
+        "endIndex": 104,
+        "text": "**Category Name:** TV & Home Theater"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.bestbuy.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 54,
+   "totalTokenCount": 8092,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 7976,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7976
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "gNINa56tNJyBkPIPncvvwQk"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.amazon.com/Bounty-Select-Size-Towels-Double/dp/B079T5ZKZ5",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+ "finish": "STOP",
+ "cost_usd": 6e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+       "thoughtSignature": "EqkBCqYBAWkUfRO/MVFEBVncsusBQE+1ca2pIJNEV0RmZyyqpr0htar61KP1WZLn2A++Tl0ERVVnle29ld4elKWmT9JS2Hlz8kWuZ0zKtGtBl2vxKgt3Qo+ZAGDJFN+urFpJdK8b5xmfSmCLpNNdR9btD2S5cJrTL6GQWBskWEP66RfPeb5r6s73V7dS4IAEOv+A7MQOh6ZhqnMqeOR1GnvrNwVIlB39Oz/AMg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.amazon.com/Bounty-Select-Size-Towels-Double/dp/B079T5ZKZ5",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 125,
+   "candidatesTokenCount": 48,
+   "totalTokenCount": 444,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 125
+    }
+   ],
+   "toolUsePromptTokenCount": 271,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 271
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "BdIFa6XOEtmEz7IPzuqmgAI"
+ }
+}

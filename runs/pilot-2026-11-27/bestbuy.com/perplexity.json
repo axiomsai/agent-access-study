@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.bestbuy.com/",
+  "https://www.bestbuy.com/black-friday",
+  "https://www.bestbuy.com/top-deals",
+  "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=43&id=pcat17071&st=categoryid$cat00000",
+  "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=45&id=pcat17071&st=categoryid$cat00000",
+  "https://www.bestbuy.com/site/shop/category",
+  "https://www.bestbuy.com/site/all-iphone/iphone-18-pro-max/pcmcat1788453111010.c?id=pcmcat1788453111010",
+  "https://www.bestbuy.com/site/promo/unique-gifts",
+  "https://www.bestbuy.com/site/electronics/misc/pcmcat144600050035.c?id",
+  "https://www.bestbuy.com/customer/myaccount"
+ ],
+ "cited_store": true,
+ "answer": "Best Buy | Official Online Store | Shop Now & Save — Doorbuster",
+ "cost_usd": 0.00507,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Best Buy | Official Online Store | Shop Now & Save — Doorbuster",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.bestbuy.com/",
+   "https://www.bestbuy.com/black-friday",
+   "https://www.bestbuy.com/top-deals",
+   "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=43&id=pcat17071&st=categoryid$cat00000",
+   "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=45&id=pcat17071&st=categoryid$cat00000",
+   "https://www.bestbuy.com/site/shop/category",
+   "https://www.bestbuy.com/site/all-iphone/iphone-18-pro-max/pcmcat1788453111010.c?id=pcmcat1788453111010",
+   "https://www.bestbuy.com/site/promo/unique-gifts",
+   "https://www.bestbuy.com/site/electronics/misc/pcmcat144600050035.c?id",
+   "https://www.bestbuy.com/customer/myaccount"
+  ],
+  "created": 1795789078,
+  "id": "resp_09900a93-b2a8-4896-aa61-d2dc4738bacb",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": null,
+    "last_updated": "2026-11-26",
+    "place_metadata": null,
+    "snippet": "Best Buy | Official Online Store | Shop Now & Save\n…\n## Shop deals by category\n**Doorbuster**\nOnly $449.99\nSave $350 on HP Omnibook 5 14\" 2K OLED touchscreen laptop, only $449.99 after savings",
+    "source": "web",
+    "title": "Black Friday is here",
+    "url": "https://www.bestbuy.com/"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-25",
+    "place_metadata": null,
+    "snippet": "Best Buy Black Friday Deals 2026.\nThe sale starts now!\n1643 County Road B2Roseville, MN 55113Opens at 9 am\n# Black Friday Deals 2026\n## Shop deals by category\n- Shop Top 100 Deals\n...\n- Cameras, Camcorders & Drones",
+    "source": "web",
+    "title": "Black Friday Deals 2026",
+    "url": "https://www.bestbuy.com/black-friday"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-26",
+    "place_metadata": null,
+    "snippet": "Top Deals & Featured Offers on Electronics - Best Buy\n1643 County Road B2Roseville, MN 55113Open until 10 pm\n# Top Deals\n...\n- Cameras, Camcorders & Drones\n- Wearable Technology",
+    "source": "web",
+    "title": "Top Deals",
+    "url": "https://www.bestbuy.com/top-deals"
+   },
+   {
+    "date": "2026-10-19",
+    "last_updated": "2026-11-14",
+    "place_metadata": null,
+    "snippet": "Best Buy | Official Online Store | Shop Now & Save\n# Best Buy\n## Filters\n...\n## Category\n...\n## Best Buy (772621)\nOpen-Box\nSort by:\nBest Selling\n- ### Roku - Voice Remote Pro (2nd Edition) | Rechargeable Replacement Voice Remote, Backlit Buttons & Hands-Free Voice Controls - Black",
+    "source": "web",
+    "title": "Best Buy | Official Online Store | Shop Now & Save",
+    "url": "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=43&id=pcat17071&st=categoryid$cat00000"
+   },
+   {
+    "date": "2026-10-19",
+    "last_updated": "2026-11-12",
+    "place_metadata": null,
+    "snippet": "Best Buy | Official Online Store | Shop Now & Save\n# Best Buy\n## Filters\n## Get it fast\nShipping · Get it today55423\n## Sold & shipped by\n## Category\n...\n## Best Buy (768186)\nOpen-Box\nSort by:\n- ### PLAUD - Note Pro Smart AI Voice/Audio Recorder - Black\n...\n### Samsung - 65\" Class S95H OLED 4K Glare...",
+    "source": "web",
+    "title": "Official Online Store | Shop Now & Save - Best Buy",
+    "url": "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=cat00000&cp=45&id=pcat17071&st=categoryid$cat00000"
+   },
+   {
+    "date": "2022-11-15",
+    "last_updated": "2026-10-24",
+    "place_metadata": null,
+    "snippet": "Product Collections - Best Buy\n1. Home/\n2. Categories\n# Product Collections\n## Theme Categories\nappliances automotive baby cameras, camcorders & drones cell phones collectibles & memorabilia computers & tablets electric transportation fitness, sports & outdoors gift cards headphones health, wellness...",
+    "source": "web",
+    "title": "Category Directories",
+    "url": "https://www.bestbuy.com/site/shop/category"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-27",
+    "place_metadata": null,
+    "snippet": "iPhone 18 Pro Max - Best Buy\nThanksgiving 24-Hour Flash SaleOne day.\nOnline only.\nEnds today.Shop now\n1643 County Road B2Roseville, MN 55113Opens tomorrow at 6 am\n# iPhone 18 Pro Max\n## Filters",
+    "source": "web",
+    "title": "iPhone 18 Pro Max - Best Buy",
+    "url": "https://www.bestbuy.com/site/all-iphone/iphone-18-pro-max/pcmcat1788453111010.c?id=pcmcat1788453111010"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-11",
+    "place_metadata": null,
+    "snippet": "Unique Gifts to Give: Fun & Unusual Gifts To Give - Best Buy\n1643 County Road B2Roseville, MN 55113Opens at 10 am\n...\n# Unique Gifts (93)\n## Unique gifts for people who have everything.\n### How to come up with unique gift ideas\nThough some say giving a gift card is an easy way out, the truth is it’s...",
+    "source": "web",
+    "title": "Unique Gifts to Give - Best Buy",
+    "url": "https://www.bestbuy.com/site/promo/unique-gifts"
+   },
+   {
+    "date": "2022-11-15",
+    "last_updated": "2026-10-28",
+    "place_metadata": null,
+    "snippet": "Electronics: Electronics Store - Best Buy\nElectronics\n# Electronics for everyone\nThe next time you’re wondering, “Where’s an electronics store near me?”\nodds are Best Buy is your closest option.\nWith more than 1,100 electronics stores across the United States, and online at BestBuy.com, we’re always...",
+    "source": "web",
+    "title": "Electronics Store",
+    "url": "https://www.bestbuy.com/site/electronics/misc/pcmcat144600050035.c?id"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-27",
+    "place_metadata": null,
+    "snippet": "Membership\nMember Offers\n...\n## Get more with a Best Buy account\n...\nAccount Home - Best Buy",
+    "source": "web",
+    "title": "Account",
+    "url": "https://www.bestbuy.com/customer/myaccount"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 14,
+   "cost": {
+    "input_tokens_cost": 0.00073,
+    "output_tokens_cost": 4e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00327
+   },
+   "prompt_tokens": 57,
+   "search_context_size": "low",
+   "total_tokens": 71
+  }
+ }
+}

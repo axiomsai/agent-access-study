@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Personalized coffee order ceramic hand painted cup (multiple words) | PRICE: $53.00 | STOCK: OUT OF STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00235,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Personalized coffee order ceramic hand painted cup (multiple words) | PRICE: $53.00 | STOCK: OUT OF STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3u6XyIx2M5a8E4IlzqjVkPZih6TlQfSXJi2MK2d1SV95no7z1BIplOSzhwd02+3+Tq4SFQavdJenSPOD5Obg8fOrjeUjcimyYzhT+MTEgl2jFZdPjm9GRC3VUuwQLSdntVdUvkrMgYWEx0STibCrvNxIhhHtRhWafU7MyDK1Yt5kP3zqr9k65hWnmxYVF3z+MJ4ne490MhIYf7MV/7jNmzTOQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 128,
+   "candidatesTokenCount": 65,
+   "totalTokenCount": 23351,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 128
+    }
+   ],
+   "toolUsePromptTokenCount": 23158,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 23158
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "i5IJa-_AL-etz7IP0fzCyAM"
+ }
+}

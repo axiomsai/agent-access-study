@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.macys.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\n**Product/Category Name:** Women's Clothing",
+ "finish": "STOP",
+ "cost_usd": 0.0005,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\n**Product/Category Name:** Women's Clothing",
+       "thoughtSignature": "ErYBCrMBAVjVB3uvHZiJx/AEuOdBm22WZO+RYEihj6FOwEdUJS+OGJE6UEbrEPbS48oi9fyTjPtxX2ToXQM1DXeIVbJgrwVF1oKlO7cXueQkj6MV+6ntt+f7kHmL1wkFTYOVZVFqQh0yPyHHsm2i34U/KSO+8EqCknBxFd12aM2jEOP0nVsqgI/wELGW1JFStqQbghwnF7rI4TcENZ+y4V+zokZeFBmpH8mC97VKUJk8CYq7p32Jhtw="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.macys.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 52,
+   "totalTokenCount": 4891,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 4777,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4777
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ddINa7JUgP6Q8g-5oN6IAw"
+ }
+}

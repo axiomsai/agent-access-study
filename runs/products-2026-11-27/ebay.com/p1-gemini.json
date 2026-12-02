@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.ebay.com/itm/276582090868",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished | PRICE: $364.99 | STOCK: OUT OF STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00088,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished | PRICE: $364.99 | STOCK: OUT OF STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3toU+Gn8+SaJpdOxz8EV2IAeVhh5lX/yrHxaNB6lertHom7B9vObxiJmLLcBFC9XD7qdfEAGYMrIU9nrkUpE5gE9L9RNXt3JQ7+LiIfCFxGv/fviNk+YZFLctPVgSiGZXm8bB3bftk3TsHkFrWHPDeBn92VoShMhFWW56CveNG3tYph47jqWTrXKAc2nRL9qxbG8av32tLKbopehZ8bkWu4xw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.ebay.com/itm/276582090868",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 129,
+   "candidatesTokenCount": 72,
+   "totalTokenCount": 8625,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 129
+    }
+   ],
+   "toolUsePromptTokenCount": 8424,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 8424
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "dpIJa9v3Fu6gz7IPgNLo-A8"
+ }
+}

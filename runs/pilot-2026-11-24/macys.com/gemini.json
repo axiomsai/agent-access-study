@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.macys.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\n**Product/Category Name:** Women",
+ "finish": "STOP",
+ "cost_usd": 0.00051,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\n**Product/Category Name:** Women",
+       "thoughtSignature": "EqkBCqYBAWkUfRPMjDg/cXYHouH7JHKUY4JZxB8ZxscDXGSjOQgkFuQYMyIS1u5fIOwJISjAI1ztx8k9NUORMz2JU/6HAUzXFGYID5TwynayYiq+khYEcXW4DLxSdo4A73uDsOr1TB09mogoS0IeVaTqiYnI36U6EE2D1/4oJppsck44FgviqelKeAQ1BIWfvReW+KUdb2QYtrz+11K9/EZp/Glo7uF5Vc49CA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.macys.com/",
+        "title": "Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys ..."
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 88,
+        "text": "**Page Title:** Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 90,
+        "endIndex": 122,
+        "text": "**Product/Category Name:** Women"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.macys.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 59,
+   "totalTokenCount": 4898,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 4777,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4777
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "o9EFa-uYA4-Bz7IP9LrLmQ4"
+ }
+}

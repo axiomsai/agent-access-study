@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://us.shein.com/Autumn-Thanksgiving-Thankful-Printing-Drop-Shoulder-Casual-White-Graphic-Sweatshirt-Chenille-Yarn-Sportwear-Customized-Christian-SchoolGift-Winter-p-570542332.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Christmas Outfit Women Drop Shoulder Casual Red Graphic Sweatshirt,Chenille Yarn Sportwear,Customized Christian SchoolGift,Winter Clothes For Women | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: The page failed to load product details and price information due to bot detection/loading error.",
+ "finish": "STOP",
+ "cost_usd": 0.00215,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Christmas Outfit Women Drop Shoulder Casual Red Graphic Sweatshirt,Chenille Yarn Sportwear,Customized Christian SchoolGift,Winter Clothes For Women | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: The page failed to load product details and price information due to bot detection/loading error.",
+       "thoughtSignature": "ErcBCrQBAVjVB3surrzEakB24mR3MRWOuGZIde98EFNx9+HEoyqOcf8gTPYOlCOjwLcAVx7HnlHILjZ34IA7eNxJI5rLvVynB5SVjcVnasKiC1ANgL7VONJ6WdWL7bjYmSBhmk9IUuZ0tG3r4mQwn5PqPikqHRguyw8F+sZkMNzhsJdzKxesOY7kKvL/KEG2PX3hVytUjqL6cSbW02pytvb8T5CzfuHBQSIhLE81mjYsAgQx2IG10044"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://us.shein.com/Autumn-Thanksgiving-Thankful-Printing-Drop-Shoulder-Casual-White-Graphic-Sweatshirt-Chenille-Yarn-Sportwear-Customized-Christian-SchoolGift-Winter-p-570542332.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 173,
+   "candidatesTokenCount": 139,
+   "totalTokenCount": 21037,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 173
+    }
+   ],
+   "toolUsePromptTokenCount": 20725,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 20725
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ptcNa7_sGdHR8L0PhNmD6QU"
+ }
+}

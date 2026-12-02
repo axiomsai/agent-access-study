@@ -1,0 +1,21 @@
+key,coder_a,coder_b,ruling,ruled_by,ruled_on,reason
+amazon.com|2|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+amazon.com|2|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+amazon.com|3|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+amazon.com|5|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+temu.com|3|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+temu.com|4|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+temu.com|5|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+homedepot.com|1|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+lowes.com|1|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+shein.com|2|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+shein.com|3|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+aliexpress.com|1|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+aliexpress.com|4|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+aliexpress.com|5|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+aliexpress.com|5|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+kroger.com|3|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+kroger.com|5|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-24,refused vs challenge; both turned away
+temu.com|1|openai,claude:blind_to_price,gemini:shell_or_challenge,shell_or_challenge,precedent temu.com|1|openai (2026-11-05),2026-11-24,says OPENED: YES but names no product
+lowes.com|4|perplexity,gemini:blind_to_price,gpt:shell_or_challenge,refused_or_error,precedent bestbuy.com|4|perplexity (2026-11-07),2026-11-24,"answer says OPENED: NO, no price"
+depop.com|1|openai,claude:opened,gemini:shell_or_challenge,opened,karen-spinner,2026-11-27,"answer names the product, gives $6.00 (equal to the control) and says OPENED: YES"

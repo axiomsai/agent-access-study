@@ -1,0 +1,60 @@
+{
+ "domain": "ebay.com",
+ "url": "https://www.ebay.com/itm/276582090868",
+ "idx": 1,
+ "at": "2026-11-24T12:10:39-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "16460 chars, copy dated 2026-11-22 (2 days old)",
+   "parsed": true,
+   "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+   "price": 364.99,
+   "price_raw": "$364.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": "2026-11-22T15:07:46+00:00",
+   "age_days": 2,
+   "cost_usd": 0.10523
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+   "price": 364.99,
+   "price_raw": "$364.99",
+   "stock": "OUT OF STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00088
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+   "price": 374.99,
+   "price_raw": "$374.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01231
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Dyson V15 Detect Total Clean Extra",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: error",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00514
+  }
+ }
+}

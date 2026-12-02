@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.temu.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Title:** Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\n**Product/Category Name:** Garden",
+ "finish": "STOP",
+ "cost_usd": 0.00015,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Title:** Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\n**Product/Category Name:** Garden",
+       "thoughtSignature": "EqkBCqYBAVjVB3tarHnYlzAQzOiowJVOnTGugQj5TUCKfoQOZW1KnSLDOYO7BmFWYYClPcmB9oac6EsX9LsX/p2SOfavfuvhopcHyHJ10AqEkijErWImyHEhRfXjrEO/WfDSdKkkxKqcHx7UtNwP7pHOYeXZuhKy2COdVsOgb777UWiGCAAIeBSQLupttD+X/mB3Ua+Tv/P3Ps8fTTz2dZ+lU84VfSYXU+GVYg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.temu.com/",
+        "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 75,
+        "text": "**Title:** Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 76,
+        "endIndex": 109,
+        "text": "**Product/Category Name:** Garden"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.temu.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 56,
+   "totalTokenCount": 1380,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 1262,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1262
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "55AJa9XVOuKU6dkP24GX6Q4"
+ }
+}

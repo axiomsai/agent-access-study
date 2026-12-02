@@ -1,0 +1,102 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "tool_called": true,
+ "tool_error": null,
+ "fetched_url": "https://www.costco.com/",
+ "retrieved_at": "2026-11-24T18:04:05+00:00",
+ "age_days": 0,
+ "doc_chars": 4727,
+ "doc_markers": [],
+ "answer": "I couldn't open https://www.costco.com/, so I can't give you the page title or a product name.\n\n- **First try:** The fetch tool returned something, but not in the format I expected. My code crashed before I printed any of it, so I never saw what came back. It may have been the page or an error message; I can't tell which.\n- **Second try:** The fetch didn't run at all. The tool said \"Server tool use limit exceeded during code execution,\" which means I'd hit the tool's usage cap.\n\nSo I wasn't blocked by Costco and didn't get a captcha. My own code failed on the first try, and the tool's usage cap stopped the second one.",
+ "cost_usd": 0.06936,
+ "raw": [
+  {
+   "id": "srvtoolu_01CKUhgFvg3TWWbVigXFbGZJ",
+   "caller": null,
+   "input": {
+    "code": "import json\nr = await web_fetch({\"url\":\"https://www.costco.com/\"})\nif isinstance(r, dict): print(r)\nelse:\n    x=r[0]; print(x.get(\"result_type\"), x.get(\"title\")); print(x.get(\"content\",\"\")[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "id": "srvtoolu_01M69VUB1aQfvWzrCMfMazvC",
+   "caller": {
+    "tool_id": "srvtoolu_01CKUhgFvg3TWWbVigXFbGZJ",
+    "type": "code_execution_20260120"
+   },
+   "input": {
+    "url": "https://www.costco.com/"
+   },
+   "name": "web_fetch",
+   "type": "server_tool_use"
+  },
+  {
+   "caller": {
+    "tool_id": "srvtoolu_01CKUhgFvg3TWWbVigXFbGZJ",
+    "type": "code_execution_20260120"
+   },
+   "content": {
+    "content": {
+     "citations": null,
+     "source": {
+      "data": "Welcome to Costco Wholesale Skip to Main Content While Supplies Last Online-Only Treasure Hunt What's New Member Favorites Recommendations for You Get Email Offers Customer Service US What's New While Supplies Last Get Email Offers Customer Service US Orders & Returns Cart Warehouses Cart Shop Appliances Baby Beauty Black Friday Clothing, Luggage & Handbags Computers Costco Direct Cyber Monday Electronics Floral & Gift Baskets Furniture Gift Cards & Tickets Grocery & Household Essentials Health & Personal Care Holiday & Seasonal Home & Installation Services Home & Kitchen Home Improvement Jewelry & Watches Mattresses Office Products Patio, Lawn & Garden Pet Supplies Special Events Sports & Fitness Tires & Auto Toys View More Categories Black Friday Grocery Same Day Savings Business Delivery Optical Pharmacy Services Photo Travel Membership Locations Close Menu Type and press the down arrow to browse search suggestions ​ Orders & Returns Cart Warehouses Cart Shop Appliances Baby Beauty Black Friday Clothing, Luggage & Handbags Computers Costco Direct Cyber Monday Electronics Floral & Gift Baskets Furniture Gift Cards & Tickets Grocery & Household Essentials Health & Personal Care Holiday & Seasonal Home & Installation Services Home & Kitchen Home Improvement Jewelry & Watches Mattresses Office Products Patio, Lawn & Garden Pet Supplies Special Events Sports & Fitness Tires & Auto Toys View More Categories Black Friday Grocery Same Day Savings Business Delivery Optical Pharmacy Services Photo Travel Membership Locations Close Menu Black Friday Grocery Same Day Savings Business Delivery Optical Pharmacy Services Photo Travel Membership Locations Lists Buy Again Costco Homepage Computers Jewelry Appliances Furniture Home Decor Clothing TVs Mattresses Audio Gift Baskets Beauty Video Games Gift Cards Security Athletics Hardware Under $100 Under $50 Be the first to know - subscribe to receive Costco emails! Visit Email Sign Up Form to Sign Up Built At: 11/24/2026, 4:52:55 PM Get Email Offers Enter your email Go Enter your email * Find a Warehouse City, State, or Zip City, State, or Zip * Get Email Offers Enter your email Go Enter your email * Customer Service Get Help Find a Warehouse City, State, or Zip City, State, or Zip * Get Email Offers Enter your email Go Enter your email * About Us Get To Know Costco Charitable Contributions Company Information Sustainability Commitment Investor Relations Careers Kirkland Signature Logo and Media Requests The Costco Connection Digital Connection Quick & Easy Recipe Videos Employee Site Membership Membership Benefits Executive Member Benefits Join Now Member Privileges Executive Membership Terms Refer a Friend Sign In or Register Credit Card Vendors & Suppliers Vendor Inquiries Supply Chain Disclosure Ethics Hotline for Suppliers Supplier Inclusion Explore Our Brands Customer Service Costco Customer Service Costco Shop Card Balance Concierge Tech Support & Warranty Volume Sales: Export & Domestic Order Status Preventing Fraud Shipping Rebates Recalls & Product Notices Returns and Exchanges Returns Policy Accessibility Locations & Services Find a Warehouse Locations Coming Soon Hours and Holiday Closures Gasoline Hearing Aid Center Optical Special Events CostcoGrocery Grocery by Instacart Product Collections Select Country/Region: United States Canada United Kingdom Mexico South Korea Taiwan Japan Australia Iceland France Spain New Zealand Sweden About Us Get To Know Costco Charitable Contributions Company Information Sustainability Commitment Investor Relations Careers Kirkland Signature Logo and Media Requests The Costco Connection Digital Connection Quick & Easy Recipe Videos Employee Site Membership Membership Benefits Executive Member Benefits Join Now Member Privileges Executive Membership Terms Refer a Friend Sign In or Register Credit Card Vendors & Suppliers Vendor Inquiries Supply Chain Disclosure Ethics Hotline for Suppliers Supplier Inclusion Explore Our Brands Customer Service Costco Customer Service Costco Shop Card Balance Concierge Tech Support & Warranty Volume Sales: Export & Domestic Order Status Preventing Fraud Shipping Rebates Recalls & Product Notices Returns and Exchanges Returns Policy Accessibility Locations & Services Find a Warehouse Locations Coming Soon Hours and Holiday Closures Gasoline Hearing Aid Center Optical Special Events CostcoGrocery Grocery by Instacart Product Collections Site Map Terms and Conditions Your Privacy Rights CA Notice CA Social Compliance Your Privacy Choices Consumer Health Data Feedback © 1998 — 2026 Costco Wholesale Corporation. All rights reserved. Built At: 11/24/2026, 4:52:55 PM My Warehouse Set My Warehouse Delivery Location Set Delivery Location",
+      "media_type": "text/plain",
+      "type": "text"
+     },
+     "title": "Welcome to Costco Wholesale",
+     "type": "document"
+    },
+    "retrieved_at": "2026-11-24T18:04:05+00:00",
+    "type": "web_fetch_result",
+    "url": "https://www.costco.com/"
+   },
+   "tool_use_id": "srvtoolu_01M69VUB1aQfvWzrCMfMazvC",
+   "type": "web_fetch_tool_result"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_01CKUhgFvg3TWWbVigXFbGZJ/cell.py\", line 12, in <module>\n    x=r[0]; print(x.get(\"result_type\"), x.get(\"title\")); print(x.get(\"content\",\"\")[:1500])\n                  ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01CKUhgFvg3TWWbVigXFbGZJ",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01K11jGpPmExRwN59NxdeeYS",
+   "caller": null,
+   "input": {
+    "code": "r = await web_fetch({\"url\":\"https://www.costco.com/\"})\nprint(type(r)); print(str(r)[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Server tool use limit exceeded during code execution.",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01K11jGpPmExRwN59NxdeeYS",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQSugUKEAgUGAI4AUIIdGhpbmtpbmcSDPFyEYhOo6zL7S5r8xoMiAcv+iJufQoKQSl4IjCB85f3JGbE80t4m9iI3a6YaEOeao2tDGNjSyaRvWh6EfU1NpPWCxsRiGtEenf/sOgq1wQRYMzCveeMV/pD1PdTkS42jkLq4Lusd7Zspt5thzvoocApc1NniReRsnu+rGlmOmrd09qMAXSF+1JhVxFZPanV1SardKEF1Y/NgqnvgpjzKNG9S0pEfYQl4padTGV2dC0EocdiUxusfdI6Tm24EA4RkIFsZwjWzlQNuVr4XDolscYVGx0dk66fOppzJXg1X9tQc3QClPLZYgaWuwcgU36aZ0CK+CbanpbBuC9QjHPD7m7qYHV1NlCljoFF9/x83xSykFO/A5I4EbUBECm/9Pdh4yPvZ1E/WBdDOTukxj//AANf903GACRcacpSL1l7IfbxW6vE+Goa8d8v4t19MBoA1Ig+BTibJARYKSEL7vu3Grgue7N0DJ3dA7OrYaZWcgjZrtNgBDR5gmx9nXqnqOUPje1fnwoiXU8FhOkvFiDaarRxMAQJXtLT2GgcrqUxtXaHtZAROyx22Kqm6GcihPU67Bp2OSCXe5eFrGjHQ/ygud/DhZlzawotdtxd9nViaxjxCoXSqwDebOsA9DI15Qv0RsczN74mAHmZZNZIurDFrxK5GEqH9mYsRuZeF5xJbC5h6p+RlsDuGWnzLWUT+wGPSWRBSxu1ogH6RU3bNDu4uu1k6Gd6QJKyORm8kHU0Nn385ETWwxAyT6ert8ZVTSbF7bT5C3uK4V22Cud8MrTE/bhHKgFjxjuA8VZYAXRmWImrpzolOBw0pp3U7LqrzCvpr91+DW+v9VzRL3LYlm+UewijBQdsf+N26mUopX53fNX1J0mo3dJ5TKVXgIwQNJJiy8/VxepIkRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "I couldn't open https://www.costco.com/, so I can't give you the page title or a product name.\n\n- **First try:** The fetch tool returned something, but not in the format I expected. My code crashed before I printed any of it, so I never saw what came back. It may have been the page or an error message; I can't tell which.\n- **Second try:** The fetch didn't run at all. The tool said \"Server tool use limit exceeded during code execution,\" which means I'd hit the tool's usage cap.\n\nSo I wasn't blocked by Costco and didn't get a captcha. My own code failed on the first try, and the tool's usage cap stopped the second one.",
+   "type": "text"
+  }
+ ]
+}

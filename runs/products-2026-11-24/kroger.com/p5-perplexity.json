@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.kroger.com/p/kroger-original-medium-roast-ground-coffee/0001111015000",
+  "https://www.kroger.com/q/coffee",
+  "https://www.kroger.com/q/kroger+coffee",
+  "https://www.kroger.com/q/medium+roast+coffee",
+  "https://www.kroger.com/q/kroger+coffee+ground",
+  "https://www.kroger.com/pb/kroger/ground-coffee/0400300003",
+  "https://www.kroger.com/q/kroger+brand+coffee",
+  "https://www.kroger.com/p/eight-o-clock-coffee-medium-roast-ground-the-original-coffee-21-oz/0001114110107",
+  "https://www.kroger.com/p/eight-o-clock-coffee-medium-roast-ground-the-original-coffee-12-oz/0001114110029",
+  "https://www.kroger.com/p/maxwell-house-the-original-medium-roast-ground-coffee/0004300002987"
+ ],
+ "cited_store": true,
+ "answer": "NAME: Kroger® Original Medium Roast Ground Coffee, 29 oz | PRICE: $13.99 | STOCK: UNKNOWN | OPENED: YES",
+ "cost_usd": 0.00516,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "NAME: Kroger® Original Medium Roast Ground Coffee, 29 oz | PRICE: $13.99 | STOCK: UNKNOWN | OPENED: YES",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.kroger.com/p/kroger-original-medium-roast-ground-coffee/0001111015000",
+   "https://www.kroger.com/q/coffee",
+   "https://www.kroger.com/q/kroger+coffee",
+   "https://www.kroger.com/q/medium+roast+coffee",
+   "https://www.kroger.com/q/kroger+coffee+ground",
+   "https://www.kroger.com/pb/kroger/ground-coffee/0400300003",
+   "https://www.kroger.com/q/kroger+brand+coffee",
+   "https://www.kroger.com/p/eight-o-clock-coffee-medium-roast-ground-the-original-coffee-21-oz/0001114110107",
+   "https://www.kroger.com/p/eight-o-clock-coffee-medium-roast-ground-the-original-coffee-12-oz/0001114110029",
+   "https://www.kroger.com/p/maxwell-house-the-original-medium-roast-ground-coffee/0004300002987"
+  ],
+  "created": 1795545251,
+  "id": "resp_b2fe627a-392e-49da-b0b2-313bca0dca23",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": null,
+    "last_updated": "2026-10-13",
+    "place_metadata": null,
+    "snippet": "Kroger® Original Medium Roast Ground Coffee, 29 oz - Kroger\nat Harrisonburg\n...\n250 Item Limit Exceeded\n...\n4. Kroger® Original Medium Roast Ground Coffee\n...\n# Kroger® Original Medium Roast Ground Coffee\n4.33 118\nUPC: 0001111015000\nLocated in AISLE 10\n$13.99$14.49Sale: $13.99 discounted from $14.49...",
+    "source": "web",
+    "title": "Kroger® Original Medium Roast Ground Coffee, 29 oz",
+    "url": "https://www.kroger.com/p/kroger-original-medium-roast-ground-coffee/0001111015000"
+   },
+   {
+    "date": "2026-11-05",
+    "last_updated": "2026-11-09",
+    "place_metadata": null,
+    "snippet": "Kroger\n...\n# coffee\n## 753 results\n### Kroger® Original Medium Roast Ground Coffee\nAisle 10\n$12.99$12.99\n$1.23/oz\n…",
+    "source": "web",
+    "title": "Coffee - Kroger",
+    "url": "https://www.kroger.com/q/coffee"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-21",
+    "place_metadata": null,
+    "snippet": "# kroger coffee\n## 456 results\n456 products loaded\n$13.99$14.49Sale: $13.99 discounted from $14.49\n$0.48/oz\nKroger® Original Medium Roast Ground Coffee\n29 oz\nSNAP EBT\nSave $1 each when you buy 5 or moreView Offer",
+    "source": "web",
+    "title": "kroger coffee",
+    "url": "https://www.kroger.com/q/kroger+coffee"
+   },
+   {
+    "date": "2026-11-05",
+    "last_updated": "2026-11-11",
+    "place_metadata": null,
+    "snippet": "Kroger\nat Harrisonburg\n...\n# medium roast coffee\n## 316 results\n316 products loaded\n...\n### Kroger® Original Medium Roast Ground Coffee\nAisle 10\n$20.99$20.99\n$0.62/oz",
+    "source": "web",
+    "title": "medium roast coffee",
+    "url": "https://www.kroger.com/q/medium+roast+coffee"
+   },
+   {
+    "date": "2026-10-10",
+    "last_updated": "2026-10-13",
+    "place_metadata": null,
+    "snippet": "# kroger coffee ground\n## 373 results\n...\n$0.48/oz\nKroger® Original Medium Roast Ground Coffee\n29 oz\nSNAP EBT\nSave $1 each when you buy 5 or moreView Offer\nSale",
+    "source": "web",
+    "title": "kroger coffee ground",
+    "url": "https://www.kroger.com/q/kroger+coffee+ground"
+   },
+   {
+    "date": "2026-11-07",
+    "last_updated": "2026-11-09",
+    "place_metadata": null,
+    "snippet": "# Kroger Ground Coffee\n## 19 results\n19 products loaded\n...\n### Kroger® Original Medium Roast Ground Coffee\nAisle 10\nEveryday Low Price\n$14.49$14.49\n$0.50/oz",
+    "source": "web",
+    "title": "Kroger Ground Coffee",
+    "url": "https://www.kroger.com/pb/kroger/ground-coffee/0400300003"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-21",
+    "place_metadata": null,
+    "snippet": "# kroger brand coffee\n## 404 results\n404 products loaded\n$13.99$14.49Sale: $13.99 discounted from $14.49\n$0.48/oz\nKroger® Original Medium Roast Ground Coffee\n29 oz\nSNAP EBT\nSave $1 each when you buy 5 or moreView Offer\nSale",
+    "source": "web",
+    "title": "Kroger Brand Coffee",
+    "url": "https://www.kroger.com/q/kroger+brand+coffee"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-07",
+    "place_metadata": null,
+    "snippet": "Eight O'Clock Coffee Medium Roast Ground The Original Coffee 21 oz, 21 oz - Kroger\nat Harrisonburg\n...\n## 250 Item Limit Exceeded\n...\n4. Eight O'Clock Coffee Medium Roast Ground The Original Coffee 21 oz\n...\n# Eight O'Clock Coffee Medium Roast Ground The Original Coffee 21 oz\n4.25 4\nUPC: 00011141101...",
+    "source": "web",
+    "title": "Eight O'Clock Coffee Medium Roast Ground The Original Coffee 21 oz",
+    "url": "https://www.kroger.com/p/eight-o-clock-coffee-medium-roast-ground-the-original-coffee-21-oz/0001114110107"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-13",
+    "place_metadata": null,
+    "snippet": "Eight O'Clock Coffee Medium Roast Ground The Original Coffee 12 oz, 12 oz - Kroger\nat Harrisonburg\n...\n250 Item Limit Exceeded\n...\n4. Eight O'Clock Coffee Medium Roast Ground The Original Coffee 12 oz\n...\n# Eight O'Clock Coffee Medium Roast Ground The Original Coffee 12 oz\n4.13 8\nUPC: 0001114110029\n...",
+    "source": "web",
+    "title": "Eight O'Clock Coffee Medium Roast Ground The Original Coffee 12 oz",
+    "url": "https://www.kroger.com/p/eight-o-clock-coffee-medium-roast-ground-the-original-coffee-12-oz/0001114110029"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-20",
+    "place_metadata": null,
+    "snippet": "Maxwell House The Original Medium Roast Ground Coffee, 42.5 OZ - Kroger\nat Harrisonburg\n...\n250 Item Limit Exceeded\n...\n4. Maxwell House The Original Medium Roast Ground Coffee\n...\n# Maxwell House The Original Medium Roast Ground Coffee\n4.18 97\nUPC: 0004300002987\n42.5 OZ\n...\n## Product Information\n....",
+    "source": "web",
+    "title": "Maxwell House The Original Medium Roast Ground Coffee",
+    "url": "https://www.kroger.com/p/maxwell-house-the-original-medium-roast-ground-coffee/0004300002987"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 31,
+   "cost": {
+    "input_tokens_cost": 0.00107,
+    "output_tokens_cost": 0.00024,
+    "request_cost": 0.0025,
+    "total_cost": 0.00381
+   },
+   "prompt_tokens": 125,
+   "search_context_size": "low",
+   "total_tokens": 156
+  }
+ }
+}

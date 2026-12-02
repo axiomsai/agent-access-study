@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.depop.com/products/jcwiley0h-never-been-worn-adidas-yoga-c487/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Adidas Women's Grey and Brown Leggings | PRICE: $15.00 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00065,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Adidas Women's Grey and Brown Leggings | PRICE: $15.00 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRO3Z/VvhujkqVXI8VKUxCxIybE/Gx8bvORUAT7PlASY16WzlR5ePtO4oxrjEdVEHFKQ+0Z8lmUCHGXD+5dDEBMIDq2PMaEkrO5j3fy4fDAMMBFPuvW3ci8KLgLjU+scc585+6Dh+LddR3gonDLIaNkbRs8x+3lgsKUp2uDZ0wkcfjG41fczKRWzrNpSgIcOEptx0/lt098N+EZOexQ0etmdiA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.depop.com/products/jcwiley0h-never-been-worn-adidas-yoga-c487/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 139,
+   "candidatesTokenCount": 73,
+   "totalTokenCount": 6316,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 139
+    }
+   ],
+   "toolUsePromptTokenCount": 6104,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6104
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "kdgFa4KgHYnWz7IP5aHlyQE"
+ }
+}

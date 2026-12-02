@@ -1,0 +1,149 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "tool_called": true,
+ "tool_error": null,
+ "fetched_url": "https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/",
+ "retrieved_at": "2026-11-27T03:04:13+00:00",
+ "age_days": 0,
+ "doc_chars": 15845,
+ "doc_markers": [],
+ "answer": "NAME: Galaxy Z Fold8 Ultra | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+ "cost_usd": 0.13808,
+ "raw": [
+  {
+   "id": "srvtoolu_01JAgqCc7UrJxje5Q27RUgnG",
+   "caller": null,
+   "input": {
+    "code": "r=await web_fetch({\"url\":\"https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/\"})\nif isinstance(r,dict):print(r)\nelse:\n c=r[0];print(c.get('title'),c['result_type']);t=c['content'];print(len(t));print(t[:1500])\n import re;print(re.findall(r'.{60}\\$\\d[\\d,]*\\.\\d\\d.{40}',t)[:8]);print([m for m in ['Out of stock','In stock','Add to cart','Sold out'] if m.lower() in t.lower()])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "id": "srvtoolu_012xiNxRqZUW7MfV9465hTiM",
+   "caller": {
+    "tool_id": "srvtoolu_01JAgqCc7UrJxje5Q27RUgnG",
+    "type": "code_execution_20260120"
+   },
+   "input": {
+    "url": "https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/"
+   },
+   "name": "web_fetch",
+   "type": "server_tool_use"
+  },
+  {
+   "caller": {
+    "tool_id": "srvtoolu_01JAgqCc7UrJxje5Q27RUgnG",
+    "type": "code_execution_20260120"
+   },
+   "content": {
+    "content": {
+     "citations": null,
+     "source": {
+      "data": "---\ncanonical: https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/galaxy-z-fold8-ultra-256gb-unlocked-sku-sm-f976udgaxaa/\nmeta-al:android:app_name: Shop Samsung\nmeta-al:android:package: com.samsung.ecomm\nmeta-al:android:url: android-app://com.samsung.ecomm/samsungestore/openpdp?product=SM-F976UDGAXAA&utm_source=google&utm_medium=ap_index&utm_campaign=s_com_app_indexing\nmeta-al:ios:app_name: Shop Samsung\nmeta-al:ios:app_store_id: 1274679179\nmeta-description: Discover the Galaxy Z Fold8 Ultra 256GB in Green for powerful multitasking with flexible carrier compatibility. Find your foldable at Samsung US.\nmeta-google-site-verification: tRRiAg-v-kU_FV5tU0IUtvibspXaAG4RcLu-oClDRVI\nmeta-og:description: Discover the Galaxy Z Fold8 Ultra 256GB in Green for powerful multitasking with flexible carrier compatibility. Find your foldable at Samsung US.\nmeta-og:image: https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg\nmeta-og:site_name: Samsung US\nmeta-og:title: Buy the Unlocked Galaxy Z Fold8 Ultra 256GB in Green | Samsung US\nmeta-og:type: website\nmeta-og:url: https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/galaxy-z-fold8-ultra-256gb-unlocked-sku-sm-f976udgaxaa/\nmeta-title: Buy the Unlocked Galaxy Z Fold8 Ultra 256GB in Green | Samsung US\nmeta-twitter:card: summary_large_image\nmeta-twitter:creator: @SamsungUS\nmeta-twitter:description: Discover the Galaxy Z Fold8 Ultra 256GB in Green for powerful multitasking with flexible carrier compatibility. Find your foldable at Samsung US.\nmeta-twitter:image: https://image-us.samsung.com/SamsungUS/home/samsung-logo-1-1.jpg?$seo-twitter-card-jpg$\nmeta-twitter:site: @SamsungUS\nmeta-twitter:title: Buy the Unlocked Galaxy Z Fold8 Ultra 256GB in Green | Samsung US\nmeta-viewport: width=device-width\ntitle: Buy the Unlocked Galaxy Z Fold8 Ultra 256GB in Green | Samsung US\n---\n\nGalaxy Z Fold8 UltraGalaxy Z Fold8Galaxy Z Flip8\n\n4.9(2,803)\n\n# Galaxy Z Fold8 Ultra\n\nBLACK FRIDAY\n\nStorage\n\nStorage\n\n256GB\n\n512GB\n\n1TB\n\nColor\n\nColor\n\nOnline Exclusive\n\nOnly available at Samsung.com and Samsung Experience Stores\n\nGreen Shadow\n\nViolet Shadow\n\nCream\n\nGraphite\n\nConnectivity\n\nConnectivity\n\nDue to high demand, we are experiencing a delay in delivery on popular combinations\n\nGet it by Dec. 2\n\n![](https://image-us.samsung.com/SamsungUS/home/explore/samsung-s8/S8_Unlocked_configurator_v4.png)\n\nReviews\n\n### Galaxy Z Fold8 Ultra\n\n4.9 (2,803 Reviews)\n\nRecommended by **79%** of customers.\n\nWrite a review\n\n5.0\n\n90% (2,522)\n\n4.0\n\n8% (236)\n\n3.0\n\n1% (32)\n\n2.0\n\n0% (7)\n\n1.0\n\n0% (6)\n\nView detail\n\nFeatures4.7\n\nPerformance4.5\n\nDesign4.5\n\nValue4.9\n\nAI Functionality4.5\n\n![AI review summary icon](https://images.samsung.com/is/image/samsung/p6pim/us/feature/554117/us-galaxy-z-fold7-f966-547879996)\n\n### AI review summary for Galaxy Z Fold8 Ultra\n\n- Customers praise the large inner display for transforming multitasking, enabling seamless app switching and entertainment without device changes.\n- Reviewers consistently highlight the near-invisible crease as a major refinement, noting it is barely felt or visible during use.\n- Many report fast, smooth performance with reliable battery life that meets or exceeds daily usage needs.\n- Customers appreciate improved camera quality, including sharper images and better low-light performance.\n- Long-term brand loyalists upgrading from earlier models describe this as the best version yet, expressing strong satisfaction.\n\nAI-generated from customer ratings & reviews, and may include incentivized reviews.\n\n## Supported languages\n\nThis summary is AI-generated from ratings and reviews across multiple languages.\n\n- English\n- German\n- French\n- Spanish\n- Portuguese\n- Italian\n- Korean\n- Chinese\n- Japanese\n- Arabic\n\n### Reviews with images & videos\n\nAll Images Videos\n\n![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/6e00cde9-dedd-5f40-8003-ef9aec3715a8) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/08b547b8-5202-541c-a682-de53cc2b4448) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/c73ffe3d-7875-5cdf-9b81-fa70c8e15f07) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/cc5b3281-7d4e-5cdd-ae64-0c2704189ae9) ![Video from review](https://video.api.bazaarvoice.com/51a6c622-4bde-47bf-85da-260560c4425e/thumbnail/image-00001.png) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/fbf906d0-6e57-5d6e-ad01-0e3f9d96facb) ![Photo from review](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/372ea851-0ac9-5bbc-85ff-9c57e9685240) ![Dead spot; hairline cracks.](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/3ce20667-deff-5a33-9703-e85b91faf2fa) ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/3574ccda-9af8-5e39-9242-ad19459c04d9) ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/38ea4b9b-45b1-587f-bbc7-b653cdcee634) ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/04134fdf-e05b-54a5-beba-4a4cab201d81) ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/eacf2b1d-97e4-5ca1-ba4a-c85f49b43be3) ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/11565182-400a-5537-a138-66042032d0a4) ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/b3a82a70-45b0-530a-a4d4-f49ea82b47f2)\n\nFilters(0)\n\nSort byMost relevant\n\n2,803 Reviews\n\nFilters (0)2,803 Reviews\n\nSort byMost relevant\n\nOverall rating\n\nReviewer type\n\nKeywords\n\n1. Litty Nailz\n\n   5\n   2026-11-04Reviewed in the California\n   Color: Green Shadow|Storage: 256GB\n   Color: Green Shadow|Storage: 256GB\n   5\n   I can definitely say I love this phone got a pink case to protect it. I've showed my stream how I can stream, watch YouTube and send text messages all at the same time. I love that the adjustable 3 split screens and how you can rotate your boxes while they're in split mode. There's so much to this phone. I enjoy let's talk about how bright the screen is and that's before you turn it all the way up, I love that. And the clarity of pictures i can't wait to pick up some tricks and tips Using my new samsung z fold 8 ultra i...\n   View more\n   ![Review media](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/6e00cde9-dedd-5f40-8003-ef9aec3715a8)+5\n   I recommended this product.\n   Helpful? (11)\n   AI Functionality\n   5\n   Value\n   5\n   Performance\n   5\n   Design\n   5\n   Features\n   5\n   Response from Samsung:\n   2026-11-06\n\n   ---\n\n   **R&R Team**\n   Hello there, thank you for sharing your experience of your Samsung Galaxy Z Fold8 Ultra with us. We love hearing how amazed you have been with the usage of your device, the immersive streaming with the larger display, and amazing photos and videos you can capture with the camera. We have shared a link to the Samsung Support Team to assist you if you have questions during your usage. Thank you for being a Samsung customer. -Elizabeth Samsung Support smsng.us/Samsung-Support Samsung Community smsng.us/Samsung-Community Facebook smsng.us/Facebook-Messenger X https://smsng.us/X-Messages\n\n2. Qwt428\n\n   1\n   2026-09-22Reviewed in the SC\n   Color: Green Shadow|Storage: 256GB\n   Color: Green Shadow|Storage: 256GB\n   1\n   Buy something else. I had the Galaxy Z Fold 3 for five years; it was durable and held up to my expectations right until the very end. Upgraded to the Z Fold 8 Ultra, and it's junk. The technology/features are better, but what good does that do anyone if it's more delicate than a cracker? The inner screen has no real protection from drops or bumps...even while in a protective case. It dropped while closed...in a protective case. The case kept the outer parts of the phone safe, but once I opened it, there were hairline cracks...\n   View more\n   ![Review media](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/fbf906d0-6e57-5d6e-ad01-0e3f9d96facb)+3\n   Helpful? (92)\n   Value\n   1\n   Performance\n   5\n   Design\n   1\n   Features\n   5\n   Response from Samsung:\n   2026-09-23\n\n   ---\n\n   **R&R**\n   Hello Qwt428, Thank you for sharing your experience with your Galaxy Z Fold8 Ultra. The Galaxy Z Fold8 Ultra features an immersive foldable display, powerful multitasking capabilities, and a versatile design tailored for both productivity and entertainment. We understand your concerns regarding the hairline cracks and the expanding black area on the inner display after a drop, especially when the phone was closed and protected by a case. It’s important to have a fully functional phone, and we recognize the urgency of your situation. As you may know, Samsung products come with a limited 12-month warranty covering manufacturing defects in materials and workmanship. Additionally, eligible devices can be protected further by adding Samsung Care+, which offers extended coverage and additional support. We encourage you to contact our Samsung Support Team to explore your warranty options and to find out if you can take your device to a local uBreakiFix location in your area. More information is provided below. Your detailed feedback is invaluable to us and helps Samsung improve the overall user experience. Thank you for being part of the Samsung community. uBreakiFix https://www.ubreakifix.com/repairs/smartphones/samsung-galaxy Samsung Care+ https://www.samsung.com/us/support/samsung-care-plus/ Samsung Warranty https://www.samsung.com/us/support/samsung-care/ -Ty Samsung Support smsng.us/Samsung-Support Samsung Community smsng.us/Samsung-Community Facebook smsng.us/Facebook-Messenger X https://smsng.us/X-Messages\n\n3. joe4samsung\n\n   - Incentivized review\n\n   5\n   2026-08-18\n   Color: Violet Shadow|Storage: 256GB\n   Color: Violet Shadow|Storage: 256GB\n   5\n   I upgraded from the Galaxy Z Fold 5 to the Galaxy Z Fold 8 Ultra, and I can really feel the difference. I chose the Fold 8 Ultra because I wanted the latest features without giving up the foldable design I already loved. The improved display makes watching videos and reading much better. The new AI features are also very useful for everyday tasks and help me get things done faster. The phone feels faster and smoother than my old Fold 5, and the camera improvements are another nice upgrade. Overall, I am very happy with t...\n   View more\n   ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/3574ccda-9af8-5e39-9242-ad19459c04d9)\n   Helpful? (60)\n   Originally posted on[Galaxy Z Fold8 Ultra 256GB (Unlocked)(SM-F976UZVAXAA)](https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/)\n   Value\n   5\n\n4. KFLavji\n\n   - Incentivized review\n\n   5\n   2026-08-28\n   Color: Violet Shadow|Storage: 256GB\n   Color: Violet Shadow|Storage: 256GB\n   5\n   I chose this device because I wanted something powerful, reliable, and versatile for everyday use. After using it, I am very impressed with the overall experience. The display is bright and sharp, performance is smooth, and multitasking feels effortless. The build quality feels premium, and the battery comfortably handles my daily routine. I especially enjoy how well the software and features work together, making both work and entertainment more convenient. There are still features I am discovering, but so far it has been ...\n   View more\n   ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/38ea4b9b-45b1-587f-bbc7-b653cdcee634)\n   Helpful? (34)\n   Originally posted on[Galaxy Z Fold8 Ultra 256GB (Unlocked)(SM-F976UZVAXAA)](https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/)\n   Value\n   5\n\n5. Jadams01\n\n   - Incentivized review\n\n   5\n   2026-08-07\n   Color: Violet Shadow|Storage: 256GB\n   Color: Violet Shadow|Storage: 256GB\n   5\n   I chose this phone because I'm so in love with this foldable form factor, that I can't go back to a regular phone. Going from the fold 6 to the fold 8 ultra is a huge game changer, bigger cover screen, super slim design, and even better cameras has been such a gamechanger for me. The 200 megapixel main shooter takes amazing photos, and the software enhancement to the pictures is also super impressive. The cover screen of the device is no longer skinny, but a normal sized screen that is way easier to use. I can't recommend t...\n   View more\n   ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/04134fdf-e05b-54a5-beba-4a4cab201d81)\n   Helpful? (24)\n   Originally posted on[Galaxy Z Fold8 Ultra 256GB (Unlocked)(SM-F976UZVAXAA)](https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/)\n   Value\n   5\n\n6. Anonymous\n\n   - Incentivized review\n\n   5\n   2026-08-05\n   Color: Violet Shadow|Storage: 256GB\n   Color: Violet Shadow|Storage: 256GB\n   5\n   I chose the Galaxy Z Fold because I wanted one device that could do it all, and it has delivered. I've been using the Fold series since the Galaxy Z Fold3 and have owned every generation since. Not because I feel the need to upgrade every year, but because Samsung has consistently improved the experience. The large inner display makes multitasking effortless, performance is always smooth, and it feels like carrying both a phone and tablet in one pocket. Even after all these years, opening the Fold still feels special. Going...\n   View more\n   ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/eacf2b1d-97e4-5ca1-ba4a-c85f49b43be3)\n   Helpful? (30)\n   Originally posted on[Galaxy Z Fold8 Ultra 256GB (Unlocked)(SM-F976UZVAXAA)](https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/)\n   Value\n   5\n\n7. Techgeek49\n\n   - Incentivized review\n\n   5\n   2026-08-09\n   Color: Violet Shadow|Storage: 256GB\n   Color: Violet Shadow|Storage: 256GB\n   5\n   The Fold 8 Ultra is the best in Fold series so far. They have lessened the crease, put better cameras in and it comes with the latest android software. I have been a Fold user since the Fold 3 and I don't see myself going back. I use the multitasking split screen feature almost everyday. The phone is buttery smooth and feels like a normal candy bar phone when Folded. I am really enjoying my experience with this phone and I'm still learning how to take and edit pictures in a more creative way. The new edit feature that allow...\n   View more\n   ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/11565182-400a-5537-a138-66042032d0a4)\n   Helpful? (31)\n   Originally posted on[Galaxy Z Fold8 Ultra 256GB (Unlocked)(SM-F976UZVAXAA)](https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/)\n   Value\n   5\n\n8. SamsungSuperFan\n\n   - Incentivized review\n\n   5\n   2026-08-07\n   Color: Violet Shadow|Storage: 256GB\n   Color: Violet Shadow|Storage: 256GB\n   5\n   I have had Z Fold series ever since they first came out. My last Fold was the 6 series, great product, great size but heavy with a case. I chose the Fold Ultra 8 for my newer version, and it is a wonderful product. It has the same basic features as the 6, but with great improvements. The phone is thinner, lighter, has a bigger screen, and new features. I have enjoyed working more with Gemini to accomplish a few tasks quicker and can't wait to spend a little more time exploring. There are some new features with photos...\n   View more\n   ![Review image send by user](https://photos-us.bazaarvoice.com/photo/2/cGhvdG86c2Ftc3VuZw/b3a82a70-45b0-530a-a4d4-f49ea82b47f2)\n   Helpful? (13)\n   Originally posted on[Galaxy Z Fold8 Ultra 256GB (Unlocked)(SM-F976UZVAXAA)](https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/)\n   Value\n   5\n\nLoading…\n\n![Bazaarvoice Authentic Reviews](https://apps.bazaarvoice.com/common/images/intelligent_trustmark_icons/trustmark_en.png)",
+      "media_type": "text/plain",
+      "type": "text"
+     },
+     "title": "Buy the Unlocked Galaxy Z Fold8 Ultra 256GB in Green | Samsung US",
+     "type": "document"
+    },
+    "retrieved_at": "2026-11-27T03:04:13+00:00",
+    "type": "web_fetch_result",
+    "url": "https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/"
+   },
+   "tool_use_id": "srvtoolu_012xiNxRqZUW7MfV9465hTiM",
+   "type": "web_fetch_tool_result"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_01JAgqCc7UrJxje5Q27RUgnG/cell.py\", line 11, in <module>\n    c=r[0];print(c.get('title'),c['result_type']);t=c['content'];print(len(t));print(t[:1500])\n                 ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01JAgqCc7UrJxje5Q27RUgnG",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01WA7gbDXkkeD5qtKZNwUga5",
+   "caller": null,
+   "input": {
+    "code": "print(type(r),str(r)[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "<class 'str'> {\"type\": \"web_fetch_result\", \"url\": \"https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/\", \"retrieved_at\": \"2026-11-27T03:04:13+00:00\", \"content\": {\"type\": \"document\", \"source\": {\"type\": \"text\", \"media_type\": \"text/plain\", \"data\": \"---\\ncanonical: https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/galaxy-z-fold8-ultra-256gb-unlocked-sku-sm-f976udgaxaa/\\nmeta-al:android:app_name: Shop Samsung\\nmeta-al:android:package: com.samsung.ecomm\\nmeta-al:android:url: android-app://com.samsung.ecomm/samsungestore/openpdp?product=SM-F976UDGAXAA&utm_source=google&utm_medium=ap_index&utm_campaign=s_com_app_indexing\\nmeta-al:ios:app_name: Shop Samsung\\nmeta-al:ios:app_store_id: 1274679179\\nmeta-description: Discover the Galaxy Z Fold8 Ultra 256GB in Green for powerful multitasking with flexible carrier compatibility. Find your foldable at Samsung US.\\nmeta-google-site-verification: tRRiAg-v-kU_FV5tU0IUtvibspXaAG4RcLu-oClDRVI\\nmeta-og:description: Discover the Galaxy Z Fold8 Ultra 256GB in Green for powerful multitasking with flexible carrier compatibility. Find your foldable at Samsung US.\\nmeta-og:image: https://image-us.samsung.com/SamsungUS/home/samsung-logo-191-1.jpg\\nmeta-og:site_name: Samsung US\\nmeta-og:title: Buy the Unlocked Galaxy Z Fold8 Ultra 256GB in Green | Samsung US\\nmeta-og:type: website\\nmeta-og:url: https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/galaxy-z-fold8-ultra-256gb-unlocked-sku-sm-f976udgaxaa/\\nmeta-title: Buy the Unlocked \n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01WA7gbDXkkeD5qtKZNwUga5",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01H1xNb5SmKmMJ5fXuutiJyY",
+   "caller": null,
+   "input": {
+    "code": "import json,re;t=json.loads(r)['content']['source']['data'];print(len(t))\nfor k in ['\\\\$\\\\d','stock','Sold out','Add to cart','Buy now','Notify','# ']:\n  for m in list(re.finditer(k,t,re.I))[:6]:print(k,'|',t[max(0,m.start()-100):m.start()+80].replace('\\n',' '))"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "15845\n#  | ltra 256GB in Green | Samsung US ---  Galaxy Z Fold8 UltraGalaxy Z Fold8Galaxy Z Flip8  4.9(2,803)  # Galaxy Z Fold8 Ultra  BLACK FRIDAY  Storage  Storage  256GB  512GB  1TB  Color\n#  | image-us.samsung.com/SamsungUS/home/explore/samsung-s8/S8_Unlocked_configurator_v4.png)  Reviews  ### Galaxy Z Fold8 Ultra  4.9 (2,803 Reviews)  Recommended by **79%** of customers\n#  | ://images.samsung.com/is/image/samsung/p6pim/us/feature/554117/us-galaxy-z-fold7-f966-547879996)  ### AI review summary for Galaxy Z Fold8 Ultra  - Customers praise the large inner\n#  | atisfaction.  AI-generated from customer ratings & reviews, and may include incentivized reviews.  ## Supported languages  This summary is AI-generated from ratings and reviews acr\n#  | nglish - German - French - Spanish - Portuguese - Italian - Korean - Chinese - Japanese - Arabic  ### Reviews with images & videos  All Images Videos  ![Photo from review](https://\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01H1xNb5SmKmMJ5fXuutiJyY",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQSlwUKEAgUGAI4AUIIdGhpbmtpbmcSDNX+gg/gLbVyft9OLRoMEL0gQyjf7fNXoQV4IjCUZVVl6aFtmVmhzc8mbbnSJ75QVNTvLpnhLxJ5oYd6Zy97Azkadiebpty8DoQRXa0qtATpeIuZTKbjrfGxGGpXFIlauHTw/6T3vJ9Xbs55TSHhJJKEz1/DlSSPBaEPMJR+tHgEhPE9B8YCeJjBMwI8b/uiUCqq8uC0LT+Amqn8uvRPrZu+3/Db5CB4sKgfDB8Pn7oOMo44kZN/F4oVnYEeb+9KeigQL4T6Rc+bDr1fCCAyqnE4sF2nwrlSVTKFgJMGbvMwHHQxeuEPODRg1o0BLf7lFUqrKcjn5gRRxLm1Ek1536Z8mzr0TkLbhPcB1VUNJoQhoLgSqN/bkCP0dy2KppssFTKleoLRH9JNr1dbTViX5Mv78gmvLV5WRxM/lGVgbKe8FM0rVX0mhhgP+cXU7Te3ICSu1PK9dEujpyAUIqF/qWo6LTFPFhcMDrMYFlHkTnL2fljxr6reHof4PGx9IrvRZRL+wNJs1G4ocSoeqqjRvL0Wt88Z5/OSwCIpFOWacfQY7k4SvZtwiJY8+km/MBW24DuHWWW4TTjRfdeVHgr+lT7VpCkd48MILSWwHGbhpLG39oSQ9TbQYsvVagVAq2z5+huEoAZq8l6Kli/bE6fHeCzd2ESN43Tt0Q8Reu72kqZbpT5n/zaC9XPa8woLqJVDd8zggiA2knqQ9/yVrPfXH7jnNlITg2/ZuDexToIkpKiAFkoSTYzK7Wk0m62C6sop3oduFkvQ011iBgXQZjU53MmR2FpJEWyHnIZ8aj9DjP3StEjlSuGL1MQxxU2DGut6lMptehKX7O0a8UE6qO9KiNnpxhIYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "srvtoolu_01PvwDHuHtYaeSZ4yma8hMk4",
+   "caller": null,
+   "input": {
+    "code": "i=t.find('BLACK FRIDAY');print(t[i:i+1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "BLACK FRIDAY\n\nStorage\n\nStorage\n\n256GB\n\n512GB\n\n1TB\n\nColor\n\nColor\n\nOnline Exclusive\n\nOnly available at Samsung.com and Samsung Experience Stores\n\nGreen Shadow\n\nViolet Shadow\n\nCream\n\nGraphite\n\nConnectivity\n\nConnectivity\n\nDue to high demand, we are experiencing a delay in delivery on popular combinations\n\nGet it by Dec. 2\n\n![](https://image-us.samsung.com/SamsungUS/home/explore/samsung-s8/S8_Unlocked_configurator_v4.png)\n\nReviews\n\n### Galaxy Z Fold8 Ultra\n\n4.9 (2,803 Reviews)\n\nRecommended by **79%** of customers.\n\nWrite a review\n\n5.0\n\n90% (2,522)\n\n4.0\n\n8% (236)\n\n3.0\n\n1% (32)\n\n2.0\n\n0% (7)\n\n1.0\n\n0% (6)\n\nView detail\n\nFeatures4.7\n\nPerformance4.5\n\nDesign4.5\n\nValue4.9\n\nAI Functionality4.5\n\n![AI review summary icon](https://images.samsung.com/is/image/samsung/p6pim/us/feature/554117/us-galaxy-z-fold7-f966-547879996)\n\n### AI review summary for Galaxy Z Fold8 Ultra\n\n- Customers praise the large inner display for transforming multitasking, enabling seamless app switching and entertainment without device changes.\n- Reviewers consistently highlight the near-invisible crease as a major refinement, noting it is barely felt or visible during use.\n- Many report fast, smooth performance with reliable battery life that meets or exceeds daily usage needs.\n- Customers appreciate improved camera quality, including sharper images and better low-light performance.\n- Long-term brand loyalists upgrading from earlier models describe this as the best version yet, expressing strong satisfaction.\n\nAI-generat\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01PvwDHuHtYaeSZ4yma8hMk4",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQS0QYKEAgUGAI4AUIIdGhpbmtpbmcSDH4lX2TpNWtsSznybRoMfzQrUrgUx9hNkm8TIjAsa22BWc1nkGsf3IIPhFrrGT8qGg3rjYgqLWvPrIRl/VF+PpQQkk7mIF21j/FcRGMq7gVuvUPATcaPL7pAm51qIvIhQWfNwBjfDP0xP0pSdIflA904656g+zzFYh+MpyjUIROrjl/a7SV8pMVr7R2w+LWQabatia4WIiyk5ny+sbdEjRVsi4wWpQLMVSxEBvOjG0HxMriHtwEjdxkvRByZvztOTD46sVLY5y5n4IH7yePKkGQbHRAHhEQ05dp7nyrW3oQcq77kdKVYMbYase0SG7EhsTgmnKnGz+e0sGdGXAAkhmmEgZPyJhtEIIJ72GuUc3l2gYAQso/TEPJr0x6VT7ZdTmLU7FRj/FAY9EiLhYfqcvmgVMA4vQb5hs3B8fCYRY4qdN6NfQ36mJDSbonl7bA5V0FXaoSQ3k7pvlFu27UKSbXf+OpAtLw0W0Aio9ky27Yz3NvxniZhuyT2IIGQ8r1pAFsBA4iFoibVssHLdUsqYk7S79k3iFlVniLHBWR4t/UCqjPxLiU6ZTa3xrZaIu70uWIJRHYEgOUyjFlwlpYjgYsj0Fjc0gU1j2XDuesMiqov8ww/9lruJ08CXd6Ir4VXQd0mzI2xZ7Mg9PctxWLtpiTQvCeuFUZxmXf8bIwhO261ngi5VSvAgGruqOIIegUW5/S8ahG0iQsoPG/GlF2M539h43ohn7r8IDSZR/qNHqOb0s4Pd4haLjLEkwtK7JBWyRxpRGG7JOoR9hBZPy2VeCS1fUbhFREvkgqOjWKD8PdNbkMUBbRA9sasvCKKtrkp6V1/u/mvTf4F8YUUz6h6ID7sqdtyLc8oo4C1tK6OgCrfiWWv6VnxWNYYK/Li3YIa9mXIt+t1qUEWu+70Vg3kolHUxifeN+200+L3xrLqimxghfQiUh0ksH/4Sg6N3YEYZVnSns2TAb3z2ba+04X808MAy3pi/EWt59917ZbE5Np4byY0QrH7k/KVpHqljeFg4Vtb1FmyqYLR8VxaBdQ3TnHnn7KSn5vcg5/oE//jsAUzGbZhHcKHMZNcz7lpc79E4EWEIzjQ0z7TFh+WSdMYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NAME: Galaxy Z Fold8 Ultra | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+   "type": "text"
+  }
+ ]
+}

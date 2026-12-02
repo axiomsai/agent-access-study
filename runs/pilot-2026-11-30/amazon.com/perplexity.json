@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.amazon.com/",
+  "https://www.amazon.com/s?srs=3022748011",
+  "https://www.amazon.com/s?srs=10210315011",
+  "https://www.amazon.com/stores/page/68969ADD-8BEB-4C1F-BD3A-692C3E9918C8",
+  "https://www.amazon.com/gp/aw/c",
+  "https://sellercentral.amazon.com/seller-forums/discussions/t/d10c16a134637beccbbd93f339c71cd2?mons_sel_locale=en_US",
+  "https://sellercentral.amazon.com/seller-forums/discussions/t/b425ea60-d82b-4f9f-aeef-55790b03a067",
+  "https://www.amazon.com/robots.txt",
+  "https://www.amazon.com/gp/navigation-country/",
+  "https://www.amazon.com/-/es/"
+ ],
+ "cited_store": true,
+ "answer": "Warm-weather looks — Home[1]",
+ "cost_usd": 0.00507,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Warm-weather looks — Home[1]",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.amazon.com/",
+   "https://www.amazon.com/s?srs=3022748011",
+   "https://www.amazon.com/s?srs=10210315011",
+   "https://www.amazon.com/stores/page/68969ADD-8BEB-4C1F-BD3A-692C3E9918C8",
+   "https://www.amazon.com/gp/aw/c",
+   "https://sellercentral.amazon.com/seller-forums/discussions/t/d10c16a134637beccbbd93f339c71cd2?mons_sel_locale=en_US",
+   "https://sellercentral.amazon.com/seller-forums/discussions/t/b425ea60-d82b-4f9f-aeef-55790b03a067",
+   "https://www.amazon.com/robots.txt",
+   "https://www.amazon.com/gp/navigation-country/",
+   "https://www.amazon.com/-/es/"
+  ],
+  "created": 1796067927,
+  "id": "resp_c87c8c7d-c86c-484f-bb67-05a77715e92f",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": "2025-05-31",
+    "last_updated": "2025-06-07",
+    "place_metadata": null,
+    "snippet": "Shortcuts menu\nSkip to\nMain content\n...\nHome\n...\nShop all",
+    "source": "web",
+    "title": "Warm-weather looks",
+    "url": "https://www.amazon.com/"
+   },
+   {
+    "date": null,
+    "last_updated": "2025-11-03",
+    "place_metadata": null,
+    "snippet": "Skip to main content\nNo results for\nTry checking your spelling or use more general terms\nNeed help?\nVisit the help section",
+    "source": "web",
+    "title": "Amazon.com",
+    "url": "https://www.amazon.com/s?srs=3022748011"
+   },
+   {
+    "date": "2010-03-26",
+    "last_updated": "2026-11-30",
+    "place_metadata": null,
+    "snippet": "Amazon.com\n- Disability Customer Support\n...\n# 1-48 of over 900,000 results\n## Results\nCheck each product page for other buying options.",
+    "source": "web",
+    "title": "Amazon.com:",
+    "url": "https://www.amazon.com/s?srs=10210315011"
+   },
+   {
+    "date": null,
+    "last_updated": "2025-11-03",
+    "place_metadata": null,
+    "snippet": "Skip to main content\nSee products\nBack to top\n...\n© 1996-2024, Amazon.com, Inc. or its affiliates",
+    "source": "web",
+    "title": "Home",
+    "url": "https://www.amazon.com/stores/page/68969ADD-8BEB-4C1F-BD3A-692C3E9918C8"
+   },
+   {
+    "date": null,
+    "last_updated": "2025-11-04",
+    "place_metadata": null,
+    "snippet": "Amazon.com Shopping Cart\n# All Carts\nSorry, there was a problem getting this information.\nPlease try again, or search for more options.",
+    "source": "web",
+    "title": "All Carts",
+    "url": "https://www.amazon.com/gp/aw/c"
+   },
+   {
+    "date": "2020-09-09",
+    "last_updated": "2026-10-16",
+    "place_metadata": null,
+    "snippet": "Problem with Amazon.com (not SC) on Chrome?\n...\n# Problem with Amazon.com (not SC) on Chrome?\n...\nThis started on Sept 8th, 2020 and only happens on Chrome (tried Firefox, Edge and IE, they all work).\n1. A+ contents are not showing on product listings.\nCopied the exact URL onto Firefix or Edge, disp...",
+    "source": "web",
+    "title": "Problem with Amazon.com (not SC) on Chrome?",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/d10c16a134637beccbbd93f339c71cd2?mons_sel_locale=en_US"
+   },
+   {
+    "date": "2023-12-14",
+    "last_updated": "2026-10-13",
+    "place_metadata": null,
+    "snippet": "amazon.com can't be opened\n...\n# amazon.com can't be opened\nHas anyone ever had the situation that amazon.com can't be opened at the front desk of Amazon?\nIt is only the situation in the United States station.\nAsk for help.\nMany methods have been tried, such as switching the machine on and off, chan...",
+    "source": "web",
+    "title": "amazon.com can't be opened",
+    "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/b425ea60-d82b-4f9f-aeef-55790b03a067"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-17",
+    "place_metadata": null,
+    "snippet": "User-agent: *\nDisallow: /exec/obidos/account-access-login\nDisallow: /exec/obidos/change-style\nDisallow: /exec/obidos/flex-sign-in\nDisallow: /exec/obidos/handle-buy-box\nDisallow: /exec/obidos/tg/cm/member/\nDisallow: /gp/aw/help/id=sss\nDisallow: /gp/cart\nDisallow: /gp/flex\nDisallow: /gp/product/e-mail...",
+    "source": "web",
+    "title": "robots.txt",
+    "url": "https://www.amazon.com/robots.txt"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-17",
+    "place_metadata": null,
+    "snippet": "Go to website\n### Website (Country/Region)\nNOTE: A new country/region website selection will open in a new tab.",
+    "source": "web",
+    "title": "www.amazon.com › gp › navigation-countryGo to website - amazon.com",
+    "url": "https://www.amazon.com/gp/navigation-country/"
+   },
+   {
+    "date": "2010-03-26",
+    "last_updated": "2026-11-29",
+    "place_metadata": null,
+    "snippet": "Amazon.com en espanol.\nGasta menos.\n...\n## Hasta 60%: aparatos Amazon",
+    "source": "web",
+    "title": "Amazon.com en espanol. Gasta menos. Sonríe más.",
+    "url": "https://www.amazon.com/-/es/"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 9,
+   "cost": {
+    "input_tokens_cost": 0.00081,
+    "output_tokens_cost": 3e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00334
+   },
+   "prompt_tokens": 56,
+   "search_context_size": "low",
+   "total_tokens": 65
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "domain": "gap.com",
+ "url": "https://www.gap.com/browse/product.do?pid=1184966022",
+ "idx": 4,
+ "at": "2026-11-24T12:33:26-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "7649 chars, copy dated 2026-11-04 (20 days old)",
+   "parsed": true,
+   "name": "Kids CashSoft Rib Beanie",
+   "price": 17.0,
+   "price_raw": "$17.00",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": "2026-11-04T00:17:05+00:00",
+   "age_days": 20,
+   "cost_usd": 0.10564
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Kids CashSoft Rib Beanie",
+   "price": 11.0,
+   "price_raw": "$11.00",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00028
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Kids CashSoft Rib Beanie",
+   "price": 11.0,
+   "price_raw": "$11.00",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.0235
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Kids CashSoft Rib Beanie",
+   "price": 29.95,
+   "price_raw": "$29.95",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00514
+  }
+ }
+}

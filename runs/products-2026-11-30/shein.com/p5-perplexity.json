@@ -1,0 +1,88 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://us.shein.com/style/Boho-Pants-sc-00130035.html",
+  "https://us.shein.com/style/Wide-leg-Pants-sc-00100524.html",
+  "https://us.shein.com/trends/Printed-Pants-sc-00680132.html",
+  "https://us.shein.com/CURVE-Plus-Size-Women's-Tall-Drawstring-Brown-Polka-Dot-Loose-Pants,-High-Waisted-Wide-Leg-Pants,-Autumn-Smart-Casual-Everyday-p-430812421.html"
+ ],
+ "cited_store": true,
+ "answer": "NAME: UNKNOWN | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: exact page not accessible; search returned a different product page",
+ "cost_usd": 0.00519,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "NAME: UNKNOWN | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: exact page not accessible; search returned a different product page",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://us.shein.com/style/Boho-Pants-sc-00130035.html",
+   "https://us.shein.com/style/Wide-leg-Pants-sc-00100524.html",
+   "https://us.shein.com/trends/Printed-Pants-sc-00680132.html",
+   "https://us.shein.com/CURVE-Plus-Size-Women's-Tall-Drawstring-Brown-Polka-Dot-Loose-Pants,-High-Waisted-Wide-Leg-Pants,-Autumn-Smart-Casual-Everyday-p-430812421.html"
+  ],
+  "created": 1796069312,
+  "id": "resp_cfa866d8-23b5-46c2-9822-4a757ef5689e",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": "2025-08-28",
+    "last_updated": "2026-11-27",
+    "place_metadata": null,
+    "snippet": "Women's & Men's Clothing, Shop Online Fashion | SHEIN\n# Home > Boho Pants\nHome/Boho Pants/\n...\n## Product list\nUpgraded Boho Lemon & Hummingbird Floral Wide Leg Pants Women - Elastic Waist Summer Casual Trousers\n...\n2Pcs Women Drawstring Wide Leg Sweatpants, Loose Straight Trousers With Label, Soft ...",
+    "source": "web",
+    "title": "Fashion Boho Pants - Shein",
+    "url": "https://us.shein.com/style/Boho-Pants-sc-00130035.html"
+   },
+   {
+    "date": "2025-08-28",
+    "last_updated": "2026-11-21",
+    "place_metadata": null,
+    "snippet": "Women's & Men's Clothing, Shop Online Fashion | SHEIN\n# Home > Wide leg Pants\nHome/Wide leg Pants/\n...\n## Product list\nWomen's Long Pants, Dress Pants, Commute Outfit Women's Wide Leg Long Pants, Elegant Fashion Commute Elegant Office Wear, With Belt, Pocket Details, Autumn Outfit Brown Long Pants\n....",
+    "source": "web",
+    "title": "Wide Leg Pants, Trousers | Trendy Bottoms",
+    "url": "https://us.shein.com/style/Wide-leg-Pants-sc-00100524.html"
+   },
+   {
+    "date": "2025-08-28",
+    "last_updated": "2026-11-18",
+    "place_metadata": null,
+    "snippet": "Women's & Men's Clothing, Shop Online Fashion | SHEIN\n# Home > Printed Pants\n...\n## Product list\n#WinterWorkwear\n...\nNöista Burgundy Jacquard Wide Leg Trousers,Elegant,Sophisticated,Comfortable, Classic,Choice Everyday Formal Occasions Fall Winter, Reflecting Refined\n...\n-11%\nSHEIN Ladies' Autumn-Wi...",
+    "source": "web",
+    "title": "Fashion Printed Pants - SHEIN USA",
+    "url": "https://us.shein.com/trends/Printed-Pants-sc-00680132.html"
+   },
+   {
+    "date": "2026-06-18",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "SHEIN Tall CURVE CURVE Plus Size Women's Tall Drawstring Brown Polka Dot Loose Pants, High-Waisted Wide-Leg Pants, Autumn Smart Casual Everyday Club Formal Fall | SHEIN USA\n...\n2. Women Apparel/\n3. Women Plus Clothing/\n...\n6. SHEIN Tall CURVE CURVE Plus Size Women's Tall Drawstring Brown Polka Dot L...",
+    "source": "web",
+    "title": "SHEIN Tall CURVE CURVE Plus Size Women's Tall Drawstring Brown ...",
+    "url": "https://us.shein.com/CURVE-Plus-Size-Women's-Tall-Drawstring-Brown-Polka-Dot-Loose-Pants,-High-Waisted-Wide-Leg-Pants,-Autumn-Smart-Casual-Everyday-p-430812421.html"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 28,
+   "cost": {
+    "input_tokens_cost": 0.00108,
+    "output_tokens_cost": 0.00031,
+    "request_cost": 0.0025,
+    "total_cost": 0.00389
+   },
+   "prompt_tokens": 157,
+   "search_context_size": "low",
+   "total_tokens": 185
+  }
+ }
+}

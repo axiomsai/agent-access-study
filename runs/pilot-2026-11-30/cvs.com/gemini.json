@@ -1,0 +1,80 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.cvs.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information\nCategory: Pharmacy",
+ "finish": "STOP",
+ "cost_usd": 0.00118,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information\nCategory: Pharmacy",
+       "thoughtSignature": "ErYBCrMBAVjVB3v2HqyxhrCeuLX5gqKJmsciL1d9Wz824H53dEy9m1HZbaRlk/tqHnGtoRy0sl4MBLKhGtlvANNRKBqtyPZRk5J7X7H14mgghrubzlQI6idwTi0qSpcefuOe+GqKOg0CBHcKacIrCB87twzpCln1zvZn4aLbGGXpVp2Yabb5FUyI+lSCtdTkhSxw1N3kiShJMXGZmht7SFJSuNbsjV1VR5lI0jRBngx6J+VNJtbbI1w="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.cvs.com/",
+        "title": "CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "startIndex": 76,
+        "endIndex": 94,
+        "text": "Category: Pharmacy"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.cvs.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 44,
+   "totalTokenCount": 11637,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 11531,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 11531
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "a9INa57rCcPL8L0Ps9XM0QU"
+ }
+}

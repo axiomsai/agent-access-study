@@ -1,0 +1,104 @@
+{
+ "domain": "amazon.com",
+ "url": "https://www.amazon.com/",
+ "started": "2026-11-27T08:16:59-06:00",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "rules": {
+   "GPTBot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "ChatGPT-User": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "OAI-SearchBot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "PerplexityBot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Perplexity-User": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "ClaudeBot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Claude-User": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Claude-SearchBot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Google-Extended": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Meta-ExternalAgent": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Meta-ExternalFetcher": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Amazonbot": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Applebot-Extended": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "*": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   }
+  }
+ },
+ "control": {
+  "status": 202,
+  "final_url": "https://www.amazon.com/",
+  "bytes": 2007,
+  "error": null,
+  "title": "",
+  "markers": [
+   "javascript is disabled"
+  ],
+  "ok": false
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "836 chars, copy dated 2025-09-21 (432 days old)",
+   "answer": "I opened the page successfully. There was no error, block or captcha, and it was fetched on 2025-09-21.\n\n- **Title:** The tool didn't return one. The title field was empty (null), so I can't tell you the page's title.\n- **One product on the page:** \"Late Bloomer,\" listed under \"The latest listens.\"",
+   "cost_usd": 0.0679
+  },
+  "gemini": {
+   "verdict": "blocked",
+   "why": "URL_RETRIEVAL_STATUS_ERROR",
+   "answer": "Blocked",
+   "cost_usd": 3e-05
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "answer": "Page title: **Amazon.com**\n\nOne visible item: **no product or category name was visible; the page showed a verification prompt instead**.",
+   "cost_usd": 0.01129
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Warm-weather looks — Home [1]",
+   "cost_usd": 0.00507
+  }
+ }
+}

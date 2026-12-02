@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009422",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+ "finish": "STOP",
+ "cost_usd": 8e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+       "thoughtSignature": "EqkBCqYBAVjVB3ulncBCdcH2n9IHD6ZJ1qEQii+yOzv12IPVpYtxBz0mJIXcALi6kRVwUXqGjkBua/yy6VacYES+OW8TlSpnW4zx4Rw2+vnSD6l+4vFYnAIzYTmMueS/fu555wyfsGatl2etByjzDtuLQJZnWPD98jtBDpJrutcpnfLwjMs7+tqEEJ3XdUo3rcTWttssAN76bMbo0//D4q+Sq1694SmXySSkLw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009422",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 148,
+   "candidatesTokenCount": 71,
+   "totalTokenCount": 559,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 148
+    }
+   ],
+   "toolUsePromptTokenCount": 340,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 340
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "9tgNa9_zMLeEzLEPztmsoQI"
+ }
+}

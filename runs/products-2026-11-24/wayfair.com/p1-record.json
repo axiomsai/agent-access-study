@@ -1,0 +1,60 @@
+{
+ "domain": "wayfair.com",
+ "url": "https://www.wayfair.com/furniture/pdp/wade-logan-crandell-top-grain-100-genuine-italian-leather-swivel-barrel-chair-w100398878.html",
+ "idx": 1,
+ "at": "2026-11-24T12:27:54-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "15733 chars, copy dated 2026-11-24 (0 days old)",
+   "parsed": true,
+   "name": "Wade Logan® Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": "2026-11-24T18:27:58+00:00",
+   "age_days": 0,
+   "cost_usd": 0.18761
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair",
+   "price": 579.99,
+   "price_raw": "$579.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00109
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair",
+   "price": 579.99,
+   "price_raw": "$579.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.023030000000000002
+  },
+  "perplexity": {
+   "verdict": "blocked",
+   "why": "cited, answer reports a block",
+   "parsed": true,
+   "name": "Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: blocked",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00517
+  }
+ }
+}

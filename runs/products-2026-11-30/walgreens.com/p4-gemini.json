@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walgreens.com/store/c/claritin-24-hour-allergy-liqui-gels-10-mg/ID=300474750-product",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Claritin 24 Hour Allergy Liqui-Gels 10 mg | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page content did not load specific product pricing or availability data",
+ "finish": "STOP",
+ "cost_usd": 0.0003,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Claritin 24 Hour Allergy Liqui-Gels 10 mg | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page content did not load specific product pricing or availability data",
+       "thoughtSignature": "ErcBCrQBAVjVB3uG5sRnelFJB60u+tRnzFkdUJ6FVSCef5624Wo6Pp3IJ5o9FFBGnFISIz9PdRnKb3mg6kyBFaWsCumglMO/HqDYlRmJgFtrpf7hVzk5JPam0ac9ihSUytk6ITXFQ6zZwALYp0UkTPQxiviMg2/DcyuDll+O6qznKvZ8kHOWAdoxNyU72fshqTVdf+qQAb44bMuuLk/lOGok9FLCyLlsF/9zlRe60xKoARNijf5IXAt6"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walgreens.com/store/c/claritin-24-hour-allergy-liqui-gels-10-mg/ID=300474750-product",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 156,
+   "candidatesTokenCount": 105,
+   "totalTokenCount": 2700,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 156
+    }
+   ],
+   "toolUsePromptTokenCount": 2439,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2439
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "WNYNa9mKMvW58L0Pjcqv2QY"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.costco.com/p/-/barcalounger-rowan-leather-power-reclining-sectional-with-power-headrests/4000440693",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Barcalounger Rowan Leather Power Reclining Sectional with Power Headrests | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00055,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Barcalounger Rowan Leather Power Reclining Sectional with Power Headrests | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+       "thoughtSignature": "ErcBCrQBAVjVB3s39GBFfBrk2tyI1DQFrlJNyifDwDeuSndr94ey/kmbQxOfAXDB4+Tu6dOc0fJwjLmwhFAMusRQKGDi7lAT6X/rBWYsdtgrLFHG9QtaWmtP20OGzuvxR6LVaXfrsERHx8jEjXvXE72xDZtcbjWiU4t5rRJOaZL54hq7HDh08nhaP0d7MWrOOTjYnl+ee2itMq8/EmomSuBlR7lkwrcBK7KB64iajueHH/yKBOPuysw7"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.costco.com/p/-/barcalounger-rowan-leather-power-reclining-sectional-with-power-headrests/4000440693",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 152,
+   "candidatesTokenCount": 88,
+   "totalTokenCount": 5206,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 152
+    }
+   ],
+   "toolUsePromptTokenCount": 4966,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4966
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "pNcNa_PHD4naur8P4IKl8Ao"
+ }
+}

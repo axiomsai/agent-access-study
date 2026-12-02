@@ -1,0 +1,88 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.temu.com/",
+  "https://www.temu.com/c.html",
+  "https://www.temu.com/o1-0.html",
+  "https://www.temu.com/coupons.html"
+ ],
+ "cited_store": true,
+ "answer": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More — Clothing",
+ "cost_usd": 0.00507,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More — Clothing",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.temu.com/",
+   "https://www.temu.com/c.html",
+   "https://www.temu.com/o1-0.html",
+   "https://www.temu.com/coupons.html"
+  ],
+  "created": 1795543429,
+  "id": "resp_6cdd20fd-dcb6-4894-ada9-6008b85675bd",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": null,
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More",
+    "source": "web",
+    "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More",
+    "url": "https://www.temu.com/"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Temu | Shop All Categories - Free Returns Within 90 Days\n...\n## Toys & Games\n### Puppets & Puppet Theaters\n### Electronic Toys",
+    "source": "web",
+    "title": "Temu | Shop All Categories - Free Returns Within 90 Days",
+    "url": "https://www.temu.com/c.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Temu | Login\n# Sign in / Register\nAll data is safeguarded",
+    "source": "web",
+    "title": "Featured",
+    "url": "https://www.temu.com/o1-0.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-19",
+    "place_metadata": null,
+    "snippet": "## Women's Shoes\n### Women's Knee High Boots\n### Women's Over the knee Boots\n...\n## Toys & Games\n### Vehicles\n### Building Toys\n...\n## Pet Supplies\n### Pet Apparel & Accessories\n...\n## Business, Industry & Science\n### Packaging & Shipping Supplies",
+    "source": "web",
+    "title": "- Promo Codes and DEALS",
+    "url": "https://www.temu.com/coupons.html"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 17,
+   "cost": {
+    "input_tokens_cost": 0.00029,
+    "output_tokens_cost": 5e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00284
+   },
+   "prompt_tokens": 57,
+   "search_context_size": "low",
+   "total_tokens": 74
+  }
+ }
+}

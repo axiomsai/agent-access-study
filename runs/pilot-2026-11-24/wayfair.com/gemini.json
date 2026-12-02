@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.wayfair.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More\n\n**Product/Category Name:** Furniture",
+ "finish": "STOP",
+ "cost_usd": 0.00067,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More\n\n**Product/Category Name:** Furniture",
+       "thoughtSignature": "EqkBCqYBAWkUfRPSh9Rl7h/rvonFDLqfq4XrYXPYtPHYTYQtaVWQHYrQdffo04+GiTmILV9AMry8kxVWysZCS57nZkLmvRuJrW9pExR7ZakWFegRBCP4cAHwpVienXo1jppCCtvHFtguM2yBPXF0XIi16LI1D/HEyOTdHAqSxTEjrl5FEaxnHowpY0Yr0Zh9WBcT9UZ6DN9n2PxCcca1Gl4OMzztjvyV4i+2NA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.wayfair.com/",
+        "title": "Wayfair.com - Online Home Store for Furniture, Decor, Outdoors ..."
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 85,
+        "text": "**Page Title:** Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 87,
+        "endIndex": 123,
+        "text": "**Product/Category Name:** Furniture"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.wayfair.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 58,
+   "totalTokenCount": 6572,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 6452,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6452
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "oNEFa7j6MKShqtsPgt6KgQo"
+ }
+}

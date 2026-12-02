@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.aliexpress.com/",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "Blocked",
+ "finish": "STOP",
+ "cost_usd": 3e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Blocked",
+       "thoughtSignature": "ErcBCrQBAVjVB3tvUE6CHQrIb497EXHV3WLSvneVDsksNXqrGkrGfxCm3ctFjn0aVbmRZNAKpJVUD30p9nc3pasuuA3npJajIGohzahVG1GwRGDzh2DKEvxC0mGh+yUZohHqYOwy8sjNkGe73zyVw2wEKd0T+acfC0Vqb/BBKqsgrQ5ZuH3qNoJzgtF+ib911nzjoHgHPRk3vY2aCdJLkxehsEaz6mApIGeZP4pMWOX0yaXi4VwZXt8e"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.aliexpress.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 21,
+   "totalTokenCount": 272,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 189,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 189
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "fdINa-KjM4GNkPIPz4iG6Ak"
+ }
+}

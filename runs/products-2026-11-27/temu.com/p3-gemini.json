@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.temu.com/powerful-handheld-vacuum-cleaner-with-detachable-battery-suitable-for-pet-hair-floors-lightweight-vertical-vacuum-with-45-min---motor-led-floor-brush-voltage-plug-for-use-g-601103585498762.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Powerful Handheld Vacuum Cleaner With Detachable Battery Suitable For Pet Hair Floors Lightweight Vertical Vacuum With 45 Min Motor LED Floor Brush Voltage Plug For Use | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page appears to be a technical error/bot detection page or does not contain product information.",
+ "finish": "STOP",
+ "cost_usd": 0.00221,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Powerful Handheld Vacuum Cleaner With Detachable Battery Suitable For Pet Hair Floors Lightweight Vertical Vacuum With 45 Min Motor LED Floor Brush Voltage Plug For Use | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page appears to be a technical error/bot detection page or does not contain product information.",
+       "thoughtSignature": "EqkBCqYBAVjVB3szK9oruWOMV2Eg091XMpSeyNRi/6hwRlZ1rLsP5EAcWD4uK/9/ztpnBaXfDyc9NwSXucxCQT4RsaItgfg0OGRkMQfAl0Ldfdg3IWolBnoy0Zq+lKWeOIDzm75DMFnqrhchosRmMQ64AIVMm3Gb9A3HTTM7cNWDTvHkTN+7ijdDAjceoEw33tKQcvJe69ak7Pcubl1oMcr6uLeL1xzGqp0jGQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.temu.com/powerful-handheld-vacuum-cleaner-with-detachable-battery-suitable-for-pet-hair-floors-lightweight-vertical-vacuum-with-45-min---motor-led-floor-brush-voltage-plug-for-use-g-601103585498762.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 193,
+   "candidatesTokenCount": 163,
+   "totalTokenCount": 21603,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 193
+    }
+   ],
+   "toolUsePromptTokenCount": 21247,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 21247
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "dZEJa43PLqW6qtsP7da-wAk"
+ }
+}

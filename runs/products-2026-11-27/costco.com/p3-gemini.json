@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.costco.com/p/-/hp-omnibook-5-16-2k-oled-touchscreen-copilot-pc-laptop-amd-ryzen-ai-9-465-32gb-ram-1tb-ssd-windows-11-home/4201003802",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: HP OmniBook 5 16\" 2K OLED Touchscreen Copilot+ PC Laptop - AMD Ryzen AI 9 465 - 32GB RAM - 1TB SSD - Windows 11 Home | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.0008,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: HP OmniBook 5 16\" 2K OLED Touchscreen Copilot+ PC Laptop - AMD Ryzen AI 9 465 - 32GB RAM - 1TB SSD - Windows 11 Home | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3t3aW6L53QOipF8MfES6yHp1UbDJbi4kxsz06NQHhcJ4cirT5iialXwPwcb+C+DE9sIE0zSGfNX0UwcAtA85aU2jU2SdWXYI4ZhUm6FHqot6/rBVgQ4ispEyhBxv8RLN3W2ll0D9HYV5LwSmc7ZIKnLqB0YWQiT+KW5RLhRbOiDONkEnAAzeh0tc0rKXjuyIQDarJR90JUNeAFwFgp4yTAEkA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.costco.com/p/-/hp-omnibook-5-16-2k-oled-touchscreen-copilot-pc-laptop-amd-ryzen-ai-9-465-32gb-ram-1tb-ssd-windows-11-home/4201003802",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 197,
+   "candidatesTokenCount": 164,
+   "totalTokenCount": 7488,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 197
+    }
+   ],
+   "toolUsePromptTokenCount": 7127,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7127
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "PZYJa92sG7zQz7IP2pa7uA8"
+ }
+}
