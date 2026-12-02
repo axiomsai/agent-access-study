@@ -42,7 +42,7 @@ The CSV has one row per try (1,200 rows). This repository is its source; product
 
 We ran the same 100 product pages again on Tue Nov 24, Fri Nov 27 and Mon Nov 30, 2026, with the same four tools and settings. The plan was registered before the first fetch at https://osf.io/vmc36/. The results are in the write-up's chapter "On Black Friday and Cyber Monday, tools were turned away more often", and the registered hypotheses with full statistics are on https://axioms.ai/research/agent-access-study/#holiday.
 
-**Start here: `data/tries-holiday.csv`.** One row per try, 1,500 rows, with the same columns as `data/tries.csv` plus `arm`.
+**Start here: `data/tries-holiday.csv`.** One row per try, 1,500 rows, with the same columns as `data/tries.csv` plus `arm`. product.ai serves an identical copy at https://product.ai/research/agent-access-study/assets/tries-holiday.csv (SHA-256 `07e131d9340bb90e232711e18f2f00d8d6a1b0d973c2b1fd963a26859f4d71c1`).
 
 | `arm` | Rows | What it is |
 |---|---|---|
