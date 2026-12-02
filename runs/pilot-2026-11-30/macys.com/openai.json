@@ -1,0 +1,148 @@
+{
+ "model": "gpt-5.4-mini-2026-03-17",
+ "actions": [
+  [
+   "completed",
+   "open_page",
+   "https://www.macys.com/"
+  ]
+ ],
+ "answer": "Title: Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\nOne category name visible: Women ([macys.com](https://www.macys.com/))",
+ "cost_usd": 0.01229,
+ "raw": {
+  "id": "resp_0cd22a614cad8886006b0dd276e20c87d09ce7ac5474eef4b8",
+  "object": "response",
+  "created_at": 1796067958,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1796067960,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "moderation": null,
+  "output": [
+   {
+    "id": "ws_0cd22a614cad8886006b0dd277637487d0b16c3b23e8d69618",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "open_page",
+     "url": "https://www.macys.com/"
+    }
+   },
+   {
+    "id": "msg_0cd22a614cad8886006b0dd2782f7c87d0acba40c23f5569c4",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 151,
+        "start_index": 114,
+        "title": "Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com",
+        "url": "https://www.macys.com/"
+       }
+      ],
+      "logprobs": [],
+      "text": "Title: Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\nOne category name visible: Women ([macys.com](https://www.macys.com/))"
+     }
+    ],
+    "phase": "final_answer",
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "24h",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "none",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "auto",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 0
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 0.98,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8577,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 4352
+   },
+   "output_tokens": 73,
+   "output_tokens_details": {
+    "reasoning_tokens": 30
+   },
+   "total_tokens": 8650
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

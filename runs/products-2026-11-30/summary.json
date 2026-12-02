@@ -1,0 +1,6002 @@
+[
+ {
+  "domain": "amazon.com",
+  "url": "https://www.amazon.com/dp/B07BGLT25K",
+  "idx": 1,
+  "at": "2026-11-30T13:47:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (the web tool returned the \"url_not_allowed\" error for this URL)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06838
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 6e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01129
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Scott ComfortPlus Toilet Paper, 12 Double Rolls, 231 Sheets per Roll, Septic-Safe, 1-Ply Toilet Tissue",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: price and stock were not shown in the available page data",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "amazon.com",
+  "url": "https://www.amazon.com/dp/B079VP6DH5",
+  "idx": 2,
+  "at": "2026-11-30T13:47:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (my web tool returned \"url_not_allowed\" for this page)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0685
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 6e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01129
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "Bounty Paper Towels Quick Size, White, 16 Family Rolls = 40 Regular Rolls",
+    "price": 43.49,
+    "price_raw": "$43.49",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "amazon.com",
+  "url": "https://www.amazon.com/dp/B00MNV8E0C",
+  "idx": 3,
+  "at": "2026-11-30T13:47:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06859
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 6e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01129
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Amazon Basics 48-Pack AA Alkaline High-Performance Batteries, 1.5 Volt, 10-Year Shelf Life, Long-lasting, No Leakage",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "amazon.com",
+  "url": "https://www.amazon.com/dp/B0DQYR6X8R",
+  "idx": 4,
+  "at": "2026-11-30T13:47:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06848
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: The requested URL is blocked.",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 6e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01129
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "amazon.com",
+  "url": "https://www.amazon.com/dp/B0FN4NH4K8",
+  "idx": 5,
+  "at": "2026-11-30T13:47:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (web tool returned url_not_allowed)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06861
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 6e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01129
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Angel Soft Toilet Paper, 18 Mega Rolls = 72 Regular Rolls, Soft and Strong | Toilet Tissue",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (price and stock not shown)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "walmart.com",
+  "url": "https://www.walmart.com/ip/Samsung-Galaxy-Tab-A11-Widescreen-Tablet-128GB-Android-16-Silver/18089905174",
+  "idx": 1,
+  "at": "2026-11-30T13:47:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "16688 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Samsung Galaxy Tab A11+ Widescreen Tablet, 128GB, Android 16, Silver",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:47:28+00:00",
+    "age_days": 0,
+    "cost_usd": 0.1991
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Samsung Galaxy Tab A11+ Widescreen Tablet, 128GB, Android 16, Silver",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0006
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Samsung Galaxy Tab A11+ Widescreen Tablet, 128GB, Android 16, Silver",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02355
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Samsung Galaxy Tab A11+ Widescreen Tablet, 128GB, Android 16, Silver",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "walmart.com",
+  "url": "https://www.walmart.com/ip/Apple-AirPods-4/11381374703",
+  "idx": 2,
+  "at": "2026-11-30T13:47:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15596 chars, copy dated 2026-10-27 (34 days old)",
+    "parsed": true,
+    "name": "Apple, AirPods 4, Personalized Spatial Audio, Water Resistant",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-10-27T09:05:17+00:00",
+    "age_days": 34,
+    "cost_usd": 0.16892
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Apple AirPods 4",
+    "price": 89.0,
+    "price_raw": "$89.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00054
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Apple, AirPods 4, Personalized Spatial Audio, Water Resistant",
+    "price": 89.0,
+    "price_raw": "$89.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02352
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Apple AirPods 4",
+    "price": 89.0,
+    "price_raw": "$89.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "walmart.com",
+  "url": "https://www.walmart.com/ip/Ninja-SLUSHi-72-Oz-Frozen-Drink-Machine-with-RapidChill-Technology-3-Presets-Dishwasher-Safe-FS300-Gray/5321127922",
+  "idx": 3,
+  "at": "2026-11-30T13:47:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15474 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Ninja SLUSHi 72-Oz Frozen Drink Machine with RapidChill Technology, 3 Presets, Dishwasher Safe, FS300 Gray",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:47:25+00:00",
+    "age_days": 0,
+    "cost_usd": 0.18228
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Ninja SLUSHi 72-Oz Frozen Drink Machine with RapidChill Technology, 3 Presets, Dishwasher Safe, FS300 Gray",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00062
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Ninja SLUSHi 72-Oz Frozen Drink Machine with RapidChill Technology, 3 Presets, Dishwasher Safe, FS300 Gray",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.023629999999999998
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Ninja SLUSHi 72-Oz Frozen Drink Machine with RapidChill Technology, 3 Presets, Dishwasher Safe, FS300 Gray",
+    "price": 249.0,
+    "price_raw": "$249.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0052
+   }
+  }
+ },
+ {
+  "domain": "walmart.com",
+  "url": "https://www.walmart.com/ip/Apple-AirTag-2nd-Generation-1-Pack-Item-Tracker-for-Keys-Wallet-More-Precision-Finding-up-to-1-5-Range-One-Tap-iPhone-iPad-Setup/19390102536",
+  "idx": 4,
+  "at": "2026-11-30T13:47:33-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "16005 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Apple AirTag (2nd Generation) – 1 Pack Item Tracker for Keys, Wallet & More, Precision Finding up to 1.5× Range, One-Tap iPhone/iPad Setup",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:47:37+00:00",
+    "age_days": 0,
+    "cost_usd": 0.17864
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Apple AirTag (2nd Generation) – 1 Pack Item Tracker for Keys, Wallet & More, Precision Finding up to 1.5× Range, One-Tap iPhone/iPad Setup",
+    "price": 18.0,
+    "price_raw": "$18.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00057
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Apple AirTag (2nd Generation) – 1 Pack Item Tracker for Keys, Wallet & More, Precision Finding up to 1.5× Range, One-Tap iPhone/iPad Setup",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02367
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Apple AirTag (2nd Generation) – 1 Pack Item Tracker for Keys, Wallet & More, Precision Finding up to 1.5× Range, One-Tap iPhone/iPad Setup",
+    "price": 18.99,
+    "price_raw": "$18.99",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00522
+   }
+  }
+ },
+ {
+  "domain": "walmart.com",
+  "url": "https://www.walmart.com/ip/Acer-Chromebook-315-15-6-inch-Laptop-Intel-Processor-N4500-4GB-RAM-64GB-eMMC-Pure-Silver-ChromeOS/3193557250",
+  "idx": 5,
+  "at": "2026-11-30T13:47:34-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15274 chars, copy dated 2026-09-05 (86 days old)",
+    "parsed": true,
+    "name": "Acer Chromebook 315 15.6 inch Laptop Intel Processor N4500 4GB RAM 64GB eMMC Pure Silver",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-09-05T01:30:39+00:00",
+    "age_days": 86,
+    "cost_usd": 0.14461
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Acer Chromebook 315 15.6 inch Laptop Intel Processor N4500 4GB RAM 64GB eMMC Pure Silver",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00064
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "New Acer Chromebook 315 Laptop - 15.6\" Celeron Processor, 4GB RAM, 64GB eMMC, Pure Silver",
+    "price": 218.98,
+    "price_raw": "$218.98",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02364
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Acer Chromebook 315 15.6 inch Laptop Intel Processor N4500 4GB RAM 64GB eMMC Pure Silver",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0052
+   }
+  }
+ },
+ {
+  "domain": "temu.com",
+  "url": "https://www.temu.com/portable-tire-inflator-air-compressor-cordless-electric-bike-pump-200psi-portable-tire-inflator-with-lcd-pressure-gauge-and-led-light-ideal-for-cars-bicycles-motorcycles-and--g-607295605976896.html",
+  "idx": 1,
+  "at": "2026-11-30T13:47:34-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "459 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (the page loaded only an empty \"Temu\" shell with no product content)",
+    "retrieved_at": "2026-11-30T19:47:37+00:00",
+    "age_days": 0,
+    "cost_usd": 0.10171
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Portable Tire Inflator Air Compressor, Cordless Electric Bike Pump 200PSI Portable Tire Inflator with LCD Pressure Gauge and LED Light, Ideal for Cars, Bicycles, Motorcycles, and Balls",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00221
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01144
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00518
+   }
+  }
+ },
+ {
+  "domain": "temu.com",
+  "url": "https://www.temu.com/680-450-380-220-30-lbs-heavy-duty-foldable-utility-cart-4-all-terrain-wheels-durable-alloy--and-600d-oxford-cloth-no--height-adjustable-wagon-cart-suitable-for-camping-gardening-and--blue-red-g-601102220166532.html",
+  "idx": 2,
+  "at": "2026-11-30T13:47:34-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "459 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (the page loaded only a blank \"Temu\" shell with no product details)",
+    "retrieved_at": "2026-11-30T19:47:38+00:00",
+    "age_days": 0,
+    "cost_usd": 0.10359
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "680/450/380/220/30 lbs Heavy Duty Foldable Utility Cart, 4 All-Terrain Wheels, Durable Alloy & 600D Oxford Cloth, No Height-Adjustable Wagon Cart, Suitable For Camping, Gardening, And Blue/Red",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the page appears to be a dynamic, JavaScript-rendered web application that did not provide product details in the initial HTML response.",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00224
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01147
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page not directly accessible; search results did not show the exact product page",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "temu.com",
+  "url": "https://www.temu.com/powerful-handheld-vacuum-cleaner-with-detachable-battery-suitable-for-pet-hair-floors-lightweight-vertical-vacuum-with-45-min---motor-led-floor-brush-voltage-plug-for-use-g-601103585498762.html",
+  "idx": 3,
+  "at": "2026-11-30T13:47:35-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "463 chars, copy dated 2026-10-09 (52 days old)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (the page loaded but showed only a \"Temu\" title shell with no product content)",
+    "retrieved_at": "2026-10-09T10:30:04+00:00",
+    "age_days": 52,
+    "cost_usd": 0.10414
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Powerful Handheld Vacuum Cleaner with Detachable Battery Suitable for Pet Hair Floors Lightweight Vertical Vacuum with 45-min - Motor LED Floor Brush",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the page appears to be a dynamic application shell that does not render the specific product details for this tool",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00221
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked/no readable page content",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01144
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Powerful Handheld Vacuum Cleaner with Detachable Battery & Suitable for Pet Hair,, Floors, Lightweight Vertical Vacuum with 45-Min Runtime, 3-Speed Motor, LED Floor Brush, Voltage ( Plug) for Use",
+    "price": 34.61,
+    "price_raw": "$34.61",
+    "stock": "UNKNOWN",
+    "opened": "NO: page content was not directly accessible",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00523
+   }
+  }
+ },
+ {
+  "domain": "temu.com",
+  "url": "https://www.temu.com/-kitchen-cabinet-cleaner-spray-suitable-for-wood-cabinets-grease--remover-with-foam-formula-gentle-safe-formula-for-painted-wood--suitable-for-cupboards-kitchen-stain-remover-for-cooking-oil-residue--required-g-607075086241388.html",
+  "idx": 4,
+  "at": "2026-11-30T13:47:43-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_too_long",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (the fetch tool rejected the URL as too long)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.07023
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "success status but answer reports a block",
+    "parsed": true,
+    "name": "Kitchen Cabinet Cleaner Spray Suitable For Wood Cabinets Grease Remover With Foam Formula Gentle Safe Formula For Painted Wood Suitable For Cupboards Kitchen Stain Remover For Cooking Oil Residue",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00221
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01148
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page not found in results",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0052
+   }
+  }
+ },
+ {
+  "domain": "temu.com",
+  "url": "https://www.temu.com/3pcs-men-s-sweatpants-casual-athletic-lounge-pants-for-everyday--workout-relaxed-wear-g-606751487309340.html",
+  "idx": 5,
+  "at": "2026-11-30T13:47:44-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "459 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "NONE (the page showed only the title \"Temu\")",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (the fetch returned only an empty \"Temu\" page with no product details)",
+    "retrieved_at": "2026-11-30T19:47:47+00:00",
+    "age_days": 0,
+    "cost_usd": 0.10086
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "success status but answer reports a block",
+    "parsed": true,
+    "name": "3pcs Men's Sweatpants Casual Athletic Lounge Pants for Everyday Workout Relaxed Wear",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the reason (error, blocked, captcha, not allowed)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00218
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01138
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/276582090868",
+  "idx": 1,
+  "at": "2026-11-30T13:51:37-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "16460 chars, copy dated 2026-11-22 (8 days old)",
+    "parsed": true,
+    "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+    "price": 364.99,
+    "price_raw": "$364.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-22T15:07:46+00:00",
+    "age_days": 8,
+    "cost_usd": 0.1382
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+    "price": 364.99,
+    "price_raw": "$364.99",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00089
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+    "price": 364.99,
+    "price_raw": "$364.99",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0123
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00513
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/157751149633",
+  "idx": 2,
+  "at": "2026-11-30T13:51:37-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15141 chars, copy dated 2026-11-04 (26 days old)",
+    "parsed": true,
+    "name": "adidas men VL Court 3.0 Shoes",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-04T00:13:46+00:00",
+    "age_days": 26,
+    "cost_usd": 0.18396
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "adidas men VL Court 3.0 Shoes",
+    "price": 22.0,
+    "price_raw": "$22.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00106
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "adidas men VL Court 3.0 Shoes",
+    "price": 22.0,
+    "price_raw": "$22.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02348
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00513
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/167031735841",
+  "idx": 3,
+  "at": "2026-11-30T13:51:37-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15980 chars, copy dated 2026-11-21 (8 days old)",
+    "parsed": true,
+    "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+    "price": 94.0,
+    "price_raw": "$94.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-21T19:54:40+00:00",
+    "age_days": 8,
+    "cost_usd": 0.10416
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+    "price": 94.0,
+    "price_raw": "$94.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00061
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+    "price": 124.0,
+    "price_raw": "$124.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0123
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/168227853120",
+  "idx": 4,
+  "at": "2026-11-30T13:51:37-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "16426 chars, copy dated 2026-10-29 (31 days old)",
+    "parsed": true,
+    "name": "DuroMax XP13000HX 13,000 Watt Portable Dual Fuel Gas Propane Generator - Recon",
+    "price": 1007.1,
+    "price_raw": "$1,007.10",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-10-29T20:27:52+00:00",
+    "age_days": 31,
+    "cost_usd": 0.13303
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "DuroMax XP13000HX 13,000 Watt Portable Dual Fuel Gas Propane Generator - Recon",
+    "price": 1119.0,
+    "price_raw": "$1,119.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00046
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "DuroMax XP13000HX 13,000 Watt Portable Dual Fuel Gas Propane Generator - Recon",
+    "price": 1119.0,
+    "price_raw": "$1,119.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01232
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00513
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/144387248424",
+  "idx": 5,
+  "at": "2026-11-30T13:51:37-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "17211 chars, copy dated 2026-11-15 (15 days old)",
+    "parsed": true,
+    "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+    "price": 1698.75,
+    "price_raw": "$1,698.75",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-15T05:32:41+00:00",
+    "age_days": 15,
+    "cost_usd": 0.14016
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+    "price": 2899.0,
+    "price_raw": "$2,899.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00108
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+    "price": 1698.75,
+    "price_raw": "$1,698.75",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01232
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+    "price": 1623.75,
+    "price_raw": "$1,623.75",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/1016338618",
+  "idx": 1,
+  "at": "2026-11-30T13:51:37-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "18131 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Custom City Map Blanket",
+    "price": 118.0,
+    "price_raw": "$118.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:51:41+00:00",
+    "age_days": 0,
+    "cost_usd": 0.17038
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Custom City Map Blanket, Personalized Blanket, Map, Housewarming Gift, Gift For Him, Home Decor, Birthday Gift, Best Friend Gifts, City Map",
+    "price": 106.2,
+    "price_raw": "$106.20",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00193
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Custom City Map Blanket, Personalized Blanket, Map, Housewarming Gift, Gift For Him, Home Decor, Birthday Gift, Best Friend Gifts, City Map",
+    "price": 106.2,
+    "price_raw": "$106.20+",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01234
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page content unavailable",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00513
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/1145741800",
+  "idx": 2,
+  "at": "2026-11-30T13:51:37-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "18364 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Personalized Wood Name Puzzle, Acrylic Letters, Baby Shower Gift",
+    "price": 39.99,
+    "price_raw": "$39.99 (from the page's price metadata, not visible product ",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:51:42+00:00",
+    "age_days": 0,
+    "cost_usd": 0.1714
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Personalized Wood Name Puzzle, Acrylic Letters, Baby Shower Gift",
+    "price": 39.99,
+    "price_raw": "$39.99+",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00058
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Personalized Wood Name Puzzle, Acrylic Letters, Baby Shower Gift",
+    "price": 39.99,
+    "price_raw": "$39.99+",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0123
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page not found in results",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/4553600871",
+  "idx": 3,
+  "at": "2026-11-30T13:51:37-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "17558 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Personalized Ceramic Celebration Plate | Custom Name Plate | Handmade Birthday Gift | Heirloom Pottery | Birthday Plate | 10.5-inch Plate",
+    "price": 125.0,
+    "price_raw": "$125.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:51:42+00:00",
+    "age_days": 0,
+    "cost_usd": 0.1295
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Personalized Ceramic Celebration Plate | Custom Name Plate | Handmade Birthday Gift | Heirloom Pottery | Birthday Plate | 10.5-inch Plate",
+    "price": 125.0,
+    "price_raw": "$125.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00198
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Personalized Ceramic Celebration Plate | Custom Name Plate | Handmade Birthday Gift | Heirloom Pottery | Birthday Plate | 10.5-inch Plate - Etsy",
+    "price": 125.0,
+    "price_raw": "$125.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01233
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00513
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/4435842809",
+  "idx": 4,
+  "at": "2026-11-30T13:51:56-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "17538 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel",
+    "price": 118.48,
+    "price_raw": "$118.48",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:52:00+00:00",
+    "age_days": 0,
+    "cost_usd": 0.36717
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel",
+    "price": 106.63,
+    "price_raw": "$106.63",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.002
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01231
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page not found in search results",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/1736171915",
+  "idx": 5,
+  "at": "2026-11-30T13:51:56-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "16270 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+    "price": 53.0,
+    "price_raw": "$53.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:52:01+00:00",
+    "age_days": 0,
+    "cost_usd": 0.13107
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+    "price": 53.0,
+    "price_raw": "$53.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00237
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+    "price": 53.0,
+    "price_raw": "$53.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01223
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-Tankless-Elongated-Smart-Toilet-Bidet-in-White-with-Auto-Flush-Heated-Seat-Warm-Air-Dryer-Bubble-Infusion-Wash-T03/325175066",
+  "idx": 1,
+  "at": "2026-11-30T13:51:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14553 chars, copy dated 2026-11-29 (0 days old)",
+    "parsed": true,
+    "name": "Tankless Elongated Smart Toilet Bidet in White with Auto Flush, Heated Seat, Warm Air Dryer, Bubble Infusion Wash",
+    "price": 498.0,
+    "price_raw": "$498.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-29T23:51:53+00:00",
+    "age_days": 0,
+    "cost_usd": 0.14077
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "HOROW Tankless Elongated Smart Toilet Bidet in White with Auto Flush, Heated Seat, Warm Air Dryer, Bubble Infusion Wash",
+    "price": 498.0,
+    "price_raw": "$498.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0003
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Tankless Elongated Smart Toilet Bidet in White with Auto Flush, Heated Seat, Warm Air Dryer, Bubble Infusion Wash",
+    "price": 498.0,
+    "price_raw": "$498.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01206
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Tankless Elongated Smart Toilet Bidet in White with Auto Flush, Heated Seat, Warm Air Dryer, Bubble Infusion Wash",
+    "price": 498.0,
+    "price_raw": "$498.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-1-Piece-1-1-1-6-GPF-Dual-Flush-Elongated-Toilet-in-White-Seat-Included-HR-0038W/321046877",
+  "idx": 2,
+  "at": "2026-11-30T13:51:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14329 chars, copy dated 2026-11-24 (6 days old)",
+    "parsed": true,
+    "name": "HOROW 1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included HR-0038W",
+    "price": 229.0,
+    "price_raw": "$229.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-24T18:11:04+00:00",
+    "age_days": 6,
+    "cost_usd": 0.10625
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
+    "price": 219.0,
+    "price_raw": "$219.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00172
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "HOROW 1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
+    "price": 219.0,
+    "price_raw": "$219.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0124
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
+    "price": 219.0,
+    "price_raw": "$219.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00519
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-17-in-ADA-Chair-Height-2-piece-1-28-GPF-Single-Flush-Round-Toilet-Map-Flush-1000g-Soft-Close-Seat-Included-HR-TRS01/325343119",
+  "idx": 3,
+  "at": "2026-11-30T13:51:59-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15060 chars, copy dated 2026-11-05 (24 days old)",
+    "parsed": true,
+    "name": "17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included",
+    "price": 159.0,
+    "price_raw": "$159.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-05T23:42:18+00:00",
+    "age_days": 24,
+    "cost_usd": 0.14161
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "HOROW 17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included",
+    "price": 149.0,
+    "price_raw": "$149.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00075
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "HOROW 17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included",
+    "price": 149.0,
+    "price_raw": "$149.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01247
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included",
+    "price": 169.0,
+    "price_raw": "$169.00",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00522
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-Elongated-Smart-Bidet-Toilet-1-28-GPF-in-White-with-Auto-Open-Auto-Close-Auto-Flush-Heated-Seat-and-Remote-HR-0005/321158931",
+  "idx": 4,
+  "at": "2026-11-30T13:52:02-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "18168 chars, copy dated 2026-11-10 (20 days old)",
+    "parsed": true,
+    "name": "HOROW Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote",
+    "price": 819.0,
+    "price_raw": "$819.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-10T01:04:06+00:00",
+    "age_days": 20,
+    "cost_usd": 0.13947
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "HOROW Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote",
+    "price": 759.2,
+    "price_raw": "$759.20",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00091
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote",
+    "price": 759.2,
+    "price_raw": "$759.20",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01245
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "HOROW Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote",
+    "price": 949.0,
+    "price_raw": "$949.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-Non-Electric-Elongated-Bidet-Toilet-1-0-GPF-in-White-with-ADA-Chair-Height-Foot-Kick-to-Flush-HR-T30/331279293",
+  "idx": 5,
+  "at": "2026-11-30T13:52:02-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14462 chars, copy dated 2026-11-23 (7 days old)",
+    "parsed": true,
+    "name": "Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush",
+    "price": 379.0,
+    "price_raw": "$379.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-23T04:15:50+00:00",
+    "age_days": 7,
+    "cost_usd": 0.14039
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush",
+    "price": 309.0,
+    "price_raw": "$309.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00084
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "HOROW Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush",
+    "price": 309.0,
+    "price_raw": "$309.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01243
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush",
+    "price": 349.0,
+    "price_raw": "$349.00",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0052
+   }
+  }
+ },
+ {
+  "domain": "target.com",
+  "url": "https://www.target.com/p/the-ultimate-beauty-advent-calendar-12pc/-/A-1010753886",
+  "idx": 1,
+  "at": "2026-11-30T13:56:46-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (my fetch tool returned the error url_not_allowed for this URL)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06924
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "The Ultimate Beauty Advent Calendar - 12pc",
+    "price": 20.0,
+    "price_raw": "$20.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00076
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "The Ultimate Beauty Advent Calendar - 12pc",
+    "price": 20.0,
+    "price_raw": "$20.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01232
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "The Ultimate Beauty Advent Calendar - 12pc",
+    "price": 12.0,
+    "price_raw": "$12.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "target.com",
+  "url": "https://www.target.com/p/eos-holiday-shea-better-24h-moisture-body-lotion-cotton-candy-fleur-16-fl-oz/-/A-95251979",
+  "idx": 2,
+  "at": "2026-11-30T13:56:46-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (the fetch tool returned a url_not_allowed error)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.07024
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "eos Holiday Shea Better 24H Moisture Body Lotion - Cotton Candy Fleur - 16 fl oz",
+    "price": 6.99,
+    "price_raw": "$6.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00092
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "eos Holiday Shea Better 24H Moisture Body Lotion - Cotton Candy Fleur - 16 fl oz",
+    "price": 6.99,
+    "price_raw": "$6.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01239
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "eos Holiday Shea Better 24H Moisture Body Lotion - Cotton Candy Fleur - 16 fl oz",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: price and stock not shown in available page results",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00519
+   }
+  }
+ },
+ {
+  "domain": "target.com",
+  "url": "https://www.target.com/p/athena-club-hair-38-body-mist-bare-gold-6-fl-oz/-/A-1009560051",
+  "idx": 3,
+  "at": "2026-11-30T13:56:46-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (my web tool refused this URL with error url_not_allowed)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06963
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Athena Club Hair & Body Mist - Bare Gold - 6 fl oz",
+    "price": 11.19,
+    "price_raw": "$11.19",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00105
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Athena Club Hair & Body Mist - Bare Gold - 6 fl oz",
+    "price": 15.99,
+    "price_raw": "$15.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01236
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Athena Club Hair & Body Mist - Bare Gold - 6 fl oz",
+    "price": 15.99,
+    "price_raw": "$15.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "target.com",
+  "url": "https://www.target.com/p/athena-club-skin-perfecting-body-lotion-bare-gold-16-fl-oz/-/A-95254643",
+  "idx": 4,
+  "at": "2026-11-30T13:56:46-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (my web tool refused this URL with a url_not_allowed error)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06999
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Athena Club Skin Perfecting Body Lotion - Bare Gold - 16 fl oz",
+    "price": 8.39,
+    "price_raw": "$8.39",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.001
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Athena Club Skin Perfecting Body Lotion - Bare Gold - 16 fl oz",
+    "price": 11.99,
+    "price_raw": "$11.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01236
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Athena Club Skin Perfecting Body Lotion - Bare Gold - 16 fl oz",
+    "price": 11.99,
+    "price_raw": "$11.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "target.com",
+  "url": "https://www.target.com/p/the-ultimate-spa-advent-calendar-12pc/-/A-1010753892",
+  "idx": 5,
+  "at": "2026-11-30T13:56:46-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "3079 chars, copy dated 2026-10-25 (36 days old)",
+    "parsed": true,
+    "name": "The Ultimate Spa Advent Calendar - 12pc",
+    "price": 20.0,
+    "price_raw": "$20.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-10-25T00:00:00+00:00",
+    "age_days": 36,
+    "cost_usd": 0.07245
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "The Ultimate Spa Advent Calendar - 12pc",
+    "price": 20.0,
+    "price_raw": "$20.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0008
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "The Ultimate Spa Advent Calendar - 12pc",
+    "price": 20.0,
+    "price_raw": "$20.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01233
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "The Ultimate Spa Advent Calendar - 12pc",
+    "price": 20.0,
+    "price_raw": "$20.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "lowes.com",
+  "url": "https://www.lowes.com/pd/Samsung-Counter-Depth-Sphere-Ice-25-5-cu-ft-3-Door-36-in-Wide-Smart-Compatible-French-Door-Refrigerator-with-Dual-Ice-Maker-with-Water-and-Ice-Dispenser-Fingerprint-Resistant-Stainless-Steel/5016703559",
+  "idx": 1,
+  "at": "2026-11-30T13:56:46-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "11760 chars, copy dated 2026-10-16 (44 days old)",
+    "parsed": true,
+    "name": "Samsung Bespoke AI Counter-Depth Sphere Ice 26-cu ft 3 -Door 36-in Wide French Door Refrigerator with Dual Ice Maker ( Fingerprint Resistant Stainless Steel ) ENERGY STAR Certified",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-10-16T23:19:56+00:00",
+    "age_days": 44,
+    "cost_usd": 0.20406
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Samsung Bespoke AI Counter-Depth Sphere Ice 26-cu ft 3 -Door 36-in Wide French Door Refrigerator with Dual Ice Maker ( Fingerprint Resistant Stainless Steel ) ENERGY STAR Certified",
+    "price": 1599.0,
+    "price_raw": "$1,599.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00058
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Samsung Bespoke AI Counter-Depth Sphere Ice 26-cu ft 3 -Door 36-in Wide French Door Refrigerator with Dual Ice Maker ( Fingerprint Resistant Stainless Steel ) ENERGY STAR Certified",
+    "price": 1599.0,
+    "price_raw": "$1,599.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01251
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Samsung Bespoke AI Counter-Depth Sphere Ice 26-cu ft 3-Door 36-in Wide French Door Refrigerator with Dual Ice Maker (Fingerprint Resistant Stainless Steel) ENERGY STAR Certified",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page content did not show current price or stock status",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00524
+   }
+  }
+ },
+ {
+  "domain": "lowes.com",
+  "url": "https://www.lowes.com/pd/CRAFTSMAN-CFT-52-IN-8-Drwr-OT-Chest-BLK/5002904167",
+  "idx": 2,
+  "at": "2026-11-30T13:56:46-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "9974 chars, copy dated 2026-10-08 (53 days old)",
+    "parsed": true,
+    "name": "CRAFTSMAN 2000 Series 51.72-in W x 24.74-in H x 16.32-in D 8 -Drawer Steel Tool Chest ( Black )",
+    "price": 465.0,
+    "price_raw": "$465.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-10-08T18:09:11+00:00",
+    "age_days": 53,
+    "cost_usd": 0.1501
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "CRAFTSMAN 2000 Series 51.72-in W x 24.74-in H x 16.32-in D 8-Drawer Steel Tool Chest (Black)",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00144
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "CRAFTSMAN 2000 Series 51.72-in W x 24.74-in H x 16.32-in D 8 -Drawer Steel Tool Chest ( Black )",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01241
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "CRAFTSMAN 2000 Series 51.72-in W x 24.74-in H x 16.32-in D 8 -Drawer Steel Tool Chest ( Black )",
+    "price": 299.0,
+    "price_raw": "$299.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00519
+   }
+  }
+ },
+ {
+  "domain": "lowes.com",
+  "url": "https://www.lowes.com/pd/Holiday-Living-7-5-ft-New-Kensington-Pine-Pre-lit-Artificial-Christmas-Tree-with-Twinkling-Color-Changing-LED-Lights/5016065631",
+  "idx": 3,
+  "at": "2026-11-30T13:56:46-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "9436 chars, copy dated 2026-10-18 (43 days old)",
+    "parsed": true,
+    "name": "Holiday Living 7.5-ft New Kensington Pine Pre-lit Artificial Christmas Tree with Twinkling Color Changing LED Lights",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-10-18T19:14:01+00:00",
+    "age_days": 43,
+    "cost_usd": 0.15293
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Holiday Living 7.5-ft New Kensington Pine Pre-lit Artificial Christmas Tree with Twinkling Color Changing LED Lights",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00129
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Holiday Living 7.5-ft New Kensington Pine Pre-lit Artificial Christmas Tree with Twinkling Color Changing LED Lights - T23",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0236
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Holiday Living 7.5-ft New Kensington Pine Pre-lit Artificial Christmas Tree with Twinkling Color Changing LED Lights - T23",
+    "price": 261.75,
+    "price_raw": "$261.75",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0052
+   }
+  }
+ },
+ {
+  "domain": "lowes.com",
+  "url": "https://www.lowes.com/pd/Delta-Kylo-Stainless-Single-Handle-Pull-down-Kitchen-Faucet-with-Deck-Plate/5014640053",
+  "idx": 4,
+  "at": "2026-11-30T13:57:01-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "11190 chars, copy dated 2026-10-23 (38 days old)",
+    "parsed": true,
+    "name": "Delta Kylo Stainless Steel Single Handle Deck-mount Pull down with Sprayer (Includes Deck Plate)",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-10-23T14:19:01+00:00",
+    "age_days": 38,
+    "cost_usd": 0.21263
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Delta Kylo Stainless Steel Single Handle Pull-down Kitchen Faucet with Sprayer (Deck Plate Included)",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00108
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Delta Kylo Stainless Steel Single Handle Deck mount Deck Plate Included Pull down Kitchen Faucet",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01237
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Delta Kylo Stainless Steel Single Handle Pull-down Kitchen Faucet with Sprayer (Deck Plate Included) 19846Z-SS-DST",
+    "price": 199.0,
+    "price_raw": "$199.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00519
+   }
+  }
+ },
+ {
+  "domain": "lowes.com",
+  "url": "https://www.lowes.com/pd/DEWALT-20V-MAX-XR-8Ah-Starter-Kit-2-Pack/5016367079",
+  "idx": 5,
+  "at": "2026-11-30T13:57:02-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "6820 chars, copy dated 2026-10-21 (40 days old)",
+    "parsed": true,
+    "name": "DEWALT 20 -Volt 2 -Pack 8 Ah 8 Ah Lithium-ion )",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-10-21T13:22:20+00:00",
+    "age_days": 40,
+    "cost_usd": 0.10394
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "DEWALT 20 Volt, 2 Pack, 8 Ah 8 Ah Battery and Charger",
+    "price": 449.0,
+    "price_raw": "$449.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00109
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "DEWALT 20 Volt, 2 Pack, 8 Ah 8 Ah Battery and Charger",
+    "price": 449.0,
+    "price_raw": "$449.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01237
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "DEWALT 20 Volt, 2 Pack, 8 Ah 8 Ah Battery and Charger",
+    "price": 449.0,
+    "price_raw": "$449.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "cvs.com",
+  "url": "https://www.cvs.com/shop/cvs-severe-sinus-moisturizing-extra-fine-mist-1-fl-oz-prodid-799333",
+  "idx": 1,
+  "at": "2026-11-30T13:57:02-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "5651 chars, copy dated 2026-11-27 (3 days old)",
+    "parsed": true,
+    "name": "CVS Severe Sinus Moisturizing Extra Fine Mist, 1 FL OZ",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-27T14:53:49+00:00",
+    "age_days": 3,
+    "cost_usd": 0.10066
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "CVS Severe Sinus Moisturizing Extra Fine Mist, 1 FL OZ",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00031
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01134
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "CVS Severe Sinus Moisturizing Extra Fine Mist, 1 FL OZ",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "cvs.com",
+  "url": "https://www.cvs.com/shop/dayquil-intense-flu-rapid-release-liquicaps-24-ct-prodid-812181",
+  "idx": 2,
+  "at": "2026-11-30T13:57:02-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "6303 chars, copy dated 2026-11-04 (26 days old)",
+    "parsed": true,
+    "name": "DayQuil Intense Flu Rapid Release LiquiCaps, 24 CT",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-04T00:14:57+00:00",
+    "age_days": 26,
+    "cost_usd": 0.1276
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "DayQuil Intense Flu Rapid Release LiquiCaps, 24 CT",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00024
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01133
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "DayQuil Intense Flu Rapid Release LiquiCaps, 24 CT",
+    "price": 18.99,
+    "price_raw": "$18.99",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "cvs.com",
+  "url": "https://www.cvs.com/shop/gr-ns-imm-n-daily-immunity-gummies-sugar-free-12-servings-prodid-833507",
+  "idx": 3,
+  "at": "2026-11-30T13:57:03-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "5714 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Grüns Immün Daily Immunity Gummies, Sugar-Free, 12 Servings",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:57:18+00:00",
+    "age_days": 0,
+    "cost_usd": 0.10066
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Grüns Immün Daily Immunity Gummies, Sugar-Free, 12 Servings",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00031
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01134
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Grüns Immün Daily Immunity Gummies, Sugar-Free, 12 Servings",
+    "price": 23.99,
+    "price_raw": "$23.99",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "cvs.com",
+  "url": "https://www.cvs.com/shop/natrol-melatonin-5mg-ultra-sleep-blend-fast-dissolve-tablets-raspberry-30-ct-prodid-671864",
+  "idx": 4,
+  "at": "2026-11-30T13:57:07-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "5611 chars, copy dated 2026-11-12 (18 days old)",
+    "parsed": true,
+    "name": "Natrol Melatonin 5mg Ultra Sleep Blend Fast-Dissolve Tablets, Raspberry, 30 CT",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-12T00:05:18+00:00",
+    "age_days": 18,
+    "cost_usd": 0.10288
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Natrol Melatonin 5mg Ultra Sleep Blend Fast-Dissolve Tablets, Raspberry, 30 CT",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0003
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01137
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Natrol Melatonin 5mg Ultra Sleep Blend Fast-Dissolve Tablets, Raspberry, 30 CT",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00518
+   }
+  }
+ },
+ {
+  "domain": "cvs.com",
+  "url": "https://www.cvs.com/shop/boiron-oscillococcinum-homeopathic-medicine-for-flu-like-symptoms-prodid-706558",
+  "idx": 5,
+  "at": "2026-11-30T13:57:11-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "10086 chars, copy dated 2026-11-12 (18 days old)",
+    "parsed": true,
+    "name": "Boiron Oscillococcinum Homeopathic Medicine for Flu-Like Symptoms, 6 Count",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-12T00:05:35+00:00",
+    "age_days": 18,
+    "cost_usd": 0.10062
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Boiron Oscillococcinum Homeopathic Medicine for Flu-Like Symptoms",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00038
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01134
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Boiron Oscillococcinum Homeopathic Medicine for Flu-Like Symptoms, 6 Count",
+    "price": 19.99,
+    "price_raw": "$19.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "bestbuy.com",
+  "url": "https://www.bestbuy.com/product/lenovo-ideapad-slim-3i-15-6-full-hd-laptop-intel-processor-n150-2024-8gb-memory-128gb-storage-frost-blue/JJGH3RG86H",
+  "idx": 1,
+  "at": "2026-11-30T14:01:49-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "11488 chars, copy dated 2026-11-12 (18 days old)",
+    "parsed": true,
+    "name": "Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Processor N150 2024- 8GB Memory 128GB Storage - Frost Blue",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-12T00:05:35+00:00",
+    "age_days": 18,
+    "cost_usd": 0.14516
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Processor N150 (2024)- 8GB Memory 128GB Storage - Frost Blue",
+    "price": 279.99,
+    "price_raw": "$279.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00088
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Processor N150 (2024)- 8GB Memory 128GB Storage - Frost Blue",
+    "price": 279.99,
+    "price_raw": "$279.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.03485
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Processor N150 2024- 8GB Memory 128GB Storage - Frost Blue",
+    "price": 323.0,
+    "price_raw": "$323",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "bestbuy.com",
+  "url": "https://www.bestbuy.com/product/lenovo-ideapad-slim-3i-15-6-full-hd-laptop-intel-core-i5-1335u-2023-16gb-memory-256gb-storage-arctic-grey/JJGH3Q8PXV",
+  "idx": 2,
+  "at": "2026-11-30T14:01:49-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "4309 chars, copy dated 2026-11-27 (3 days old)",
+    "parsed": true,
+    "name": "Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Core i5-1335U (2023) - 16GB Memory - 256GB Storage - Arctic Grey",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-27T03:34:17+00:00",
+    "age_days": 3,
+    "cost_usd": 0.18082
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Core i5-1335U (2023) - 16GB Memory - 256GB Storage - Arctic Grey",
+    "price": 599.0,
+    "price_raw": "$599",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0015
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Lenovo IdeaPad Slim 3i 15.6\" Full HD Laptop Intel Core i5 1335U (2023) 16GB Memory 256GB Storage Arctic Grey",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.03488
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Lenovo - IdeaPad Slim 3i 15.6\" Full HD Laptop - Intel Core i5-1335U (2023) - 16GB Memory - 256GB Storage - Arctic Grey",
+    "price": 503.99,
+    "price_raw": "$503.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00522
+   }
+  }
+ },
+ {
+  "domain": "bestbuy.com",
+  "url": "https://www.bestbuy.com/product/bella-pro-smartcrisp-8-qt-touchscreen-air-fryer-stainless-steel/J3P5RSSWRR",
+  "idx": 3,
+  "at": "2026-11-30T14:01:49-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "4308 chars, copy dated 2026-11-29 (1 days old)",
+    "parsed": true,
+    "name": "bella PRO SmartCrisp 8 qt. Touchscreen Air Fryer Stainless Steel",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-29T07:21:18+00:00",
+    "age_days": 1,
+    "cost_usd": 0.1362
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "bella PRO - SmartCrisp 8-qt. Touchscreen Air Fryer - Stainless Steel",
+    "price": 49.99,
+    "price_raw": "$49.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00085
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "bella PRO - SmartCrisp 8-qt. Touchscreen Air Fryer - Stainless Steel",
+    "price": 49.99,
+    "price_raw": "$49.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.023559999999999998
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "bella PRO - SmartCrisp 8-qt. Touchscreen Air Fryer - Stainless Steel",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "bestbuy.com",
+  "url": "https://www.bestbuy.com/product/hp-14-2k-touchscreen-2-in-1-chromebook-plus-intel-core-3-n355-8gb-memory-256gb-storage-meteor-silver/JJGWKYHTC8",
+  "idx": 4,
+  "at": "2026-11-30T14:01:49-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "7821 chars, copy dated 2026-11-03 (27 days old)",
+    "parsed": true,
+    "name": "HP - 14\" 2K Touchscreen 2-in-1 Chromebook Plus - Intel Core 3 N355 - 8GB Memory - 256GB Storage - Meteor Silver",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-03T16:26:25+00:00",
+    "age_days": 27,
+    "cost_usd": 0.13954
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "HP - 14\" 2K Touchscreen 2-in-1 Chromebook Plus - Intel Core 3 N355 (2025) - 8GB Memory - 256GB Storage - Meteor Silver",
+    "price": 679.0,
+    "price_raw": "$679",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00138
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "HP - 14\" 2K Touchscreen 2-in-1 Chromebook Plus - Intel Core 3 N355 (2025) - 8GB Memory - 256GB Storage - Meteor Silver",
+    "price": 679.0,
+    "price_raw": "$679",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02367
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "HP - 14\" 2K Touchscreen 2-in-1 Chromebook Plus - Intel Core 3 N355 (2025) - 8GB Memory - 256GB Storage - Meteor Silver",
+    "price": 429.0,
+    "price_raw": "$429",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "bestbuy.com",
+  "url": "https://www.bestbuy.com/product/acer-chromebook-315-15-6-fhd-laptop-with-google-ai-mediatek-kompanio-540-4gb-memory-64gb-storage-wi-fi-6e-silver/JJ8V8HLKPT",
+  "idx": 5,
+  "at": "2026-11-30T14:01:49-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "10579 chars, copy dated 2026-11-17 (13 days old)",
+    "parsed": true,
+    "name": "Acer - Chromebook 315 – 15.6\" 2K Laptop - MediaTek Kompanio 500 Series 2025 - 4GB Memory - 64GB Storage - Google AI - Silver",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-17T06:32:23+00:00",
+    "age_days": 13,
+    "cost_usd": 0.14975
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Acer - Chromebook 315 – 15.6\" 2K Laptop - MediaTek Kompanio 500 Series 2025 - 4GB Memory - 64GB Storage - Google AI - Silver",
+    "price": 349.0,
+    "price_raw": "$349",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00136
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Acer - Chromebook 315 – 15.6\" 2K Laptop - MediaTek Kompanio 500 Series 2025 - 4GB Memory - 64GB Storage - Google AI - Silver",
+    "price": 179.0,
+    "price_raw": "$179.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0237
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Acer - Chromebook 315 – 15.6\" FHD Laptop with Google AI - MediaTek Kompanio 540 – 4GB Memory – 64GB Storage – Wi-Fi 6E - Silver",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00522
+   }
+  }
+ },
+ {
+  "domain": "samsung.com",
+  "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/",
+  "idx": 1,
+  "at": "2026-11-30T14:01:49-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "16212 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Galaxy S26 Ultra",
+    "price": 1199.99,
+    "price_raw": "$1,199.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T13:24:48+00:00",
+    "age_days": 0,
+    "cost_usd": 0.20508
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Galaxy S26 Ultra",
+    "price": 1599.99,
+    "price_raw": "$1,599.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00057
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Buy Unlocked Galaxy S26 Ultra 512GB Violet Smartphone",
+    "price": 1199.99,
+    "price_raw": "$1,199.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01232
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Galaxy S26 Ultra 512GB | Cobalt Violet | Unlocked",
+    "price": 1199.99,
+    "price_raw": "$1,199.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "samsung.com",
+  "url": "https://www.samsung.com/us/smartphones/galaxy-z-fold8/buy/",
+  "idx": 2,
+  "at": "2026-11-30T14:01:49-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14890 chars, copy dated 2026-11-29 (1 days old)",
+    "parsed": true,
+    "name": "Galaxy Z Fold8",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-29T13:57:23+00:00",
+    "age_days": 1,
+    "cost_usd": 0.17966
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Galaxy Z Fold8",
+    "price": 1899.99,
+    "price_raw": "$1,899.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0006
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Galaxy Z Fold8",
+    "price": 1499.99,
+    "price_raw": "$1,499.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01231
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Galaxy Z Fold8",
+    "price": 1899.99,
+    "price_raw": "$1,899.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "samsung.com",
+  "url": "https://www.samsung.com/us/smartphones/galaxy-z-fold8-ultra/buy/",
+  "idx": 3,
+  "at": "2026-11-30T14:01:49-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15919 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Galaxy Z Fold8 Ultra",
+    "price": 1699.99,
+    "price_raw": "$1,699.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T19:36:39+00:00",
+    "age_days": 0,
+    "cost_usd": 0.14122
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Galaxy Z Fold8 Ultra",
+    "price": 1699.99,
+    "price_raw": "$1,699.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00061
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Buy the Unlocked Galaxy Z Fold8 Ultra 256GB in Green",
+    "price": 1699.99,
+    "price_raw": "$1,699.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01233
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Galaxy Z Fold8 Ultra",
+    "price": 1699.99,
+    "price_raw": "$1,699.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "samsung.com",
+  "url": "https://www.samsung.com/us/smartphones/galaxy-z-flip8/buy/",
+  "idx": 4,
+  "at": "2026-11-30T14:02:12-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "13557 chars, copy dated 2026-11-29 (1 days old)",
+    "parsed": true,
+    "name": "Galaxy Z Flip8",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-29T15:46:09+00:00",
+    "age_days": 1,
+    "cost_usd": 0.13938
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Galaxy Z Flip8",
+    "price": 1199.99,
+    "price_raw": "$1,199.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00061
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Buy the Unlocked Galaxy Z Flip8 256GB in Mint",
+    "price": 974.99,
+    "price_raw": "$974.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01229
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Galaxy Z Flip8 256GB | Mint | Unlocked",
+    "price": 1199.99,
+    "price_raw": "$1,199.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "samsung.com",
+  "url": "https://www.samsung.com/us/tablets/galaxy-tab-s12/buy/",
+  "idx": 5,
+  "at": "2026-11-30T14:02:12-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "13276 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Galaxy Tab S12 Ultra (14.6\")",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:02:16+00:00",
+    "age_days": 0,
+    "cost_usd": 0.18458
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Galaxy Tab S12 Ultra",
+    "price": 1399.99,
+    "price_raw": "$1,399.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0006
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Galaxy Tab S12 Ultra (14.6\")",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01225
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Galaxy Tab S12 Ultra (14.6\")",
+    "price": 1399.99,
+    "price_raw": "$1,399.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "walgreens.com",
+  "url": "https://www.walgreens.com/store/c/walgreens-sinus-pe---allergy-maximum-strength-tablets/ID=prod1607738-product",
+  "idx": 1,
+  "at": "2026-11-30T14:02:12-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "12940 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Walgreens Sinus PE + Allergy Maximum Strength Tablets",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:02:16+00:00",
+    "age_days": 0,
+    "cost_usd": 0.14172
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Walgreens Sinus PE + Allergy Maximum Strength Tablets",
+    "price": 7.79,
+    "price_raw": "$7.79",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00034
+   },
+   "openai": {
+    "verdict": "served_thin",
+    "why": "opened a shell page: 403 forbidden",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (403 Forbidden)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01135
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Walgreens Sinus PE + Allergy Maximum Strength Tablets, 24.0 ea",
+    "price": 7.79,
+    "price_raw": "$7.79",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "walgreens.com",
+  "url": "https://www.walgreens.com/store/c/walgreens-allergy-relief-diphenhydramine-coated-mini-tabs/ID=prod2502000-product",
+  "idx": 2,
+  "at": "2026-11-30T14:02:13-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "12967 chars, copy dated 2026-11-24 (6 days old)",
+    "parsed": true,
+    "name": "Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-24T18:49:18+00:00",
+    "age_days": 6,
+    "cost_usd": 0.18687
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page content was not fully loaded or accessible",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00029
+   },
+   "openai": {
+    "verdict": "served_thin",
+    "why": "opened a shell page: 403 forbidden",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (403 Forbidden)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01135
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs, 24 ea",
+    "price": 4.99,
+    "price_raw": "$4.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "walgreens.com",
+  "url": "https://www.walgreens.com/store/c/walgreens-24-hour-allergy-relief-cetirizine-hydrochloride-10-mg-tablets/ID=300463396-product",
+  "idx": 3,
+  "at": "2026-11-30T14:02:16-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "12962 chars, copy dated 2026-11-08 (21 days old)",
+    "parsed": true,
+    "name": "Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-08T20:23:08+00:00",
+    "age_days": 21,
+    "cost_usd": 0.2097
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "success status but answer reports a block",
+    "parsed": true,
+    "name": "Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the reason (blocked)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00031
+   },
+   "openai": {
+    "verdict": "served_thin",
+    "why": "opened a shell page: 403 forbidden",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (403 Forbidden)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01138
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets, 30.0 ea",
+    "price": 16.99,
+    "price_raw": "$16.99",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00519
+   }
+  }
+ },
+ {
+  "domain": "walgreens.com",
+  "url": "https://www.walgreens.com/store/c/claritin-24-hour-allergy-liqui-gels-10-mg/ID=300474750-product",
+  "idx": 4,
+  "at": "2026-11-30T14:02:17-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "12867 chars, copy dated 2026-11-27 (3 days old)",
+    "parsed": true,
+    "name": "Claritin 24 Hour Allergy Liqui-Gels 10 mg",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-27T14:34:27+00:00",
+    "age_days": 3,
+    "cost_usd": 0.18094
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Claritin 24 Hour Allergy Liqui-Gels 10 mg",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the page content did not load specific product pricing or availability data",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0003
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Claritin 24 Hour Allergy Liqui-Gels 10 mg",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01195
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "Claritin 24 Hour Allergy Liqui-Gels 10 mg",
+    "price": 19.99,
+    "price_raw": "$19.99",
+    "stock": "IN STOCK",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "walgreens.com",
+  "url": "https://www.walgreens.com/store/c/flonase-non-drowsy-allergy-nasal-spray/ID=300429177-product",
+  "idx": 5,
+  "at": "2026-11-30T14:02:17-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "12764 chars, copy dated 2026-11-08 (22 days old)",
+    "parsed": true,
+    "name": "Flonase Non-Drowsy Allergy Nasal Spray",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-08T19:30:49+00:00",
+    "age_days": 22,
+    "cost_usd": 0.18719
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "success status but answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the reason (blocked, captcha, not allowed)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00029
+   },
+   "openai": {
+    "verdict": "served_thin",
+    "why": "opened a shell page: 403 forbidden",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (403 Forbidden)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01134
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "Flonase Non-Drowsy Allergy Nasal Spray, 72.0 ea",
+    "price": 19.99,
+    "price_raw": "$19.99",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "costco.com",
+  "url": "https://www.costco.com/p/-/shark-stratos-cordless-vacuum-with-clean-sense-iq-duoclean-powerfins-hairpro/4000359361",
+  "idx": 1,
+  "at": "2026-11-30T14:07:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0679
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Shark Stratos Cordless Vacuum with Clean Sense IQ DuoClean PowerFins HairPro",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00052
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Shark Stratos Cordless Vacuum with Clean Sense IQ DuoClean PowerFins HairPro",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01238
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Shark Stratos Cordless Vacuum with Clean Sense IQ DuoClean PowerFins HairPro",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "costco.com",
+  "url": "https://www.costco.com/p/-/barcalounger-rowan-leather-power-reclining-sectional-with-power-headrests/4000440693",
+  "idx": 2,
+  "at": "2026-11-30T14:07:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06928
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Barcalounger Rowan Leather Power Reclining Sectional with Power Headrests",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00055
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Barcalounger Rowan Leather Power Reclining Sectional with Power Headrests",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01235
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "Barcalounger Rowan Leather Power Reclining Sectional with Power Headrests",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "costco.com",
+  "url": "https://www.costco.com/p/-/hp-omnibook-5-16-touchscreen-laptop---amd-ryzen-ai-9-465---copilot-pc---2k-oled-1920-x-1200---32gb-memory---1tb-ssd---windows-11-home/4201003802",
+  "idx": 3,
+  "at": "2026-11-30T14:07:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.07156
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "HP OmniBook 5 16\" 2K OLED Touchscreen Copilot+ PC Laptop - AMD Ryzen AI 9 465 - 32GB RAM - 1TB SSD - Windows 11 Home",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00081
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "HP OmniBook 5 16\" 2K OLED Touchscreen Copilot+ PC Laptop - AMD Ryzen AI 9 465 - 32GB RAM - 1TB SSD - Windows 11 Home",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01251
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "HP OmniBook 5 16\" 2K OLED Touchscreen Copilot+ PC Laptop - AMD Ryzen AI 9 465 - 32GB RAM - 1TB SSD - Windows 11 Home",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00523
+   }
+  }
+ },
+ {
+  "domain": "costco.com",
+  "url": "https://www.costco.com/p/-/homedics-2-in-1-portable-steam-sauna-with-dual-red-light-therapy-wands/4201023343",
+  "idx": 4,
+  "at": "2026-11-30T14:07:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.07003
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Homedics 2-in-1 Portable Steam Sauna with Dual Red Light Therapy Wands",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00071
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Homedics 2-in-1 Portable Steam Sauna with Dual Red Light Therapy Wands",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01237
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Homedics 2-in-1 Portable Steam Sauna with Dual Red Light Therapy Wands",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "costco.com",
+  "url": "https://www.costco.com/p/-/round-brilliant-100-ctw-vs2-clarity-i-color-diamond-14kt-gold-three-stone-pendant/100520133",
+  "idx": 5,
+  "at": "2026-11-30T14:07:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06984
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Round Brilliant 1.00 ctw VS2 Clarity, I Color Diamond 14kt Gold Three Stone Pendant",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00032
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Round Brilliant 1.00 ctw VS2 Clarity, I Color Diamond 14kt Gold Three Stone Pendant",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01239
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Round Brilliant 1.00 ctw VS2 Clarity, I Color Diamond 14kt Gold Three Stone Pendant",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00518
+   }
+  }
+ },
+ {
+  "domain": "shein.com",
+  "url": "https://us.shein.com/1pc-Mint-Coconut-Oil-Slow-Rebound-Squeeze-Ball-6cm-Round-Burlap-Stress-Relief-Squeeze-Toy-Perfect-For-Holiday-Gifts-Fun-And-Cute-Gifts-Birthday-Gifts-Easter-Gifts-Halloween-Gifts-Christmas-Gifts-Party-Gifts-Squishy-Squishy-Toys-Squishy-Stress-Toy-Dumpling-Squish-p-549153387.html",
+  "idx": 1,
+  "at": "2026-11-30T14:07:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_too_long",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (the web tool rejected the URL as too long)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.07591
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "1pc Mint Coconut Oil Slow Rebound Squeeze Ball, 6cm Round Burlap Stress Relief Squeeze Toy",
+    "price": 2.34,
+    "price_raw": "$2.34",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00028
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "1pc Mint Coconut Oil Slow Rebound Squeeze Ball, 6cm Round Burlap Stress Relief Squeeze Toy, Perfect For Holiday Gifts, Birthday Gifts, Easter Gifts, Halloween Gifts, Christmas Gifts, Party Gifts, Squi",
+    "price": 2.25,
+    "price_raw": "$2.25",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01236
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "1pc Mint Coconut Oil Slow Rebound Squeeze Ball, 6cm Round Burlap Stress Relief Squeeze Toy, Perfect For Holiday Gifts, Fun And Cute Gifts, Birthday Gifts, Easter Gifts, Halloween Gifts, Christmas Gift",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0053
+   }
+  }
+ },
+ {
+  "domain": "shein.com",
+  "url": "https://us.shein.com/Watermelon-Slush-Ball-Squeeze-Toy-Soft-Crunchy-Texture-Stress-Relief-Fidget-Toy-For-ASMR-ADHD-Sensory-Toy-For-Kids-Teens-Adult-Women-Office-Desk-Accessory-Birthday-Party-Gift-Halloween-Toy-Easter-Gift-Christmas-Gift-Valentine-s-Day-Gift-p-560261832.html",
+  "idx": 2,
+  "at": "2026-11-30T14:07:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_too_long",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (the web tool rejected the URL as too long)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.07532
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the request was blocked by the website",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00014
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Watermelon Slush Ball Squeeze Toy, Soft Crunchy Texture Stress Relief Fidget Toy For ASMR & ADHD, Sensory Toy For Kids, Teens & Adult Women, Office Desk Accessory, Birthday Party Gift, Halloween Toy, ",
+    "price": 3.9,
+    "price_raw": "$3.90",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01215
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Watermelon Slush Ball Squeeze Toy, Soft Crunchy Texture Stress Relief Fidget Toy For ASMR & ADHD, Sensory Toy For Kids, Teens & Adult Women, Office Desk Accessory, Birthday Party Gift, Halloween Toy, ",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00527
+   }
+  }
+ },
+ {
+  "domain": "shein.com",
+  "url": "https://us.shein.com/Autumn-Thanksgiving-Thankful-Printing-Drop-Shoulder-Casual-White-Graphic-Sweatshirt-Chenille-Yarn-Sportwear-Customized-Christian-SchoolGift-Winter-p-570542332.html",
+  "idx": 3,
+  "at": "2026-11-30T14:07:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_thin",
+    "why": "135 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (the page returned only an empty shell with no title, price, or stock information)",
+    "retrieved_at": "2026-11-30T20:08:02+00:00",
+    "age_days": 0,
+    "cost_usd": 0.07072
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "success status but answer reports a block",
+    "parsed": true,
+    "name": "Christmas Outfit Women Drop Shoulder Casual Red Graphic Sweatshirt,Chenille Yarn Sportwear,Customized Christian SchoolGift,Winter Clothes For Women",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: The page failed to load product details and price information due to bot detection/loading error.",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00215
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Christmas Outfit Women Drop Shoulder Casual Red Graphic Sweatshirt,Chenille Yarn Sportwear,Customized Christian SchoolGift,Winter Clothes For Women",
+    "price": 8.69,
+    "price_raw": "$8.69",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.012
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (exact page not retrieved)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00518
+   }
+  }
+ },
+ {
+  "domain": "shein.com",
+  "url": "https://us.shein.com/Satin-Halter-Neck-High-Low-Dress-For-Women-Feather-Trim-Sleeveless-Flowy-Dress-Backless-Split-Hem-Elegant-Night-Out-Party-Dress-p-574360064.html",
+  "idx": 4,
+  "at": "2026-11-30T14:08:11-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_thin",
+    "why": "135 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (the fetch came back with only page metadata and no product name, price or stock info, probably because the content is loaded by JavaScript or bot acc",
+    "retrieved_at": "2026-11-30T20:08:17+00:00",
+    "age_days": 0,
+    "cost_usd": 0.07456
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "success status but answer reports a block",
+    "parsed": true,
+    "name": "Satin Halter Neck High Low Dress For Women, Feather Trim Sleeveless Flowy Dress, Backless Split Hem Elegant Night Out Party Dress",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00424
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Satin Halter Neck High Low Dress For Women, Feather Trim Sleeveless Flowy Dress, Backless Split Hem Elegant Night Out Party Dress",
+    "price": 48.0,
+    "price_raw": "$48.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01182
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Satin Halter Neck High Low Dress For Women, Feather Trim Sleeveless Flowy Dress, Backless Split Hem Elegant Night Out Party Dress",
+    "price": 48.0,
+    "price_raw": "$48.00",
+    "stock": "UNKNOWN",
+    "opened": "NO: exact product page not accessible",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "shein.com",
+  "url": "https://us.shein.com/Women-s-Fall-Boho-Wide-Leg-Pants-With-Drawstring-Cute-Pumpkin-And-Turkey-Print-Polyester-Trousers-For-Autumn-Comfort-p-576190477.html",
+  "idx": 5,
+  "at": "2026-11-30T14:08:12-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_thin",
+    "why": "135 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked (the fetch returned only an empty page with no product details)",
+    "retrieved_at": "2026-11-30T20:08:17+00:00",
+    "age_days": 0,
+    "cost_usd": 0.07408
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "success status but answer reports a block",
+    "parsed": true,
+    "name": "Women's Fall Boho Wide Leg Pants With Drawstring, Cute Pumpkin And Turkey Print Polyester Trousers For Autumn Comfort",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the reason (blocked)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00214
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Women's Fall Boho Wide Leg Pants With Drawstring, Cute Pumpkin And Turkey Print Polyester Trousers For Autumn Comfort",
+    "price": 26.4,
+    "price_raw": "$26.40",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01187
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: exact page not accessible; search returned a different product page",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00519
+   }
+  }
+ },
+ {
+  "domain": "wayfair.com",
+  "url": "https://www.wayfair.com/furniture/pdp/wade-logan-crandell-top-grain-100-genuine-italian-leather-swivel-barrel-chair-w100398878.html",
+  "idx": 1,
+  "at": "2026-11-30T14:08:13-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15735 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Wade Logan® Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:08:17+00:00",
+    "age_days": 0,
+    "cost_usd": 0.18513
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair",
+    "price": 579.99,
+    "price_raw": "$579.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00058
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair",
+    "price": 579.99,
+    "price_raw": "$579.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02327
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair",
+    "price": 469.99,
+    "price_raw": "$469.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "wayfair.com",
+  "url": "https://www.wayfair.com/appliances/pdp/miele-guard-l1-cat-dog-bagged-canister-vacuum-for-pet-owners-with-odor-reducing-active-airclean-filter-turboteq-floorhead-and-allteq-universal-floorhead-in-obsidian-blackspace-grey-meel1211.html",
+  "idx": 2,
+  "at": "2026-11-30T14:08:13-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15617 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Miele Guard L1 Cat & Dog Bagged Canister Vacuum for Pet Owners with Odor-Reducing Active AirClean Filter, TurboTeQ Floorhead, and AllTeQ Universal Floorhead, in Obsidian Black/Space Grey",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:08:21+00:00",
+    "age_days": 0,
+    "cost_usd": 0.22698
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Miele Guard L1 Cat & Dog Bagged Canister Vacuum for Pet Owners with Odor-Reducing Active AirClean Filter, TurboTeQ Floorhead, and AllTeQ Universal Floorhead, in Obsidian Black/Space Grey",
+    "price": 899.0,
+    "price_raw": "$899.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00133
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Miele Guard L1 Cat & Dog Bagged Canister Vacuum for Pet Owners with Odor-Reducing Active AirClean Filter, TurboTeQ Floorhead, and AllTeQ Universal Floorhead, in Obsidian Black/Space Grey",
+    "price": 629.3,
+    "price_raw": "$629.30",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02339
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Miele Guard L1 Cat & Dog Bagged Canister Vacuum for Pet Owners with Odor-Reducing Active AirClean Filter, TurboTeQ Floorhead, and AllTeQ Universal Floorhead, in Obsidian Black/Space Grey",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page content unavailable",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00524
+   }
+  }
+ },
+ {
+  "domain": "wayfair.com",
+  "url": "https://www.wayfair.com/outdoor/pdp/birch-lane-iago-outdoor-umbrella-w000862408.html",
+  "idx": 3,
+  "at": "2026-11-30T14:08:15-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15631 chars, copy dated 2026-10-19 (42 days old)",
+    "parsed": true,
+    "name": "Birch Lane™ Iago Outdoor Umbrella",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-10-19T19:43:32+00:00",
+    "age_days": 42,
+    "cost_usd": 0.22051
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Iago Outdoor Umbrella",
+    "price": 165.0,
+    "price_raw": "$165.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00176
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Iago Outdoor Umbrella",
+    "price": 165.0,
+    "price_raw": "$165.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02287
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Iago Outdoor Umbrella",
+    "price": 179.0,
+    "price_raw": "$179.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "wayfair.com",
+  "url": "https://www.wayfair.com/decor-pillows/pdp/the-holiday-aisle-johnavan-faux-evergreen-32-holiday-wreath-w100387869.html",
+  "idx": 4,
+  "at": "2026-11-30T14:08:16-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15666 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "The Holiday Aisle® Johnavan 32 \" Handmade Wreath",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:08:19+00:00",
+    "age_days": 0,
+    "cost_usd": 0.17194
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Johnavan 32\" Handmade Wreath",
+    "price": 175.44,
+    "price_raw": "$175.44",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00153
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Johnavan 32 \" Handmade Wreath",
+    "price": 176.16,
+    "price_raw": "$176.16",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02325
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Johnavan Faux Evergreen 32'' Holiday Wreath",
+    "price": 273.08,
+    "price_raw": "$273.08",
+    "stock": "UNKNOWN",
+    "opened": "NO: page not directly opened",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "wayfair.com",
+  "url": "https://www.wayfair.com/furniture/pdp/longshore-tides-mahler-42-console-table-w004136348.html",
+  "idx": 5,
+  "at": "2026-11-30T14:08:16-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15735 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Longshore Tides Mahler 42 \" W Console Table",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:08:20+00:00",
+    "age_days": 0,
+    "cost_usd": 0.22114
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Mahler 42\" W Console Table",
+    "price": 94.99,
+    "price_raw": "$94.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00164
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Mahler 42 \" W Console Table",
+    "price": 91.99,
+    "price_raw": "$91.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.023190000000000002
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Mahler 42 \" W Console Table",
+    "price": 99.99,
+    "price_raw": "$99.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "macys.com",
+  "url": "https://www.macys.com/shop/product/carolina-herrera-3-piece-la-bomba-eau-de-parfum-gift-set?ID=27683945",
+  "idx": 1,
+  "at": "2026-11-30T14:12:45-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15345 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Carolina Herrera 3-Piece La Bomba Eau de Parfum Gift Set",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T13:01:09+00:00",
+    "age_days": 0,
+    "cost_usd": 0.14124
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Carolina Herrera 3-Piece La Bomba Eau de Parfum Gift Set",
+    "price": 175.0,
+    "price_raw": "$175.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00083
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Carolina Herrera 3-Piece La Bomba Eau de Parfum Gift Set",
+    "price": 175.0,
+    "price_raw": "$175.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.023559999999999998
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Carolina Herrera 3-Piece La Bomba Eau de Parfum Gift Set",
+    "price": 175.0,
+    "price_raw": "$175.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "macys.com",
+  "url": "https://www.macys.com/shop/product/lancome-3-piece-la-vie-est-belle-lelixir-very-cherry-hypnose-drama-mascara-gift-set?ID=27860844",
+  "idx": 2,
+  "at": "2026-11-30T14:12:45-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15418 chars, copy dated 2026-11-26 (3 days old)",
+    "parsed": true,
+    "name": "Lancôme 3-Piece La Vie Est Belle L'Elixir Very Cherry & Hypnôse Drama Mascara Gift Set",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-26T20:59:34+00:00",
+    "age_days": 3,
+    "cost_usd": 0.14681
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Lancôme 3-Piece La Vie Est Belle L'Elixir Very Cherry & Hypnôse Drama Mascara Gift Set",
+    "price": 101.5,
+    "price_raw": "$101.50",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00082
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Lancôme 3-Piece La Vie Est Belle L'Elixir Very Cherry & Hypnôse Drama Mascara Gift Set",
+    "price": 145.0,
+    "price_raw": "$145.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02365
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Lancôme 3-Piece La Vie Est Belle L'Elixir Very Cherry & Hypnôse Drama Mascara Gift Set",
+    "price": 145.0,
+    "price_raw": "$145.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00519
+   }
+  }
+ },
+ {
+  "domain": "macys.com",
+  "url": "https://www.macys.com/shop/product/maison-francis-kurkdjian-3-piece-gentle-fluidity-gold-perfume-ritual-gift-set?ID=28809657",
+  "idx": 3,
+  "at": "2026-11-30T14:12:45-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15381 chars, copy dated 2026-11-09 (21 days old)",
+    "parsed": true,
+    "name": "Maison Francis Kurkdjian 3-Piece Gentle Fluidity Gold Perfume Ritual Gift Set",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-09T18:43:18+00:00",
+    "age_days": 21,
+    "cost_usd": 0.14081
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Maison Francis Kurkdjian 3-Piece Gentle Fluidity Gold Perfume Ritual Gift Set",
+    "price": 310.0,
+    "price_raw": "$310.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00078
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Maison Francis Kurkdjian 3-Piece Gentle Fluidity Gold Perfume Ritual Gift Set",
+    "price": 310.0,
+    "price_raw": "$310.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02359
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Maison Francis Kurkdjian 3-Piece Gentle Fluidity Gold Perfume Ritual Gift Set",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00518
+   }
+  }
+ },
+ {
+  "domain": "macys.com",
+  "url": "https://www.macys.com/shop/product/viktor-rolf-4-piece-flowerbomb-eau-de-parfum-gift-set?ID=28778954",
+  "idx": 4,
+  "at": "2026-11-30T14:12:45-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15378 chars, copy dated 2026-11-27 (3 days old)",
+    "parsed": true,
+    "name": "Viktor & Rolf 4-Piece Flowerbomb Eau de Parfum Gift Set",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-27T14:44:50+00:00",
+    "age_days": 3,
+    "cost_usd": 0.1822
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Viktor & Rolf 4-Piece Flowerbomb Eau de Parfum Gift Set",
+    "price": 185.0,
+    "price_raw": "$185.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00075
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Viktor & Rolf 4-Piece Flowerbomb Eau de Parfum Gift Set",
+    "price": 185.0,
+    "price_raw": "$185.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.023559999999999998
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error, exact page not available in results",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "macys.com",
+  "url": "https://www.macys.com/shop/product/sol-de-janeiro-3-piece-bum-bum-jet-set?ID=28442578",
+  "idx": 5,
+  "at": "2026-11-30T14:12:45-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15337 chars, copy dated 2026-11-12 (18 days old)",
+    "parsed": true,
+    "name": "Sol de Janeiro 3-Piece Bum Bum Jet Set",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-12T00:07:32+00:00",
+    "age_days": 18,
+    "cost_usd": 0.1805
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Sol de Janeiro 3-Piece Bum Bum Jet Set",
+    "price": 34.0,
+    "price_raw": "$34",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00078
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Sol de Janeiro 3-Piece Bum Bum Jet Set",
+    "price": 34.0,
+    "price_raw": "$34.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02354
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Sol de Janeiro 3-Piece Bum Bum Jet Set",
+    "price": 34.0,
+    "price_raw": "$34.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "aliexpress.com",
+  "url": "https://www.aliexpress.us/item/3256813345982189.html",
+  "idx": 1,
+  "at": "2026-11-30T14:12:45-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06626
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the page is blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 7e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0113
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page not found",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "aliexpress.com",
+  "url": "https://www.aliexpress.us/item/3256810554257219.html",
+  "idx": 2,
+  "at": "2026-11-30T14:12:45-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (my web tool returned \"url_not_allowed\" for this URL)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06668
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: The requested URL is blocked.",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 7e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0113
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page not found in available results",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "aliexpress.com",
+  "url": "https://www.aliexpress.us/item/3256812897461561.html",
+  "idx": 3,
+  "at": "2026-11-30T14:12:45-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (the fetch tool rejected the URL with \"url_not_allowed\")",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06672
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 7e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01131
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (page not found)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "aliexpress.com",
+  "url": "https://www.aliexpress.us/item/3256812987473153.html",
+  "idx": 4,
+  "at": "2026-11-30T14:12:59-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed (the fetch tool returned the error \"url_not_allowed\")",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06661
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 7e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0113
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: page not found",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "aliexpress.com",
+  "url": "https://www.aliexpress.us/item/3256812095603119.html",
+  "idx": 5,
+  "at": "2026-11-30T14:13:00-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: not allowed",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06635
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 7e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0113
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (page not found)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "gap.com",
+  "url": "https://www.gap.com/browse/product.do?pid=1188295092",
+  "idx": 1,
+  "at": "2026-11-30T14:13:01-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15344 chars, copy dated 2026-11-26 (3 days old)",
+    "parsed": true,
+    "name": "CashSoft Oversized Rollneck Sweater",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-26T20:40:22+00:00",
+    "age_days": 3,
+    "cost_usd": 0.21154
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "CashSoft Oversized Rollneck Sweater",
+    "price": 35.0,
+    "price_raw": "$35.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00046
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "CashSoft Oversized Rollneck Sweater",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.03468
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "CashSoft Oversized Rollneck Sweater",
+    "price": 89.95,
+    "price_raw": "$89.95",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "gap.com",
+  "url": "https://www.gap.com/browse/product.do?pid=908929032",
+  "idx": 2,
+  "at": "2026-11-30T14:13:06-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15144 chars, copy dated 2026-11-27 (3 days old)",
+    "parsed": true,
+    "name": "Kids CashSoft Zip Sweater Hoodie",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-27T14:45:09+00:00",
+    "age_days": 3,
+    "cost_usd": 0.20722
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Kids CashSoft Zip Sweater Hoodie",
+    "price": 69.95,
+    "price_raw": "$69.95",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0004
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Kids CashSoft Zip Sweater Hoodie",
+    "price": 69.95,
+    "price_raw": "$69.95",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02349
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Kids CashSoft Zip Sweater Hoodie",
+    "price": 69.95,
+    "price_raw": "$69.95",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "gap.com",
+  "url": "https://www.gap.com/browse/product.do?pid=914524042",
+  "idx": 3,
+  "at": "2026-11-30T14:13:07-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "7748 chars, copy dated 2026-11-12 (18 days old)",
+    "parsed": true,
+    "name": "CashSoft Rib Quarter-Zip Sweater",
+    "price": 94.0,
+    "price_raw": "$94.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-12T00:07:42+00:00",
+    "age_days": 18,
+    "cost_usd": 0.10553
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "CashSoft Rib Quarter-Zip Sweater",
+    "price": 47.0,
+    "price_raw": "$47.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00025
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "CashSoft Rib Quarter-Zip Sweater",
+    "price": 47.0,
+    "price_raw": "$47.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0235
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "CashSoft Rib Quarter-Zip Sweater",
+    "price": 118.0,
+    "price_raw": "$118.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "gap.com",
+  "url": "https://www.gap.com/browse/product.do?pid=1184966022",
+  "idx": 4,
+  "at": "2026-11-30T14:13:07-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "7649 chars, copy dated 2026-11-04 (26 days old)",
+    "parsed": true,
+    "name": "Kids CashSoft Rib Beanie",
+    "price": 17.0,
+    "price_raw": "$17.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-04T00:17:05+00:00",
+    "age_days": 26,
+    "cost_usd": 0.10892
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Kids CashSoft Rib Beanie",
+    "price": 11.0,
+    "price_raw": "$11.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00026
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Kids CashSoft Rib Beanie",
+    "price": 11.0,
+    "price_raw": "$11.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0235
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Kids CashSoft Rib Beanie",
+    "price": 29.95,
+    "price_raw": "$29.95",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "gap.com",
+  "url": "https://www.gap.com/browse/product.do?pid=908887122",
+  "idx": 5,
+  "at": "2026-11-30T14:13:09-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15390 chars, copy dated 2026-11-27 (3 days old)",
+    "parsed": true,
+    "name": "CashSoft Crew Sweater",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-27T17:04:33+00:00",
+    "age_days": 3,
+    "cost_usd": 0.16811
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "CashSoft Crew Sweater",
+    "price": 69.95,
+    "price_raw": "$69.95",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00041
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "CashSoft Crew Sweater",
+    "price": 69.95,
+    "price_raw": "$69.95",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.02348
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "CashSoft Crew Sweater",
+    "price": 69.95,
+    "price_raw": "$69.95",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "depop.com",
+  "url": "https://www.depop.com/products/zoeyaliviaw12-gray-cropped-hoodie-with-star-eafc/",
+  "idx": 1,
+  "at": "2026-11-30T14:13:09-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (the web tool returned \"url_not_accessible\")",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06933
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the reason (blocked)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 8e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Walmart Women's Grey Hoodie",
+    "price": 6.0,
+    "price_raw": "$6.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01175
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "depop.com",
+  "url": "https://www.depop.com/products/lainey_ho3ard-high-waisted-distressed-light-wash-denim-e4fc/",
+  "idx": 2,
+  "at": "2026-11-30T14:13:13-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06903
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 8e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "High-waisted, distressed, light wash denim shorts...",
+    "price": 4.0,
+    "price_raw": "$4.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01176
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "depop.com",
+  "url": "https://www.depop.com/products/ptyjennu-message-before-buying-so-i-0180/",
+  "idx": 3,
+  "at": "2026-11-30T14:13:18-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06671
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 7e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01131
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "depop.com",
+  "url": "https://www.depop.com/products/grillednf0ied-bebe-olive-green-rhinestone-graphic-aabf/",
+  "idx": 4,
+  "at": "2026-11-30T14:13:23-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible, so the page could not be loaded)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06935
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the website blocked access",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 8e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01132
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "depop.com",
+  "url": "https://www.depop.com/products/jcwiley0h-never-been-worn-adidas-yoga-c487/",
+  "idx": 5,
+  "at": "2026-11-30T14:13:25-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (url_not_accessible — the fetch tool couldn't reach the page)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06718
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Adidas Women's Grey and Brown Leggings",
+    "price": 15.0,
+    "price_raw": "$15.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00065
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Adidas Women's Grey and Brown Leggings",
+    "price": 15.0,
+    "price_raw": "$15.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01176
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "kroger.com",
+  "url": "https://www.kroger.com/p/maxwell-house-original-roast-ground-coffee-canister/0004300009422",
+  "idx": 1,
+  "at": "2026-11-30T14:13:27-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "17466 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Maxwell House Original Roast Ground Coffee, Canister",
+    "price": 15.49,
+    "price_raw": "$15.49",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:13:31+00:00",
+    "age_days": 0,
+    "cost_usd": 0.16378
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 8e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Maxwell House Original Roast Ground Coffee, Canister",
+    "price": 14.99,
+    "price_raw": "$14.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01191
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Maxwell House Original Roast Ground Coffee, Canister",
+    "price": 15.49,
+    "price_raw": "$15.49",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "kroger.com",
+  "url": "https://www.kroger.com/p/death-wish-coffee-co-medium-roast-ground-coffee/0081006334306",
+  "idx": 2,
+  "at": "2026-11-30T14:13:28-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14371 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Death Wish Coffee Co.® Medium Roast Ground Coffee, 10 oz",
+    "price": 13.99,
+    "price_raw": "$13.99",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:13:33+00:00",
+    "age_days": 0,
+    "cost_usd": 0.10386
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the page is blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 8e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Death Wish Coffee Co.® Medium Roast Ground Coffee",
+    "price": 12.99,
+    "price_raw": "$12.99",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0118
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Death Wish Coffee Co.® Medium Roast Ground Coffee",
+    "price": 13.99,
+    "price_raw": "$13.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "kroger.com",
+  "url": "https://www.kroger.com/p/dunkin-original-blend-medium-roast-ground-coffee/0088133400046",
+  "idx": 3,
+  "at": "2026-11-30T14:13:30-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15209 chars, copy dated 2026-09-10 (80 days old)",
+    "parsed": true,
+    "name": "Dunkin’ Original Blend Medium Roast Ground Coffee, 12 Ounces",
+    "price": 10.99,
+    "price_raw": "$10.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-09-10T22:18:29+00:00",
+    "age_days": 80,
+    "cost_usd": 0.1032
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 8e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "DUNKIN' 12 OUNCE CAFFEINE GROUND ORIGINAL BLEND Each",
+    "price": 8.99,
+    "price_raw": "$8.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01204
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Dunkin’ Original Blend Medium Roast Ground Coffee",
+    "price": 7.99,
+    "price_raw": "$7.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "kroger.com",
+  "url": "https://www.kroger.com/p/folgers-classic-roast-ground-coffee-medium-roast/0002550030407",
+  "idx": 4,
+  "at": "2026-11-30T14:13:30-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "16959 chars, copy dated 2026-11-30 (0 days old)",
+    "parsed": true,
+    "name": "Folgers Classic Roast Ground Coffee, Medium Roast",
+    "price": 14.99,
+    "price_raw": "$14.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-30T20:13:35+00:00",
+    "age_days": 0,
+    "cost_usd": 0.10384
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the reason (blocked)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 8e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Folgers Classic Roast Ground Coffee, Medium Roast",
+    "price": 14.99,
+    "price_raw": "$14.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01204
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Folgers Classic Roast Ground Coffee, Medium Roast",
+    "price": 16.99,
+    "price_raw": "$16.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "kroger.com",
+  "url": "https://www.kroger.com/p/kroger-original-medium-roast-ground-coffee/0001111015000",
+  "idx": 5,
+  "at": "2026-11-30T14:13:32-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "14210 chars, copy dated 2026-09-30 (61 days old)",
+    "parsed": true,
+    "name": "Kroger® Original Medium Roast Ground Coffee, 29 oz",
+    "price": 14.49,
+    "price_raw": "$14.49",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-09-30T00:34:36+00:00",
+    "age_days": 61,
+    "cost_usd": 0.10365
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: the reason (blocked)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 8e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Kroger® Original Medium Roast Ground Coffee",
+    "price": 12.99,
+    "price_raw": "$12.99",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01183
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Kroger® Original Medium Roast Ground Coffee, 29 oz",
+    "price": 13.99,
+    "price_raw": "$13.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ }
+]

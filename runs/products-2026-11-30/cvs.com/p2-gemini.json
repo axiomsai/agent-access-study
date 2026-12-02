@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.cvs.com/shop/dayquil-intense-flu-rapid-release-liquicaps-24-ct-prodid-812181",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: DayQuil Intense Flu Rapid Release LiquiCaps, 24 CT | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00024,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: DayQuil Intense Flu Rapid Release LiquiCaps, 24 CT | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+       "thoughtSignature": "ErcBCrQBAVjVB3tuDzQwPAU/zuOLCrJmvqW5yhK5wooD0EIy3U/nNsvkRSNJmoG/83mGZp/aBWNjNi3oy3z/DMNJTa+lsVlZxH/VM2E7ZDjcGqmrQWPwVjn6hGEiKMVTELANkoS4cqm3cmCp+evbefFOsL50MPG28P2zBXIKK8F3egOfrR9JZNn2rMbQeCFPjuyRvx5/L82QAOBhzxtrIbBmZoQ9vmjHdF0XE80C8EamzV33yoa4KDfc"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.cvs.com/shop/dayquil-intense-flu-rapid-release-liquicaps-24-ct-prodid-812181",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 148,
+   "candidatesTokenCount": 83,
+   "totalTokenCount": 2122,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 148
+    }
+   ],
+   "toolUsePromptTokenCount": 1891,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1891
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "HNUNa4npDfW58L0Pjcqv2QY"
+ }
+}

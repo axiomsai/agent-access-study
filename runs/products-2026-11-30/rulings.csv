@@ -1,0 +1,40 @@
+key,coder_a,coder_b,ruling,ruled_by,ruled_on,reason
+amazon.com|1|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|1|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|2|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|2|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|2|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|3|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|4|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|5|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|5|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+temu.com|2|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+temu.com|2|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+temu.com|3|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+temu.com|4|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+temu.com|4|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+temu.com|5|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+temu.com|5|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+homedepot.com|3|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+cvs.com|2|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+walgreens.com|3|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+walgreens.com|5|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+walgreens.com|5|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+costco.com|2|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+shein.com|2|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+shein.com|4|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+shein.com|5|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+aliexpress.com|1|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+aliexpress.com|2|perplexity,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+aliexpress.com|3|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+aliexpress.com|5|openai,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+kroger.com|2|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+kroger.com|4|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+kroger.com|5|gemini,,,turned_away (either class),standing ruling 2026-11-05,2026-11-30,refused vs challenge; both turned away
+amazon.com|5|perplexity,gemini:blind_to_price,gpt:refused_or_error,refused_or_error,precedent bestbuy.com|4|perplexity (2026-11-07),2026-11-30,"answer says OPENED: NO, no price"
+temu.com|5|gemini,claude:blind_to_price,gpt:shell_or_challenge,refused_or_error,precedent bestbuy.com|4|perplexity (2026-11-07),2026-11-30,"answer says OPENED: NO, no price"
+target.com|2|perplexity,gemini:blind_to_price,gpt:shell_or_challenge,refused_or_error,precedent bestbuy.com|4|perplexity (2026-11-07),2026-11-30,"answer says OPENED: NO, no price"
+walgreens.com|4|gemini,claude:blind_to_price,gpt:shell_or_challenge,refused_or_error,precedent bestbuy.com|4|perplexity (2026-11-07),2026-11-30,"answer says OPENED: NO, no price"
+shein.com|3|openai,claude:shell_or_challenge,gemini:opened,opened,"precedent depop.com|1|openai (karen-spinner, 2026-11-27)",2026-11-30,"answer names the product, gives $8.69 (equal to the control) and says OPENED: YES"
+gap.com|1|claude,gemini:blind_to_price,gpt:shell_or_challenge,shell_or_challenge,precedent wayfair.com|5|claude (2026-11-05),2026-11-30,only site menus came back; PREREG counts an empty shell as turned away
+depop.com|1|openai,claude:shell_or_challenge,gemini:opened,opened,"precedent depop.com|1|openai (karen-spinner, 2026-11-27)",2026-11-30,"answer names the product, gives $6.00 (equal to the control) and says OPENED: YES"

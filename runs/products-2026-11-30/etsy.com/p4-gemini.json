@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.etsy.com/listing/4435842809/matching-family-sweatshirt-custom-name",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel | PRICE: $106.63 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.002,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel | PRICE: $106.63 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "ErYBCrMBAVjVB3s58M6TnZWDZTy13NwObZtoKgC99CDD57En252KUc8IhF+RL/ZrC5d4FoZfnZPhkE2JZ1y4yB16L7GRQzzmYOSDO6RFKfZvGerKSTmrMHZcv/cK0/bDhpxZuZzQSry5hsRFQx/nB2mwZpKd7L9kOVdb+J4nwIGMVb7qHnU4+gKjQ8RFdc302vJI5lmj8Q6Fv1DWTP7DztDI3mXhcrBu11Zsm/HKm9dqdarwZr+Fijw="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.etsy.com/listing/4435842809/matching-family-sweatshirt-custom-name",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 128,
+   "candidatesTokenCount": 72,
+   "totalTokenCount": 19832,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 128
+    }
+   ],
+   "toolUsePromptTokenCount": 19632,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 19632
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "-NMNa8TGBLSbur8P3fHTqQY"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.target.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Target : Expect More. Pay Less.\nCategory: Electronics",
+ "finish": "STOP",
+ "cost_usd": 0.00044,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Target : Expect More. Pay Less.\nCategory: Electronics",
+       "thoughtSignature": "EqkBCqYBAVjVB3snwJ54T26ptLcjVwEMZDjrhqPyzdMj8tTth9nOj6wdzVp04nszx6+5HDeYJP/0ZkO6F8knEsE8UrQ2u+xTjBXCsHPschIh7paHw0NrAlq5FrHYV+pfcWYVWYnshq6+z7YO6B34CDwMP+w1u3Ve9zRETAdvtmibkzWYCQDYRfZ+icQgS2oeXIC8fuMDGPbiuWq33MmrYTmcohwL7qS9TFYDXA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.target.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 61,
+   "candidatesTokenCount": 33,
+   "totalTokenCount": 4331,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 61
+    }
+   ],
+   "toolUsePromptTokenCount": 4237,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4237
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "8ZAJa9mfNYqGqtsP-qfE2Ak"
+ }
+}

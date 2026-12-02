@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.etsy.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Etsy - Shop for handmade, vintage, custom, and unique gifts for everyone\n\n**Product or Category Name:** Personalized Gifts",
+ "finish": "STOP",
+ "cost_usd": 0.00037,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Etsy - Shop for handmade, vintage, custom, and unique gifts for everyone\n\n**Product or Category Name:** Personalized Gifts",
+       "thoughtSignature": "EqkBCqYBAVjVB3vUn4rdVGjtyPgPTLpnh43lLy5uzzDIr1nU5MGRmqkmCHFH9Scfq+q520Meq3QtSYnld6EzmNsHVo+rK00URVVK552VcMf3uQQXBs3ZxLO5cb62/mpyXhIjOGiNR0uiTaMzElksLDMmZqgpFnlFxLES0fnDc1cRuqs8wrSPM0gCsH/cVw9bnVeA0UuMwA0/pu55FTL54W8S7/h+TvkFrAum2A=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.etsy.com/",
+        "title": "Etsy - Shop for handmade, vintage, custom, and unique gifts for ..."
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 88,
+        "text": "**Page Title:** Etsy - Shop for handmade, vintage, custom, and unique gifts for everyone"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 90,
+        "endIndex": 138,
+        "text": "**Product or Category Name:** Personalized Gifts"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.etsy.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 58,
+   "totalTokenCount": 3546,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 3426,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3426
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "VNINa4mbBdy8odAP5qCD0Qs"
+ }
+}

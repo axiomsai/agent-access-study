@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.target.com/p/athena-club-skin-perfecting-body-lotion-bare-gold-16-fl-oz/-/A-95254643",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Athena Club Skin Perfecting Body Lotion - Bare Gold - 16 fl oz | PRICE: $8.39 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.001,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Athena Club Skin Perfecting Body Lotion - Bare Gold - 16 fl oz | PRICE: $8.39 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "ErcBCrQBAVjVB3tJV43qYmcaqVqmudvMQR2+GsWlzTr2wt+V1xvYMv5o3qNL5YkFyIQu2UT2af3ubZeUn4OvJcJRp63N6LVd2fDdvkHpiIdUX/8dBGOGTDJ2S7YfU1FuqEtp8DEHBzR7pqzDjIYy1DNjCjREsvhTQgIB0J6eFrlBvG5Am8sQ2CwsFw5NhUKoQhfAFCPAba23SklhH42h9J3MV17unzc/LEvJW3xDGMLBOj+CFJWpaAIJ"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.target.com/p/athena-club-skin-perfecting-body-lotion-bare-gold-16-fl-oz/-/A-95254643",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 153,
+   "candidatesTokenCount": 93,
+   "totalTokenCount": 9725,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 153
+    }
+   ],
+   "toolUsePromptTokenCount": 9479,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9479
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "BtUNa5rdH_-UkPIPpMmsuAQ"
+ }
+}

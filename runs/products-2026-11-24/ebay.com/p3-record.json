@@ -1,0 +1,60 @@
+{
+ "domain": "ebay.com",
+ "url": "https://www.ebay.com/itm/167031735841",
+ "idx": 3,
+ "at": "2026-11-24T12:10:39-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "15980 chars, copy dated 2026-11-21 (2 days old)",
+   "parsed": true,
+   "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+   "price": 94.0,
+   "price_raw": "$94.00",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": "2026-11-21T19:54:40+00:00",
+   "age_days": 2,
+   "cost_usd": 0.13766
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+   "price": 94.0,
+   "price_raw": "$94.00",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.0006
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+   "price": 124.0,
+   "price_raw": "$124.00",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.0123
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00514
+  }
+ }
+}

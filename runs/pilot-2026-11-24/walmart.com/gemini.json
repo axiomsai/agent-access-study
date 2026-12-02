@@ -1,0 +1,80 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walmart.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page title: Walmart | Save Money. Live better.\nProduct/Category: Vizio Quantum 4K Limited Edition QLED television",
+ "finish": "STOP",
+ "cost_usd": 0.00012,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page title: Walmart | Save Money. Live better.\nProduct/Category: Vizio Quantum 4K Limited Edition QLED television",
+       "thoughtSignature": "EqkBCqYBAWkUfRNRKGvQmXitkonotRsaYE+pVZn393FcPe/ZHI7ca4K+/yntrjAAxTb+nEKs/K7b+hv+g5az2AkUacuihBQt0XJVjDk+719WrCkvKueX7I6CZpvhtyRz/tR4QtxChdSZedc/8h2gfwppvWexTWg1GujzhaLwWnoWKAbFRXd+g43r28zkPs4WqzMH0Rff8w/AMRwX7MW8oURXoDOWN0hv3w8+eg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.walmart.com/",
+        "title": "Walmart | Save Money. Live better."
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "startIndex": 47,
+        "endIndex": 113,
+        "text": "Product/Category: Vizio Quantum 4K Limited Edition QLED television"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walmart.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 52,
+   "totalTokenCount": 1052,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 938,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 938
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ftEFa_OpHOqfz7IP8OONiQ0"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.wayfair.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More\nProduct/Category: Furniture",
+ "finish": "STOP",
+ "cost_usd": 0.00076,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More\nProduct/Category: Furniture",
+       "thoughtSignature": "EqkBCqYBAVjVB3uPeiNixd8B82yCmUWA4Jt6ZOPa6m6BF+YO9YlcuI3FYUV/8MaZUwF2tJBov9ei2/b3hj5WM71rA0HEokfzqsLF8ZB3nA3EHYfyYktd/M2KLwkQyRbpTxhmGUF5+GiMUmsiDFo2nW8A/1X0DcyP2g41ALG4PYaMTjwwh5kPstRk0UoMLftTfojZJKRpJJjR/ppb3fYIC7Z+QKwVKTDW6ASNIQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.wayfair.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 44,
+   "totalTokenCount": 7447,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 7341,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7341
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "BJEJa9LOHouyqtsP1uM4"
+ }
+}

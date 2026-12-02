@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walgreens.com/store/c/walgreens-allergy-relief-diphenhydramine-coated-mini-tabs/ID=prod2502000-product",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: page content was not fully loaded or accessible",
+ "finish": "STOP",
+ "cost_usd": 0.00029,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: page content was not fully loaded or accessible",
+       "thoughtSignature": "EqkBCqYBAVjVB3tKmHV8YFRkQdR5mr5ywfhNbEPSSEvZ6ROxY70fHc0fZVDHWhfWsQQNfKhqEGSQGKYxJr3jearMr2Hl75fm10fjbAYzKha8r24I67/fU3CkhLNF63RJSNx5RJ8txQz4drCZDZERgTIZ6riV38ODhfxKjjETviMfgZz5qv7yQYICHhIv5ihoDJGZrQttZ5wpk+Nm5CY76fybCr2TwD43tJVKJQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walgreens.com/store/c/walgreens-allergy-relief-diphenhydramine-coated-mini-tabs/ID=prod2502000-product",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 155,
+   "candidatesTokenCount": 95,
+   "totalTokenCount": 2631,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 155
+    }
+   ],
+   "toolUsePromptTokenCount": 2381,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2381
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "U9YNa_3zO4-8odAP3JSQkA4"
+ }
+}

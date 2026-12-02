@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.amazon.com/Angel-Soft-Toilet-Regular-Strong/dp/B0FN4NH4K8",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page is blocked",
+ "finish": "STOP",
+ "cost_usd": 6e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page is blocked",
+       "thoughtSignature": "EqkBCqYBAVjVB3tFKGhyLDqRavbgRrY4X5SaX2KmKMmNgVZR66Bi4xI7BOx0d1uiNDQQtHlK5Ujzn/ZBwza7+CUw3Ce03SSCmdGzs4DC/RwWlTxvSopxEG32quyMJ7zwemSBxikhAz3h2lU0jm7PBLTzxI8xGKS+Go0DfhXc9cxTCoU18eKZ4fx5HJISNGWjxVV170lNOkVOKFwwrfoNKWj89Y6RVKImFZlm5w=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.amazon.com/Angel-Soft-Toilet-Regular-Strong/dp/B0FN4NH4K8",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 125,
+   "candidatesTokenCount": 51,
+   "totalTokenCount": 447,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 125
+    }
+   ],
+   "toolUsePromptTokenCount": 271,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 271
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ZZEJa_XxJoLoz7IPq6iQgQU"
+ }
+}

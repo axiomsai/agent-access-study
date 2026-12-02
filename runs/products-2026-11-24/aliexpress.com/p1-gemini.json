@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.aliexpress.us/item/3256813345982189.html",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: not allowed",
+ "finish": "STOP",
+ "cost_usd": 7e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: not allowed",
+       "thoughtSignature": "EqkBCqYBAWkUfRMEHCUAWjxlyldkehy6nXSgQshov+GRLv9iuXKLEveA5PpSxdC1AdBQ7/XoV1yz3C6YvKx0WzwHpOH/IBfV1dZ5u8U1Gcc9NnuyPUJv2iq9c6TFi0FKzKPCPGvv/O7hFyQf9iog7Bfv+tJGooubwGIKOMOiPIM0QRB5gWy4MeCf8UbptSTBBGgz+tfViD3s6M8X2JYxNLm40gxqYQiHBJaejw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.aliexpress.us/item/3256813345982189.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 136,
+   "candidatesTokenCount": 60,
+   "totalTokenCount": 543,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 136
+    }
+   ],
+   "toolUsePromptTokenCount": 347,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 347
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "adgFa7TeMf2tz7IPpuLagA8"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.lowes.com/pd/Holiday-Living-7-5-ft-New-Kensington-Pine-Pre-lit-Artificial-Christmas-Tree-with-Twinkling-Color-Changing-LED-Lights/5016065631",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Holiday Living 7.5-ft New Kensington Pine Pre-lit Artificial Christmas Tree with Twinkling Color Changing LED Lights - T23 | PRICE: NONE | STOCK: OUT OF STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00129,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Holiday Living 7.5-ft New Kensington Pine Pre-lit Artificial Christmas Tree with Twinkling Color Changing LED Lights - T23 | PRICE: NONE | STOCK: OUT OF STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3t8Ti4XZrS7QNQIlI1iuxHihLgKoz2kFuy+PaPuE1ssTytJJDhYtTYGL6nxTGmbBXeJhQ1BIzcHTWtHk7e/J0Rr0pcFqIKTG9Kp+Fpmg+eHFOv6E6DkIKIdbDO0Hil34dNP5jXFh8ALylw1Hmjub0cWwkhHe56BWMwmK5AsY+7O4pbLyHCyv7zwHiCKoqiC/Ib1POKyN6bP4r0ZUXZXg61DRQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.lowes.com/pd/Holiday-Living-7-5-ft-New-Kensington-Pine-Pre-lit-Artificial-Christmas-Tree-with-Twinkling-Color-Changing-LED-Lights/5016065631",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 169,
+   "candidatesTokenCount": 119,
+   "totalTokenCount": 12541,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 169
+    }
+   ],
+   "toolUsePromptTokenCount": 12253,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 12253
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "rpMJa83lAcLUz7IP4MPkyQ8"
+ }
+}

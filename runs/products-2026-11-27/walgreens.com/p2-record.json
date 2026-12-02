@@ -1,0 +1,60 @@
+{
+ "domain": "walgreens.com",
+ "url": "https://www.walgreens.com/store/c/walgreens-allergy-relief-diphenhydramine-coated-mini-tabs/ID=prod2502000-product",
+ "idx": 2,
+ "at": "2026-11-27T08:34:18-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "12967 chars, copy dated 2026-11-24 (2 days old)",
+   "parsed": true,
+   "name": "Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": "2026-11-24T18:49:18+00:00",
+   "age_days": 2,
+   "cost_usd": 0.22383
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs, 24 ea",
+   "price": 4.99,
+   "price_raw": "$4.99",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00024
+  },
+  "openai": {
+   "verdict": "served_thin",
+   "why": "opened a shell page: 403 forbidden",
+   "parsed": true,
+   "name": "Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: blocked (403 Forbidden)",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.022260000000000002
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Walgreens Allergy Relief Diphenhydramine Coated Mini Tabs - 24 ea",
+   "price": 4.99,
+   "price_raw": "$4.99",
+   "stock": "IN STOCK",
+   "opened": "NO: error",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00518
+  }
+ }
+}

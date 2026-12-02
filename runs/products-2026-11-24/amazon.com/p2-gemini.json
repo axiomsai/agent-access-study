@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.amazon.com/clp/B079VP6DH5",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the request was blocked by the target website",
+ "finish": "STOP",
+ "cost_usd": 6e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the request was blocked by the target website",
+       "thoughtSignature": "EqkBCqYBAWkUfRNCHXlVxkGxpQyG5zEuoWeghOqNkdUaSqzF7LVPDNo+LqX9Vrh5E7R2hPF+ABDPYsX77gpBJW6W91pL4ZnUa3nf/MG1f4jw2ENt2q0V+6o2e/Xt5uV3Dcp+zTgqsomIBbPZJoP+jHD4HgM7CnxuTarWgnbsCX5+LVGAoQf+c43QZYWltykI0G5GL+QGWgxkxCkqIZMclMiiYr7XEtWK6juPig=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.amazon.com/clp/B079VP6DH5",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 125,
+   "candidatesTokenCount": 55,
+   "totalTokenCount": 451,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 125
+    }
+   ],
+   "toolUsePromptTokenCount": 271,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 271
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "BtIFa9KdBr_pz7IP862SgAM"
+ }
+}

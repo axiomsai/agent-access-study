@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://us.shein.com/Women-s-Fall-Boho-Wide-Leg-Pants-With-Drawstring-Cute-Pumpkin-And-Turkey-Print-Polyester-Trousers-For-Autumn-Comfort-p-576190477.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Women's Fall Boho Wide Leg Pants With Drawstring, Cute Pumpkin And Turkey Print Polyester Trousers For Autumn Comfort | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the reason (blocked)",
+ "finish": "STOP",
+ "cost_usd": 0.00214,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Women's Fall Boho Wide Leg Pants With Drawstring, Cute Pumpkin And Turkey Print Polyester Trousers For Autumn Comfort | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the reason (blocked)",
+       "thoughtSignature": "EqkBCqYBAVjVB3tUlbbq0xE4NRDBugA5SsvuBaNFNnwFvp/gdRBUqB43PcQd0QIIeq8f/toKjZaO9m4wpz672BRQFGLMBk7UGpGVlkzWsfDRb7QYhTZSwDxgZ0X7Te96sLuH10i9sUmTmbDlT0qjohf1bRg1LJOYnXBqZm/MXE1kHN1HzqqiFngQcyajNtsEceXSBwARsJ/9eKJCUT3epOXx9TH6MWga+Ts8xA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://us.shein.com/Women-s-Fall-Boho-Wide-Leg-Pants-With-Drawstring-Cute-Pumpkin-And-Turkey-Print-Polyester-Trousers-For-Autumn-Comfort-p-576190477.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 173,
+   "candidatesTokenCount": 123,
+   "totalTokenCount": 21034,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 173
+    }
+   ],
+   "toolUsePromptTokenCount": 20738,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 20738
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ttcNa5v0LNGIzLEPm5aO0AE"
+ }
+}

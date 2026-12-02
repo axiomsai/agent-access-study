@@ -1,0 +1,123 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "tool_called": true,
+ "tool_error": null,
+ "fetched_url": "https://www.temu.com/",
+ "retrieved_at": "2026-11-30T19:45:17+00:00",
+ "age_days": 0,
+ "doc_chars": 546,
+ "doc_markers": [],
+ "answer": "I opened the page, but almost nothing on it loaded.\n\n**Page title:** \"Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\"\n\n**Product or category name:** I couldn't find one in the page itself. The fetch worked without an error, block or captcha, but the page body was empty except for invisible spacing characters. That's likely because Temu loads its products with JavaScript, which my web tool doesn't run. The only category names I saw (Clothing, Beauty, Home, Jewelry) are in the title, not in any listing on the page.",
+ "cost_usd": 0.09901,
+ "raw": [
+  {
+   "id": "srvtoolu_014CmiLai5X4zCLSJMbaBNZf",
+   "caller": null,
+   "input": {
+    "code": "import json\nr=await web_fetch({\"url\":\"https://www.temu.com/\"})\nif isinstance(r,dict):print(r)\nelse:\n    x=r[0];print(x.get('title'),x.get('result_type'));print(x.get('content','')[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "id": "srvtoolu_01KsVXhK51z9NzCWZDzRa92A",
+   "caller": {
+    "tool_id": "srvtoolu_014CmiLai5X4zCLSJMbaBNZf",
+    "type": "code_execution_20260120"
+   },
+   "input": {
+    "url": "https://www.temu.com/"
+   },
+   "name": "web_fetch",
+   "type": "server_tool_use"
+  },
+  {
+   "caller": {
+    "tool_id": "srvtoolu_014CmiLai5X4zCLSJMbaBNZf",
+    "type": "code_execution_20260120"
+   },
+   "content": {
+    "content": {
+     "citations": null,
+     "source": {
+      "data": "---\nmeta-format-detection: telephone=no\nmeta-title: Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\nmeta-viewport: width=device-width,initial-scale=1.0\ntitle: Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\n---\n\n​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​",
+      "media_type": "text/plain",
+      "type": "text"
+     },
+     "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More",
+     "type": "document"
+    },
+    "retrieved_at": "2026-11-30T19:45:17+00:00",
+    "type": "web_fetch_result",
+    "url": "https://www.temu.com/"
+   },
+   "tool_use_id": "srvtoolu_01KsVXhK51z9NzCWZDzRa92A",
+   "type": "web_fetch_tool_result"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_014CmiLai5X4zCLSJMbaBNZf/cell.py\", line 12, in <module>\n    x=r[0];print(x.get('title'),x.get('result_type'));print(x.get('content','')[:1500])\n                 ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_014CmiLai5X4zCLSJMbaBNZf",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_018i4V3oTWvnjCSJ6tvBb4y1",
+   "caller": null,
+   "input": {
+    "code": "print(type(r), str(r)[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "<class 'str'> {\"type\": \"web_fetch_result\", \"url\": \"https://www.temu.com/\", \"retrieved_at\": \"2026-11-30T19:45:17+00:00\", \"content\": {\"type\": \"document\", \"source\": {\"type\": \"text\", \"media_type\": \"text/plain\", \"data\": \"---\\nmeta-format-detection: telephone=no\\nmeta-title: Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\\nmeta-viewport: width=device-width,initial-scale=1.0\\ntitle: Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\\n---\\n\\n\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\u200b\\\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_018i4V3oTWvnjCSJ6tvBb4y1",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01Fn9vythaXUvdgK4gDjAjZm",
+   "caller": null,
+   "input": {
+    "code": "d=json.loads(r)['content']['source']['data'].replace('\\u200b','')\nprint(len(d)); print(d[200:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "246\nt Clothing, Beauty, Home, Jewelry & More\n---\n\n\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01Fn9vythaXUvdgK4gDjAjZm",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQS2QUKEAgUGAI4AUIIdGhpbmtpbmcSDJ7VHIGERSWSERVyyhoMMRlIAuT5O5M7AM2cIjAuPo2UTkubyKzeFCG2Ptuh8qrl9Uz2U8tsa3kw4ic748VC/pFfyDpXy3KRvB5Yum8q9gS1jinzErhyLVcLLVbCmI75kuHDUnFgwCax2NyndXRqONRenwfKDiUA9FJCSxOuBLSLO5A4w/l7jOPQ4GxjsDBnmeRs6FAGz6vy6cXnGIaTh/rGDK06JSu4JftfJF4u/o+IYMcaq9rhW0W0lAKSaq5RAMUL8IqxJzoG+HJviEm6nkkwZsPiGPd15ORoPS1eQXMXoCMoOHBGRcP393GI+asz8uXvHYJ1xtSx1ka5CLWbSPXV43QTE9u3xu6fHbz5eGl5WeSJ/Uv5i3qk8gvZZcsU9CJCJdGGU0VmwA8hr0Khiujnoh3mzg094obppfM90J04900jmeWNb0hGAyQTNnY993Y4V0laeQTc45LXsKXb/tEIEDOwRTBAbYJ2OfVf7qMbeUMtloZdbLBhXDMGLMJJwbU2Se4jYNJ1e5hD/crzW/1afcc4hASN0TcdWziu9gXhhYNpFEx3l2hXOMx3CHn0zQY/a+BCQO3s2BxnNoKU4sMKaJcM3y4PDFt1ykOT28zXA1qbS0eFC4RnG+2hBaeTG4UkAE56ymg5mc778P4l1op72VTV8/vlDXivLMAx268EvDOL9twkn1UEKQuVevt8pHZgdwNFIy0qIXT5V2C2OW+wP7jseKS6lCZ902e2QzQrX9XU7K6qsvEIpoTEusNXoh843Q4FU36qUqcCyRFfMMgbuBPd5+MoZzgFcFZEmMX/aI7P+COAy6ewoSQihGIngJxSXzHuAzfWk6nAvsQulhvr4NKQqYDBk87zPkl6oySGoQsk8AIfUJ1uZDC+iqkuz+fRCSr7m2hpUXYwD9msbwwN6LYRd3Q8VJHME9bc99UQtHmgYxgYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "I opened the page, but almost nothing on it loaded.\n\n**Page title:** \"Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\"\n\n**Product or category name:** I couldn't find one in the page itself. The fetch worked without an error, block or captcha, but the page body was empty except for invisible spacing characters. That's likely because Temu loads its products with JavaScript, which my web tool doesn't run. The only category names I saw (Clothing, Beauty, Home, Jewelry) are in the title, not in any listing on the page.",
+   "type": "text"
+  }
+ ]
+}

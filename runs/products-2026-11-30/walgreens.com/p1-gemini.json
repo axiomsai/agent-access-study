@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walgreens.com/store/c/walgreens-sinus-pe---allergy-maximum-strength-tablets/ID=prod1607738-product",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Walgreens Sinus PE + Allergy Maximum Strength Tablets | PRICE: $7.79 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00034,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Walgreens Sinus PE + Allergy Maximum Strength Tablets | PRICE: $7.79 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3uNiIhYsPSs9H03U/1G6LXmjGbr5rlC6R/6R4NQP1GvFXzdHsmuLYH5SYaF4CTmSBa0AWo8MDrwxHn89d/UmIwItSzYAxrw1M3vJTG8iEh9+pYzZBBgDIkmvldvw/ZkX0+XsXOAhUXIEkrSd4WD6XKA1wNh2XC+03tZP9W469ACHR6lTKQ+XwEz4DttVh8Qa2lcbhC3Bco381B+HoSEFuJS/Q=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walgreens.com/store/c/walgreens-sinus-pe---allergy-maximum-strength-tablets/ID=prod1607738-product",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 154,
+   "candidatesTokenCount": 87,
+   "totalTokenCount": 3149,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 154
+    }
+   ],
+   "toolUsePromptTokenCount": 2908,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2908
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "UtYNa7KSIZaBodAP6pT4wAE"
+ }
+}

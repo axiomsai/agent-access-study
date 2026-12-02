@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.temu.com/portable-tire-inflator-air-compressor-cordless-electric-bike-pump-200psi-portable-tire-inflator-with-lcd-pressure-gauge-and-led-light-ideal-for-cars-bicycles-motorcycles-and--g-607295605976896.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Portable Tire Inflator Air Compressor Cordless Electric Bike Pump 200PSI Portable Tire Inflator With LCD Pressure Gauge And LED Light Ideal For Cars Bicycles Motorcycles And | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00221,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Portable Tire Inflator Air Compressor Cordless Electric Bike Pump 200PSI Portable Tire Inflator With LCD Pressure Gauge And LED Light Ideal For Cars Bicycles Motorcycles And | PRICE: NONE | STOCK: UNKNOWN | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRPEIMuL6LjuOpxC8mqydFZLS0KqQubSz5I0UdFBkvLaHt90gUxTplWfeFjPzQJUHmrtLeooNExW+xjop3Xak2RdOBg7DXSoszeU3Ihw35sGZAmqOUV2nlrszJR6BVjhcfhbWljB6nKlDhAS0uKjYzbugA5c5qHYcw9bNwpGEzFc+UPf23nhOkYBcygettZe33U2doP3902CwIenN0yXSKOy5w=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.temu.com/portable-tire-inflator-air-compressor-cordless-electric-bike-pump-200psi-portable-tire-inflator-with-lcd-pressure-gauge-and-led-light-ideal-for-cars-bicycles-motorcycles-and--g-607295605976896.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 196,
+   "candidatesTokenCount": 150,
+   "totalTokenCount": 21601,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 196
+    }
+   ],
+   "toolUsePromptTokenCount": 21255,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 21255
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "GdIFa8fgH9iZqtsPq4zg8Ak"
+ }
+}

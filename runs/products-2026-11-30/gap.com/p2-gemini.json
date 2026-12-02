@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.gap.com/browse/product.do?pid=908929032",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Kids CashSoft Zip Sweater Hoodie | PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.0004,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Kids CashSoft Zip Sweater Hoodie | PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3t0h+i11vJt0/uw/1SXn3OPlOgSUenX2kZOJY/KZGvzUiqJxBCeZEYlHc7GtJiVOFoOiSBMpeh+4tyOn4mzzGFLtMORiBjmymDbbiytdondvmedMZlJZhgVH0ZgvZ8yUpczlI+mqzjXC1P4jHA4UqBfDlKz7K7M4ZKtJa01HORQQDMTfbch01INuSUzGT5hMMgsIFJIqQTP0gdfxwk7LNe5PA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.gap.com/browse/product.do?pid=908929032",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 132,
+   "candidatesTokenCount": 63,
+   "totalTokenCount": 3780,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 132
+    }
+   ],
+   "toolUsePromptTokenCount": 3585,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3585
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "5NgNa-LhAtqLzLEPzqeosAI"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "domain": "kroger.com",
+ "url": "https://www.kroger.com/",
+ "started": "2026-11-24T12:04:25-06:00",
+ "robots": {
+  "status": null,
+  "error": "TimeoutError: The read operation timed out",
+  "rules": {}
+ },
+ "control": {
+  "status": null,
+  "final_url": null,
+  "bytes": null,
+  "error": "TimeoutError: The read operation timed out",
+  "title": null,
+  "markers": [],
+  "ok": false
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "16728 chars, copy dated 2026-10-26 (28 days old)",
+   "answer": "The page opened without any errors, blocks or captcha.\n\n- **Title:** Kroger : Groceries & Pharmacy | Order Online or Shop In-Store\n- **Category:** Halloween",
+   "cost_usd": 0.09824
+  },
+  "gemini": {
+   "verdict": "blocked",
+   "why": "URL_RETRIEVAL_STATUS_ERROR",
+   "answer": "Blocked",
+   "cost_usd": 3e-05
+  },
+  "openai": {
+   "verdict": "blocked",
+   "why": "opened, answer reports a block",
+   "answer": "Could not open it: **error — timeout fetching**.",
+   "cost_usd": 0.01124
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Kroger : Groceries & Pharmacy | Order Online or Shop In-Store — Shop Fresh Foods",
+   "cost_usd": 0.00508
+  }
+ }
+}

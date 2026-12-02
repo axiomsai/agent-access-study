@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.costco.com/p/-/shark-stratos-cordless-vacuum-with-clean-sense-iq-duoclean-powerfins-hairpro/4000359361",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Shark Stratos Cordless Vacuum with Clean Sense IQ DuoClean PowerFins HairPro | PRICE: NONE | STOCK: OUT OF STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00032,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Shark Stratos Cordless Vacuum with Clean Sense IQ DuoClean PowerFins HairPro | PRICE: NONE | STOCK: OUT OF STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRMci3lww7TDTNfAxoRpzREV7N+zEkQ7Tcd/rlv9CxAlxzbErwe8mkktUTFuUVMs8vU5Evr+o56oDzHkJ4D1Og1ElaCWKr5+Hh8QpgiSHvxyt538Gw6PVdeUD50ORfGKN/QNibnWBzsOj3G2VC2/AFlq77NSr9Gwds1cipdfwqVJEJ/tUQuhYvp7DzGaU7FdNOWUc8sPmCi75+UnTX3+oYeS+w=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.costco.com/p/-/shark-stratos-cordless-vacuum-with-clean-sense-iq-duoclean-powerfins-hairpro/4000359361",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 156,
+   "candidatesTokenCount": 94,
+   "totalTokenCount": 2967,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 156
+    }
+   ],
+   "toolUsePromptTokenCount": 2717,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2717
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ItcFa7uPFcCkqtsP2MrEgA8"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.samsung.com/us/tablets/galaxy-tab-s12/buy/galaxy-tab-s12-ultra-256gb-gray-wi-fi-sku-sm-x940nzaaxar/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Galaxy Tab S12 Ultra | PRICE: $1,399.99 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00041,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Galaxy Tab S12 Ultra | PRICE: $1,399.99 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfROpYhfoZH4vIf8HCqPTV8VnsJgW4cCSGIZHpmyp3X7zX4zDue2jQfXMMTck9T53vtn6yzVcY4+RJSA7xkRKwwjMMYPlKm53OdWEvMBUwnKlQTJNsjECzRaA5pxqr0pAo1fCAmV9CZ3X+W5OpZYStVpnqj/TykMkcmYz15TVx2RzBwZ6+ZtgrXha7IQ2Vuvzcfuyi+yOu0qOpdXMXTgBLFNrkw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.samsung.com/us/tablets/galaxy-tab-s12/buy/galaxy-tab-s12-ultra-256gb-gray-wi-fi-sku-sm-x940nzaaxar/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 131,
+   "candidatesTokenCount": 65,
+   "totalTokenCount": 3940,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 131
+    }
+   ],
+   "toolUsePromptTokenCount": 3744,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3744
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "wNUFa6zSAe3Uz7IPvci9mQ0"
+ }
+}

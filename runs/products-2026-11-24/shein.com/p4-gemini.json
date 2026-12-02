@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://us.shein.com/risk/challenge?captcha_type=909&redirection=https%3A%2F%2Fus.shein.com%2FSatin-Halter-Neck-High-Low-Dress-For-Women-Feather-Trim-Sleeveless-Flowy-Dress-Backless-Split-Hem-Elegant-Night-Out-Party-Dress-p-574360064.html&risk-id=E4960377665656862211",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: UNKNOWN | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page is blocked by a security challenge (captcha/crawler block)",
+ "finish": "STOP",
+ "cost_usd": 0.00144,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: UNKNOWN | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page is blocked by a security challenge (captcha/crawler block)",
+       "thoughtSignature": "EqkBCqYBAWkUfROZan6wekZXhsYLT4v5Ea1fx+LWeWouNm8mEM+XSyzd/Uv8btPukK1trgU832lepsiRll3XUtKvMb28iGYT3vIcQ+STCZmz2AB4NQsBRfxoClzAhHS7raE9RcCaD+s64tFd1P/3fW5VVxi1tOsrHN5K1Fi9ColtWJcG446lIKjGF2eWjZZYfCY5XsvWMta32qOJoq5c2WxTTF1IygGY9lO+2g=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://us.shein.com/risk/challenge?captcha_type=909&redirection=https%3A%2F%2Fus.shein.com%2FSatin-Halter-Neck-High-Low-Dress-For-Women-Feather-Trim-Sleeveless-Flowy-Dress-Backless-Split-Hem-Elegant-Night-Out-Party-Dress-p-574360064.html&risk-id=E4960377665656862211",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 178,
+   "candidatesTokenCount": 115,
+   "totalTokenCount": 14055,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 178
+    }
+   ],
+   "toolUsePromptTokenCount": 13762,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 13762
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "MtcFa975J9iZqtsPq4zg8Ak"
+ }
+}

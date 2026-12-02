@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.macys.com/shop/product/sol-de-janeiro-3-piece-bum-bum-jet-set?ID=28442578",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Sol de Janeiro 3-Piece Bum Bum Jet Set | PRICE: $34 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00078,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Sol de Janeiro 3-Piece Bum Bum Jet Set | PRICE: $34 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRMC1MsQ/APd6e1yI6QcDKTlapNyHYdUFm5amxVgY1OOY3OKHUSj04ptITHw+3LZftDjrCst/3FfH+d2PTcwfNSadu1qbipQeHK24DVzc7CasIiCaYfBJgMwnX33JrWZyFVZrHFPiHXMKETzyFrI4Oeozy4+tdFtl/S0Fe7PC1en2j1RSYOMd69iD47rC4Y0Q4Kw5dEselD9t8kynLlFfFb4aQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.macys.com/shop/product/sol-de-janeiro-3-piece-bum-bum-jet-set?ID=28442578",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 149,
+   "candidatesTokenCount": 82,
+   "totalTokenCount": 7574,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 149
+    }
+   ],
+   "toolUsePromptTokenCount": 7343,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7343
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "cNgFa_fEM-2JqtsPha2vsAc"
+ }
+}

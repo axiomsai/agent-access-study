@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.gap.com/browse/product.do?pid=1184966022",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Kids CashSoft Rib Beanie | PRICE: $11.00 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00028,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Kids CashSoft Rib Beanie | PRICE: $11.00 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3tk8xutPL0B5oZwECaRAehNgQcURRA1Jk6W/Rb2/pc9bLF4ofzhB6sVmZzgIz35F5DjM7Spic539lJa3zTFf9e9m1vG3BmbCNt3I4QXiKA7/imEGw0/nEwEpKsE8hy/D9EHM+lVJpkhk/JeCh0gIQTctbpzUJ1kxW+pLkpvSW/yl0ZhuAOGMG+DvQvpp+Q3i9fMs7QKNyPX676N6fQPg72m5A=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.gap.com/browse/product.do?pid=1184966022",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 133,
+   "candidatesTokenCount": 64,
+   "totalTokenCount": 2584,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 133
+    }
+   ],
+   "toolUsePromptTokenCount": 2387,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2387
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "fpcJa7qZHKWdqtsP8uHCkAk"
+ }
+}

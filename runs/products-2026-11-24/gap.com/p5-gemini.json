@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.gap.com/browse/product.do?pid=908887122",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: CashSoft Crew Sweater | PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00051,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: CashSoft Crew Sweater | PRICE: $69.95 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRPMyYUXvVvlsnmOhhGWjneF3Brxe/NQM6JVprVMUyupb/+xv/m8uCYUZVLQPNIBhwdlFjQotbkLhHnRCVAVuUUaxPvgr1PrGbBvWoslpTFhCmMLlxwKte5lqLOfIftkFn7qZm4NGjgIo8qcORE0gWOpI0Voa6ZGsWYxkbafvINRaUyKNPhYU7Uv1Jf0sbLgyPwzP6e7npNBcD+aUER9PfdyRg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.gap.com/browse/product.do?pid=908887122",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 132,
+   "candidatesTokenCount": 61,
+   "totalTokenCount": 4881,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 132
+    }
+   ],
+   "toolUsePromptTokenCount": 4688,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4688
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "i9gFa__xI_7Bz7IPtrzVuA0"
+ }
+}

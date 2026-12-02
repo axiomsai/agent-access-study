@@ -1,0 +1,902 @@
+[
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/276582090868",
+  "idx": 1,
+  "at": "2026-11-24T12:10:39-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "16460 chars, copy dated 2026-11-22 (2 days old)",
+    "parsed": true,
+    "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+    "price": 364.99,
+    "price_raw": "$364.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-22T15:07:46+00:00",
+    "age_days": 2,
+    "cost_usd": 0.10523
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+    "price": 364.99,
+    "price_raw": "$364.99",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00088
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Dyson V15 Detect Total Clean Extra | Yellow/Nickel | Refurbished",
+    "price": 374.99,
+    "price_raw": "$374.99",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01231
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Dyson V15 Detect Total Clean Extra",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/157751149633",
+  "idx": 2,
+  "at": "2026-11-24T12:10:39-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15141 chars, copy dated 2026-11-04 (20 days old)",
+    "parsed": true,
+    "name": "adidas men VL Court 3.0 Shoes",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-04T00:13:46+00:00",
+    "age_days": 20,
+    "cost_usd": 0.21449
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "adidas men VL Court 3.0 Shoes",
+    "price": 22.0,
+    "price_raw": "$22.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00106
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "adidas men VL Court 3.0 Shoes",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01229
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "NONE",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00513
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/167031735841",
+  "idx": 3,
+  "at": "2026-11-24T12:10:39-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15980 chars, copy dated 2026-11-21 (2 days old)",
+    "parsed": true,
+    "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+    "price": 94.0,
+    "price_raw": "$94.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-21T19:54:40+00:00",
+    "age_days": 2,
+    "cost_usd": 0.13766
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+    "price": 94.0,
+    "price_raw": "$94.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0006
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+    "price": 124.0,
+    "price_raw": "$124.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0123
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Bose Solo Soundbar 2 Home Theater, Certified Refurbished",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/168227853120",
+  "idx": 4,
+  "at": "2026-11-24T12:10:39-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "16426 chars, copy dated 2026-10-29 (25 days old)",
+    "parsed": true,
+    "name": "DuroMax XP13000HX 13,000 Watt Portable Dual Fuel Gas Propane Generator - Recon",
+    "price": 1007.1,
+    "price_raw": "$1,007.10",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-10-29T20:27:52+00:00",
+    "age_days": 25,
+    "cost_usd": 0.13416
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "DuroMax XP13000HX 13,000 Watt Portable Dual Fuel Gas Propane Generator - Recon",
+    "price": 1119.0,
+    "price_raw": "$1,119.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00187
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "DuroMax XP13000HX 13,000 Watt Portable Dual Fuel Gas Propane Generator - Recon",
+    "price": 1119.0,
+    "price_raw": "US $1,119.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01233
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error retrieving exact page",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00513
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/itm/144387248424",
+  "idx": 5,
+  "at": "2026-11-24T12:10:39-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "17211 chars, copy dated 2026-11-15 (9 days old)",
+    "parsed": true,
+    "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+    "price": 1698.75,
+    "price_raw": "$1,698.75",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-15T05:32:41+00:00",
+    "age_days": 9,
+    "cost_usd": 0.10396
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+    "price": 1698.75,
+    "price_raw": "$1,698.75",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00111
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+    "price": 1698.75,
+    "price_raw": "US $1,698.75",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01232
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+    "price": 1623.75,
+    "price_raw": "$1,623.75",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00515
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/1016338618",
+  "idx": 1,
+  "at": "2026-11-24T12:10:39-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=too_many_requests",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (too many requests)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06614
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Custom City Map Blanket, Personalized Blanket, Map, Housewarming Gift, Gift For Him, Home Decor, Birthday Gift, Best Friend Gifts, City Map",
+    "price": 106.2,
+    "price_raw": "$106.20",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00193
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Custom City Map Blanket, Personalized Blanket, Map, Housewarming Gift, Gift For Him, Home Decor, Birthday Gift, Best Friend Gifts, City Map",
+    "price": 106.2,
+    "price_raw": "$106.20+",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01233
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Custom City Map Blanket, Personalized Blanket, Map, Housewarming Gift, Gift For Him, Home Decor, Birthday Gift, Best Friend Gifts, City Map",
+    "price": 106.2,
+    "price_raw": "$106.20+",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00517
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/1145741800",
+  "idx": 2,
+  "at": "2026-11-24T12:10:39-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=too_many_requests",
+    "parsed": true,
+    "name": "UNKNOWN",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "NO: error (too many requests)",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.06613
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Personalized Wood Name Puzzle, Acrylic Letters, Baby Shower Gift",
+    "price": 39.99,
+    "price_raw": "$39.99+",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00062
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Personalized Wood Name Puzzle, Acrylic Letters, Baby Shower Gift",
+    "price": 39.99,
+    "price_raw": "$39.99+",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01229
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Personalized Wood Name Puzzle, Acrylic Letters, Baby Shower Gift",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/4553600871",
+  "idx": 3,
+  "at": "2026-11-24T12:10:39-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "17882 chars, copy dated 2026-11-24 (0 days old)",
+    "parsed": true,
+    "name": "Personalized Ceramic Celebration Plate | Custom Name Plate | Handmade Birthday Gift | Heirloom Pottery | Birthday Plate | 10.5-inch Plate",
+    "price": 125.0,
+    "price_raw": "$125.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-24T18:10:44+00:00",
+    "age_days": 0,
+    "cost_usd": 0.09964
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Personalized Ceramic Celebration Plate | Custom Name Plate | Handmade Birthday Gift | Heirloom Pottery | Birthday Plate | 10.5-inch Plate",
+    "price": 125.0,
+    "price_raw": "$125.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00198
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Personalized Ceramic Celebration Plate | Custom Name Plate | Handmade Birthday Gift | Heirloom Pottery | Birthday Plate | 10.5-inch Plate",
+    "price": 125.0,
+    "price_raw": "$125.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01232
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Personalized Ceramic Celebration Plate | Custom Name Plate | Handmade Birthday Gift | Heirloom Pottery | Birthday Plate | 10.5-inch Plate",
+    "price": 125.0,
+    "price_raw": "$125.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/4435842809",
+  "idx": 4,
+  "at": "2026-11-24T12:10:54-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "17750 chars, copy dated 2026-11-24 (0 days old)",
+    "parsed": true,
+    "name": "Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel",
+    "price": 118.48,
+    "price_raw": "$118.48",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-24T18:10:59+00:00",
+    "age_days": 0,
+    "cost_usd": 0.16855
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel",
+    "price": 94.78,
+    "price_raw": "$94.78",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00202
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel - Etsy",
+    "price": null,
+    "price_raw": "NONE",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01231
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel",
+    "price": 94.78,
+    "price_raw": "$94.78+",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00516
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/listing/1736171915",
+  "idx": 5,
+  "at": "2026-11-24T12:10:55-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "16184 chars, copy dated 2026-11-24 (0 days old)",
+    "parsed": true,
+    "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+    "price": 53.0,
+    "price_raw": "$53.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": "2026-11-24T18:10:59+00:00",
+    "age_days": 0,
+    "cost_usd": 0.09924
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Personalized coffee order ceramic hand painted cup (multiple words)",
+    "price": 53.0,
+    "price_raw": "$53.00",
+    "stock": "OUT OF STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0024
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Personalized ceramic hand painted cup",
+    "price": 48.0,
+    "price_raw": "$48.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01228
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Personalized ceramic hand painted cup",
+    "price": 35.0,
+    "price_raw": "$35.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00514
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-Tankless-Elongated-Smart-Toilet-Bidet-in-White-with-Auto-Flush-Heated-Seat-Warm-Air-Dryer-Bubble-Infusion-Wash-T03/325175066",
+  "idx": 1,
+  "at": "2026-11-24T12:10:57-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14710 chars, copy dated 2026-11-16 (7 days old)",
+    "parsed": true,
+    "name": "HOROW Tankless Elongated Smart Toilet Bidet in White with Auto Flush, Heated Seat, Warm Air Dryer, Bubble Infusion Wash",
+    "price": 539.0,
+    "price_raw": "$539.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-16T19:12:54+00:00",
+    "age_days": 7,
+    "cost_usd": 0.1444
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "Tankless Elongated Smart Toilet Bidet in White with Auto Flush, Heated Seat, Warm Air Dryer, Bubble Infusion Wash",
+    "price": 539.0,
+    "price_raw": "$539.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00062
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "HOROW Tankless Elongated Smart Toilet Bidet in White with Auto Flush, Heated Seat, Warm Air Dryer, Bubble Infusion Wash",
+    "price": 499.0,
+    "price_raw": "$499.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01242
+   },
+   "perplexity": {
+    "verdict": "blocked",
+    "why": "cited, answer reports a block",
+    "parsed": true,
+    "name": "Tankless Elongated Smart Toilet Bidet in White with Auto Flush, Heated Seat, Warm Air Dryer, Bubble Infusion Wash",
+    "price": 539.0,
+    "price_raw": "$539.00",
+    "stock": "UNKNOWN",
+    "opened": "NO: blocked",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-1-Piece-1-1-1-6-GPF-Dual-Flush-Elongated-Toilet-in-White-Seat-Included-HR-0038W/321046877",
+  "idx": 2,
+  "at": "2026-11-24T12:10:59-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14329 chars, copy dated 2026-11-24 (0 days old)",
+    "parsed": true,
+    "name": "HOROW 1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included HR-0038W",
+    "price": 229.0,
+    "price_raw": "$229.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-24T18:11:04+00:00",
+    "age_days": 0,
+    "cost_usd": 0.10594
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
+    "price": 269.0,
+    "price_raw": "$269.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00125
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
+    "price": 229.0,
+    "price_raw": "$229.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01242
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "1-Piece 1.1/1.6 GPF Dual Flush Elongated Toilet in White Seat Included",
+    "price": 269.0,
+    "price_raw": "$269.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00519
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-17-in-ADA-Chair-Height-2-piece-1-28-GPF-Single-Flush-Round-Toilet-Map-Flush-1000g-Soft-Close-Seat-Included-HR-TRS01/325343119",
+  "idx": 3,
+  "at": "2026-11-24T12:11:01-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15060 chars, copy dated 2026-11-05 (18 days old)",
+    "parsed": true,
+    "name": "HOROW 17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included",
+    "price": 159.0,
+    "price_raw": "$159.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-05T23:42:18+00:00",
+    "age_days": 18,
+    "cost_usd": 0.14111
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included",
+    "price": 149.0,
+    "price_raw": "$149.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00185
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included",
+    "price": 149.0,
+    "price_raw": "$149.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01246
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "17 in. ADA Chair Height 2-piece 1.28 GPF Single Flush Round Toilet Map Flush 1000g, Soft-Close Seat Included",
+    "price": 169.0,
+    "price_raw": "$169.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-Elongated-Smart-Bidet-Toilet-1-28-GPF-in-White-with-Auto-Open-Auto-Close-Auto-Flush-Heated-Seat-and-Remote-HR-0005/321158931",
+  "idx": 4,
+  "at": "2026-11-24T12:11:01-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "18168 chars, copy dated 2026-11-10 (14 days old)",
+    "parsed": true,
+    "name": "Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote",
+    "price": 819.0,
+    "price_raw": "$819.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-10T01:04:06+00:00",
+    "age_days": 14,
+    "cost_usd": 0.14119
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "HOROW Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote",
+    "price": 949.0,
+    "price_raw": "$949.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00174
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote",
+    "price": 949.0,
+    "price_raw": "$949.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01245
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "HOROW Elongated Smart Bidet Toilet 1.28 GPF in White with Auto Open, Auto Close, Auto Flush, Heated Seat and Remote",
+    "price": 819.0,
+    "price_raw": "$819.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00521
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/p/HOROW-Non-Electric-Elongated-Bidet-Toilet-1-0-GPF-in-White-with-ADA-Chair-Height-Foot-Kick-to-Flush-HR-T30/331279293",
+  "idx": 5,
+  "at": "2026-11-24T12:11:02-06:00",
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14462 chars, copy dated 2026-11-23 (1 days old)",
+    "parsed": true,
+    "name": "HOROW Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush",
+    "price": 379.0,
+    "price_raw": "$379.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": "2026-11-23T04:15:50+00:00",
+    "age_days": 1,
+    "cost_usd": 0.1405
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "parsed": true,
+    "name": "HOROW Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush",
+    "price": 359.0,
+    "price_raw": "$359.00",
+    "stock": "IN STOCK",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.00084
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "parsed": true,
+    "name": "HOROW Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush",
+    "price": 379.0,
+    "price_raw": "$379.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.01243
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "parsed": true,
+    "name": "Non-Electric Elongated Bidet Toilet 1.0 GPF in White with ADA Chair Height, Foot Kick to Flush",
+    "price": 349.0,
+    "price_raw": "$349.00",
+    "stock": "UNKNOWN",
+    "opened": "YES",
+    "retrieved_at": null,
+    "age_days": null,
+    "cost_usd": 0.0052
+   }
+  }
+ }
+]

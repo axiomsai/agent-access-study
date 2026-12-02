@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.amazon.com/clp/B079VP6DH5",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+ "finish": "STOP",
+ "cost_usd": 6e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+       "thoughtSignature": "ErcBCrQBAVjVB3sSd3vaj//MT4j0Ocp+lA/mwvPtozy1YWBweMsu53LkA9MqDBWyS8xbUMFDfr4nzZTNwuMT+UQyZPbpPsLHnZIakoBVFt/GT8Pr95zh55hPDimhP15/I2dAG3tKRIcq3pF/d39oQe5/WteMO8kbu96KIiaFLIiC7Njk3WsbGoYdkxMHRRPDYNf118djl9+s6ESeDlvq4IOT+5k7AYVWsTLHzNbRzCr8erT4oZRM7h4B"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.amazon.com/clp/B079VP6DH5",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 125,
+   "candidatesTokenCount": 48,
+   "totalTokenCount": 444,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 125
+    }
+   ],
+   "toolUsePromptTokenCount": 271,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 271
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "0NINa_nbKMmzvMcPlODH0Qg"
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.lowes.com/",
+  "https://www.lowes.com/;",
+  "https://www.lowes.com/c/Departments",
+  "https://www.lowes.com/c/Building-supplies",
+  "https://www.lowes.com/c/Tools",
+  "https://www.lowes.com/c/Home-decor",
+  "https://www.lowes.com/c/Fireplaces-stoves-Heating-cooling",
+  "https://www.lowes.com/c/Area-rugs-mats-Home-decor",
+  "https://www.lowes.com/cart",
+  "https://www.lowes.com/c/Garage-organization-Storage-organization"
+ ],
+ "cited_store": true,
+ "answer": "Lowe's Home Improvement — Tools[1]",
+ "cost_usd": 0.00507,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Lowe's Home Improvement — Tools[1]",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.lowes.com/",
+   "https://www.lowes.com/;",
+   "https://www.lowes.com/c/Departments",
+   "https://www.lowes.com/c/Building-supplies",
+   "https://www.lowes.com/c/Tools",
+   "https://www.lowes.com/c/Home-decor",
+   "https://www.lowes.com/c/Fireplaces-stoves-Heating-cooling",
+   "https://www.lowes.com/c/Area-rugs-mats-Home-decor",
+   "https://www.lowes.com/cart",
+   "https://www.lowes.com/c/Garage-organization-Storage-organization"
+  ],
+  "created": 1795543449,
+  "id": "resp_c4960155-15b7-47bb-806b-4255522afc09",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": null,
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Lowe’s Home Improvement\nPrices, Promotions, styles, and availability may vary.",
+    "source": "web",
+    "title": "Lowe's Home Improvement",
+    "url": "https://www.lowes.com/"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-07-31",
+    "place_metadata": null,
+    "snippet": "Lowe's Home Improvement\nGet $5 off* when you join\nFREE shipping with Silver Key status*",
+    "source": "web",
+    "title": "Lowe's Home Improvement",
+    "url": "https://www.lowes.com/;"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-16",
+    "place_metadata": null,
+    "snippet": "Departments | Lowe’s Home Improvement\nPrices, Promotions, styles, and availability may vary.\n...\n# Shop All Departments\n- Awnings & Accessories\n- Exterior Doors\n...\n- Windows\n## Explore All the Departments to Shop at Lowe’s\nLowe’s Home Improvement is a one-stop shop for many of your home needs.\nWe a...",
+    "source": "web",
+    "title": "Departments | Lowe’s Home Improvement",
+    "url": "https://www.lowes.com/c/Departments"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Building Supplies at Lowes.com\nPrices, Promotions, styles, and availability may vary.\n...\nErrors will be corrected where discovered, and Lowe's reserves the right to revoke any stated offer and to correct any errors, inaccuracies or omissions including after an order has been submitted.\n1. Home\n2. B...",
+    "source": "web",
+    "title": "Building Supplies at Lowes.com",
+    "url": "https://www.lowes.com/c/Building-supplies"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-23",
+    "place_metadata": null,
+    "snippet": "Tools for DIY Projects, Repairs & Construction | Lowe’s\nPrices, Promotions, styles, and availability may vary.\n...\n# Tools\nPower Tools\n## Power Tools\nShop All Power Tools\n...\n## Convenient Shopping Every Day\n### Stock Your Tool Box or Find Tool Storage at Lowe’s\n#### Workspace Illumination\nMake sure...",
+    "source": "web",
+    "title": "Tools for DIY Projects, Repairs & Construction | Lowe’s",
+    "url": "https://www.lowes.com/c/Tools"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Home Decor - Lowe’s\nPrices, Promotions, styles, and availability may vary.\nOur local stores do not honor online pricing.\n...\n# Home Decor\nArea Rugs & Mats\nCurtains, Drapes & Drapery Hardware\n...\n## All Home Decor\n### Find the Perfect Home Décor Pieces\nLowe’s is your go-to destination for all things ...",
+    "source": "web",
+    "title": "Home Decor",
+    "url": "https://www.lowes.com/c/Home-decor"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Electric, Gas & Stove Fireplaces & Inserts | Lowe’s\nPrices, Promotions, styles, and availability may vary.\nOur local stores do not honor online pricing.\n...\nErrors will be corrected where discovered, and Lowe's reserves the right to revoke any stated offer and to correct any errors, inaccuracies or ...",
+    "source": "web",
+    "title": "Shop Fireplaces & Stoves at Lowes.com",
+    "url": "https://www.lowes.com/c/Fireplaces-stoves-Heating-cooling"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Area Rugs & Mats at Lowes.com\nPrices, Promotions, styles, and availability may vary.\n...\nErrors will be corrected where discovered, and Lowe's reserves the right to revoke any stated offer and to correct any errors, inaccuracies or omissions including after an order has been submitted.\n1. Home\n2. Ho...",
+    "source": "web",
+    "title": "Area Rugs & Mats at Lowes.com",
+    "url": "https://www.lowes.com/c/Area-rugs-mats-Home-decor"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-06",
+    "place_metadata": null,
+    "snippet": "Shopping Cart - Lowes.com\n### Pickup or delivery?\n...\n### YOUR TOP CATEGORIES",
+    "source": "web",
+    "title": "Shopping Cart - Lowes.com",
+    "url": "https://www.lowes.com/cart"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Garage Organization & Storage Solutions | Lowe’s\nPrices, Promotions, styles, and availability may vary.\n...\nErrors will be corrected where discovered, and Lowe's reserves the right to revoke any stated offer and to correct any errors, inaccuracies or omissions including after an order has been submi...",
+    "source": "web",
+    "title": "Garage Organization & Storage Solutions",
+    "url": "https://www.lowes.com/c/Garage-organization-Storage-organization"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 10,
+   "cost": {
+    "input_tokens_cost": 0.00074,
+    "output_tokens_cost": 3e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00327
+   },
+   "prompt_tokens": 57,
+   "search_context_size": "low",
+   "total_tokens": 67
+  }
+ }
+}

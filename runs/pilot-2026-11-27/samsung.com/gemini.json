@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.samsung.com/us/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\n\n**Product Name:** Galaxy S26 Ultra",
+ "finish": "STOP",
+ "cost_usd": 0.00047,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\n\n**Product Name:** Galaxy S26 Ultra",
+       "thoughtSignature": "EqkBCqYBAVjVB3ugBF/FIhPYqNKzqKDM5zZC4aTnZ71hKsj5yirB3aM4fcMxeGK6fd4HkeE/kOpCpwCVseh/Q6iVfzx+D8NRyPHzh52UII7XkldTrUVFaYPIT6VQKtDtUAK5PKHb9qV57n+NilR5maBEOW9RJaLDUZ3AHhcN2f1CzqMM1KFM7dwIyJUdxx1GHSakv5X8kLVVV1T9PjQNo16nLYpDIREDpDcgJg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.samsung.com/us/",
+        "title": "Samsung US | Mobile | TV | Home Electronics | Home Appliances ..."
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 90,
+        "text": "**Page Title:** Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 92,
+        "endIndex": 126,
+        "text": "**Product Name:** Galaxy S26 Ultra"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.samsung.com/us/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 59,
+   "totalTokenCount": 4514,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 4393,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4393
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "9pAJa7ODOq7Uz7IPy6z0sQ8"
+ }
+}

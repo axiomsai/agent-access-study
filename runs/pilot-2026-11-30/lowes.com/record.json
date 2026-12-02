@@ -1,0 +1,45 @@
+{
+ "domain": "lowes.com",
+ "url": "https://www.lowes.com/",
+ "started": "2026-11-30T13:45:28-06:00",
+ "robots": {
+  "status": 403,
+  "error": null,
+  "rules": {}
+ },
+ "control": {
+  "status": 200,
+  "final_url": "https://www.lowes.com/",
+  "bytes": 399931,
+  "error": null,
+  "title": "Lowe’s Home Improvement",
+  "markers": [],
+  "ok": true
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "8752 chars, copy dated 2026-11-29 (0 days old)",
+   "answer": "I opened the page with no errors, blocks or CAPTCHA.\n\n- **Page title:** Lowe’s Home Improvement\n- **One category on the page:** Appliances",
+   "cost_usd": 0.09598
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "answer": "Page Title: Lowe's Home Improvement\nProduct/Category Name: Appliances",
+   "cost_usd": 0.00038
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "answer": "Lowe’s Home Improvement — Appliances ([lowes.com](https://www.lowes.com/))",
+   "cost_usd": 0.01217
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Lowe’s Home Improvement — Tools",
+   "cost_usd": 0.00506
+  }
+ }
+}

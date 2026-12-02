@@ -38,6 +38,34 @@ The CSV has one row per try (1,200 rows). This repository is its source; product
 | `raw_response` | The raw API response for that try |
 | `note` | Notes from dated amendments (for example, the Depop buyer-fee regrade) |
 
+## Holiday wave: Tue Nov 24, Black Friday and Cyber Monday
+
+We ran the same 100 product pages again on Tue Nov 24, Fri Nov 27 and Mon Nov 30, 2026, with the same four tools and settings. The plan was registered before the first fetch at https://osf.io/vmc36/. The results are in the write-up's chapter "On Black Friday and Cyber Monday, tools were turned away more often", and the registered hypotheses with full statistics are on https://axioms.ai/research/agent-access-study/#holiday.
+
+**Start here: `data/tries-holiday.csv`.** One row per try, 1,500 rows, with the same columns as `data/tries.csv` plus `arm`. product.ai serves an identical copy at https://product.ai/research/agent-access-study/assets/tries-holiday.csv (SHA-256 `07e131d9340bb90e232711e18f2f00d8d6a1b0d973c2b1fd963a26859f4d71c1`).
+
+| `arm` | Rows | What it is |
+|---|---|---|
+| `registered` | 1,200 | The registered run: four tools, 100 pages, three days. Anthropic's tool keeps the 6,000-token page-text cap, so it can be compared with November. The registered tests (H1 to H4) use only these rows. |
+| `no_cap` | 300 | Anthropic's tool on the same 100 pages with no page-text cap, each day after the registered fetches. Added by a dated OSF update on Nov 24. Exploratory, outside the registered tests. |
+
+`data/tries.csv` is unchanged. `python3 tools/build_tries_csv.py --holiday` rebuilds the holiday file from the run folders.
+
+| Path | What it is |
+|---|---|
+| `holiday-wave/PREREG.md`, `holiday-wave/LOCK.txt` | The registered plan as filed, and the hashes of the 11 files locked before the first fetch |
+| `holiday-wave/holiday_compare.py`, `runs/HOLIDAY-RESULTS.json` | The registered comparison (cluster bootstrap over the 20 stores, Holm within each pair of hypotheses) and its output |
+| `holiday-wave/uncapped_arm.py`, `holiday-wave/uncapped_grade.py`, `holiday-wave/osf-update-2026-11-24.json` | The added arm with no cap, and the text of the OSF update that added it |
+| `holiday-wave/explorer_data.py` | The counts behind the data explorer. It must reproduce the published November figures before it writes the holiday ones. |
+| `holiday-wave/RUNBOOK.md` | The steps of a holiday run day |
+| `runs/products-2026-11-{24,27,30}/`, `runs/pilot-2026-11-{24,27,30}/`, `runs/control-2026-11-{24,27,30}/`, `runs/uncapped-2026-11-{24,27,30}/` | Raw responses, coder verdicts, decisions, control reads and the arm with no cap, one folder per day |
+
+Notes on these runs:
+
+- On Nov 30 a timeout in our browser tool lost the first control read of 14 pages (Gap 5, Kroger 5, Macy's 4). They were loaded a second time within about eight minutes, and each record's note says so.
+- A human check stopped the control browser at Temu on all three days, at Target on Nov 24 and 27, and on one Walgreens page on Nov 24. Those pages have no control price.
+- The registration says the control screenshots publish with the results. They are not in this repository, because they show the store location saved in the author's browser. For the same reason, the control records' two free-text fields (`at` and `note`) have place names and a browser device identifier removed: the run label on all 300 records, and 16 notes from Nov 30. No price, time or other field was changed.
+
 ## What the outcomes mean
 
 | `chart_outcome` | Rule |

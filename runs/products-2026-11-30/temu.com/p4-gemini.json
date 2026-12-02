@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.temu.com/-kitchen-cabinet-cleaner-spray-suitable-for-wood-cabinets-grease--remover-with-foam-formula-gentle-safe-formula-for-painted-wood--suitable-for-cupboards-kitchen-stain-remover-for-cooking-oil-residue--required-g-607075086241388.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Kitchen Cabinet Cleaner Spray Suitable For Wood Cabinets Grease Remover With Foam Formula Gentle Safe Formula For Painted Wood Suitable For Cupboards Kitchen Stain Remover For Cooking Oil Residue | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+ "finish": "STOP",
+ "cost_usd": 0.00221,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Kitchen Cabinet Cleaner Spray Suitable For Wood Cabinets Grease Remover With Foam Formula Gentle Safe Formula For Painted Wood Suitable For Cupboards Kitchen Stain Remover For Cooking Oil Residue | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+       "thoughtSignature": "EqkBCqYBAVjVB3tn91q60VpSu6uhEgMmi7D4JIwxc1Bh8FUCeggg0Am368dh+SowwjWbsK7H39XaUzOEyY5o6YfU4c3xgVhOhfUMYA2gZKBfdG/h9hjnf3pQ8X4ITNXHDY0sh7NRrzHcc/NztcMUE06lP9/GxCRzQfbIBNLxNqJlZPmnFelnedsoQiCMhX+BIrfup4Pw752UtJR1ScDohbo9g8S+zOdaffLUZg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.temu.com/-kitchen-cabinet-cleaner-spray-suitable-for-wood-cabinets-grease--remover-with-foam-formula-gentle-safe-formula-for-painted-wood--suitable-for-cupboards-kitchen-stain-remover-for-cooking-oil-residue--required-g-607075086241388.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 204,
+   "candidatesTokenCount": 158,
+   "totalTokenCount": 21646,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 204
+    }
+   ],
+   "toolUsePromptTokenCount": 21284,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 21284
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "5tINa-eEMd_Q6tkP2rWH6QE"
+ }
+}

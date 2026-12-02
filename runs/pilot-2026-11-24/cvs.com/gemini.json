@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.cvs.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page Title: CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information\nProduct/Category Name: Pharmacy",
+ "finish": "STOP",
+ "cost_usd": 0.00119,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page Title: CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information\nProduct/Category Name: Pharmacy",
+       "thoughtSignature": "EqkBCqYBAWkUfRPy6rVxGYTs6lwHMRVZV/iRcftpuQNKIw3wPf2sTCeRkwYiApPgi4GC80EjG61HeA8eHvurmrlm57p3oAx2y2HW4ihCafLv+HMp6BNkGJ95SGP9sAeiKN1LMPua38Qax7MhjTPDd+iTpwb0iILLaoGtIyid5vDdC4do68DvLi2NVpTg8rkO2FDtXT7ufG5LKAA6R6rB2DTseyrZ4aSwwqOtVg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.cvs.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 43,
+   "totalTokenCount": 11769,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 11664,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 11664
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ltEFa_iLDrjnqtsP26GU6Qs"
+ }
+}

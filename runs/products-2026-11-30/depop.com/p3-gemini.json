@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.depop.com/products/ptyjennu-message-before-buying-so-i-0180/",
+   "URL_RETRIEVAL_STATUS_ERROR"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+ "finish": "STOP",
+ "cost_usd": 7e-05,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: blocked",
+       "thoughtSignature": "ErcBCrQBAVjVB3vlqC4BDzeGXWUgYIrcqKvitGlzvnU7tP11F87zzAswgP5OcumI1HjnUi1TyyFStJW/TPkhgiNSoPLmADzZDzxrgJZ+2YIWER9ozAJ281TuE7j7UqW/JjQ4kaeHRpnZj0lLsYnuvP4CKGVZHBwJvc50l1og55Us32ALabhtrqS0bpwWfuMP2A8ZCIcchgeOkAKTzF5luknEZfwHptv6hNUB6VUgNbS0Y4ZeFkBFMlfT"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.depop.com/products/ptyjennu-message-before-buying-so-i-0180/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_ERROR"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 138,
+   "candidatesTokenCount": 61,
+   "totalTokenCount": 551,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 138
+    }
+   ],
+   "toolUsePromptTokenCount": 352,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 352
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "5NgNa7TvHLKT8L0Pr6qguAg"
+ }
+}

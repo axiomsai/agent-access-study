@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.instacart.com/",
+  "https://www.instacart.com/categories",
+  "https://www.instacart.com/grocery-delivery",
+  "https://www.instacart.com/grocery-delivery/pa/near-me-in-philadelphia-pa",
+  "https://www.instacart.com/categories/316-food?page=12462",
+  "https://www.instacart.com/categories/1361-household-essentials",
+  "https://www.instacart.com/mobile.html",
+  "https://www.instacart.com/p/how-does-instacart-work",
+  "https://www.instacart.com/categories/1790-party-and-occasions/3396-costumes",
+  "https://www.instacart.com/help"
+ ],
+ "cited_store": true,
+ "answer": "Instacart | Grocery Delivery or Pickup from Local Stores Near You  \nGrocery delivery or pickup[1]",
+ "cost_usd": 0.00508,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "Instacart | Grocery Delivery or Pickup from Local Stores Near You  \nGrocery delivery or pickup[1]",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.instacart.com/",
+   "https://www.instacart.com/categories",
+   "https://www.instacart.com/grocery-delivery",
+   "https://www.instacart.com/grocery-delivery/pa/near-me-in-philadelphia-pa",
+   "https://www.instacart.com/categories/316-food?page=12462",
+   "https://www.instacart.com/categories/1361-household-essentials",
+   "https://www.instacart.com/mobile.html",
+   "https://www.instacart.com/p/how-does-instacart-work",
+   "https://www.instacart.com/categories/1790-party-and-occasions/3396-costumes",
+   "https://www.instacart.com/help"
+  ],
+  "created": 1795789078,
+  "id": "resp_ce475726-8521-4450-8c72-81f8bf3bbfe4",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": null,
+    "last_updated": "2026-11-20",
+    "place_metadata": null,
+    "snippet": "Instacart | Grocery Delivery or Pickup from Local Stores Near You\n# Order groceries for delivery or pickup today\n...\n## All stores in San Francisco Bay Area\nScan the QR code with your camera.\n...\n## Grocery delivery you can count on\n### Choose what you want\nSelect items from your favorite grocery st...",
+    "source": "web",
+    "title": "Seminole Pride Noble Juice Zing Tangerine Jucie - Instacart",
+    "url": "https://www.instacart.com/"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-27",
+    "place_metadata": null,
+    "snippet": "# Same-day delivery and pickup options by Instacart are available from these categories and more\n- 0\n...\n## 0\n- 00 Flour\n## 2\n- 2-in-1 Dustpan Brooms\n- 2 in 1 Shampoo and Conditioner\n...\n## 9\n- 9 Volt Batteries",
+    "source": "web",
+    "title": "Same-Day Delivery or Pickup on Grocery, Alcohol, Home Essentials & More",
+    "url": "https://www.instacart.com/categories"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-26",
+    "place_metadata": null,
+    "snippet": "Same-Day Grocery Delivery Near Me | Instacart\n# Grocery delivery near me\nReady in as little as 1 hour\n## Shop your favorite stores for grocery delivery\n- Berkeley Bowl\n- Bianchini's Market San Carlos\n- Sigona's Farmers Market\n...\n## Instacart same-day grocery delivery\nFree up your schedule with Inst...",
+    "source": "web",
+    "title": "Same-Day Grocery Delivery Near Me",
+    "url": "https://www.instacart.com/grocery-delivery"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-26",
+    "place_metadata": null,
+    "snippet": "Grocery Delivery Near Me in Philadelphia, PA - Same Day | Instacart\n…\n...\n# Grocery delivery in Philadelphia, PA\n## Grocery shopping you can do from anywhere\n### Choose what you want\nSelect items from your favorite grocery stores at Instacart.com or in the app.\n...\n## Instacart same-day grocery deli...",
+    "source": "web",
+    "title": "Grocery Delivery Near Me in Philadelphia, PA - Same Day",
+    "url": "https://www.instacart.com/grocery-delivery/pa/near-me-in-philadelphia-pa"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-27",
+    "place_metadata": null,
+    "snippet": "Food Products Near Me - Delivery or Pickup | Page 12462 | Instacart\n# Food Delivery or Pickup\nWestern Family Mayonnaise, Fat Free\n30 oz\n...\n## The Instacart buying guide to food\n...\n## Food Near Me\nBuy your favorite Food online with Instacart.\nOrder Baked Goods, Frozen Food, Pantry, and more from lo...",
+    "source": "web",
+    "title": "Food Products Near Me - Delivery or Pickup | Page 12462",
+    "url": "https://www.instacart.com/categories/316-food?page=12462"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-27",
+    "place_metadata": null,
+    "snippet": "Household Essentials Products Near Me - Delivery or Pickup | Instacart\n…\n...\n# Household Essentials Delivery or Pickup\n## The Instacart buying guide to household essentials\n...\nThat's where Instacart comes in.\nYou'll find a range of household essentials in one easy-to-shop selection.\n...\n## Househol...",
+    "source": "web",
+    "title": "Household Essentials Products Near Me - Delivery or Pickup ...",
+    "url": "https://www.instacart.com/categories/1361-household-essentials"
+   },
+   {
+    "date": null,
+    "last_updated": "2025-07-25",
+    "place_metadata": null,
+    "snippet": "Instacart\n# Groceries delivered from your favorite stores\n## How it works\n#### Get your favorite products from different stores, we do the rest.",
+    "source": "web",
+    "title": "Instacart",
+    "url": "https://www.instacart.com/mobile.html"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-02",
+    "place_metadata": null,
+    "snippet": "How Does Instacart Work?\n| Instacart\n# How Does Instacart Work?\n...\nUsing the Instacart app or website, you can shop for groceries (and more!) from a store near you.\n...\nCheck out this step-by-step video guide to create your account and place your first order on Instacart.",
+    "source": "web",
+    "title": "How Does Instacart Work?",
+    "url": "https://www.instacart.com/p/how-does-instacart-work"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-11-27",
+    "place_metadata": null,
+    "snippet": "Costumes Products Near Me - Delivery or Pickup | Instacart\n### Fast delivery\n# Costumes Delivery or Pickup\n- Unclassifiable\nFlex A Spout Downspout Extension, Brown\n1 each\n...\n## The Instacart buying guide to costumes\nStock up on the costumes and costume accessories you need for any occasion by shopp...",
+    "source": "web",
+    "title": "Costumes Products Near Me - Delivery or Pickup",
+    "url": "https://www.instacart.com/categories/1790-party-and-occasions/3396-costumes"
+   },
+   {
+    "date": null,
+    "last_updated": "2026-10-02",
+    "place_metadata": null,
+    "snippet": "Instacart Help Center\n# Hi, how can we help?\n## Payments, charges & promos\n## Instacart+",
+    "source": "web",
+    "title": "Instacart Help Center",
+    "url": "https://www.instacart.com/help"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 23,
+   "cost": {
+    "input_tokens_cost": 0.0007999999999999999,
+    "output_tokens_cost": 6e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00336
+   },
+   "prompt_tokens": 58,
+   "search_context_size": "low",
+   "total_tokens": 81
+  }
+ }
+}

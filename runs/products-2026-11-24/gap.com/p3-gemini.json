@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.gap.com/browse/product.do?pid=914524042",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: CashSoft Rib Quarter-Zip Sweater | PRICE: $47.00 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00026,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: CashSoft Rib Quarter-Zip Sweater | PRICE: $47.00 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAWkUfRNFb1xrwClbgonTKDWXd1AtgbChGSurXIbZDJZXyW/rKr/roMS5vtbtX+5Uistj9oJBIpHRKXK30LskR/InNHLeKJRK/LR9R3Kch/Md/BVBmu2dla7tVh0ZUlj7QhNEMGg+W7tYPDx7ojUdt5zZsQPvvzHfPH+q0niab1Ceb/vVEILb5QgYS7ZdiJMmwI1YQT4aeHbfzqwpGW5NSveUGykVCw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.gap.com/browse/product.do?pid=914524042",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 132,
+   "candidatesTokenCount": 64,
+   "totalTokenCount": 2416,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 132
+    }
+   ],
+   "toolUsePromptTokenCount": 2220,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2220
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "g9gFa6eKF-OP6dkPxJ-cyQ8"
+ }
+}

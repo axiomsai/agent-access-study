@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.bestbuy.com/product/hp-14-2k-touchscreen-2-in-1-chromebook-plus-intel-core-3-n355-8gb-memory-256gb-storage-meteor-silver/JJGWKYHTC8",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: HP - 14\" 2K Touchscreen 2-in-1 Chromebook Plus - Intel Core 3 N355 (2025) - 8GB Memory - 256GB Storage - Meteor Silver | PRICE: $429 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00137,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: HP - 14\" 2K Touchscreen 2-in-1 Chromebook Plus - Intel Core 3 N355 (2025) - 8GB Memory - 256GB Storage - Meteor Silver | PRICE: $429 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3uMVG4vikYYRvlOuuDA4vo9L70sQs7KFVdhHHi9QFG2OGG7JoloO39+82QewY8V0YDnpAoxoDxk3GTnNKvEBMqlwmV/CzE8y1Uj7KV+0ct7mav0L8I2S8qcO6m4RXC6eICPhsa/wTGUB+N7JAt1gw0tdDhnujDMYlHvBcVgMZ8qX0MplXIflUarHhqUMJj0Ctwsw5h3vi2ab2VUFqlgav2VeA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.bestbuy.com/product/hp-14-2k-touchscreen-2-in-1-chromebook-plus-intel-core-3-n355-8gb-memory-256gb-storage-meteor-silver/JJGWKYHTC8",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 172,
+   "candidatesTokenCount": 144,
+   "totalTokenCount": 13290,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 172
+    }
+   ],
+   "toolUsePromptTokenCount": 12974,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 12974
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "4ZQJa43OJqWdqtsP8uHCkAk"
+ }
+}

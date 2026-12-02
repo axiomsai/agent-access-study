@@ -1,0 +1,60 @@
+{
+ "domain": "wayfair.com",
+ "url": "https://www.wayfair.com/decor-pillows/pdp/the-holiday-aisle-johnavan-faux-evergreen-32-holiday-wreath-w100387869.html",
+ "idx": 4,
+ "at": "2026-11-27T08:40:05-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "15636 chars, copy dated 2026-11-27 (0 days old)",
+   "parsed": true,
+   "name": "The Holiday Aisle® Johnavan 32 \" Handmade Wreath",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": "2026-11-27T14:40:09+00:00",
+   "age_days": 0,
+   "cost_usd": 0.21712
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Johnavan 32\" Handmade Wreath",
+   "price": 202.3,
+   "price_raw": "$202.30",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00148
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Johnavan 32 \" Handmade Wreath",
+   "price": 175.44,
+   "price_raw": "$175.44",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.022850000000000002
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Johnavan Faux Evergreen 32'' Holiday Wreath",
+   "price": 273.08,
+   "price_raw": "$273.08",
+   "stock": "UNKNOWN",
+   "opened": "NO: exact product page not accessible",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00517
+  }
+ }
+}

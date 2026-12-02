@@ -1,0 +1,60 @@
+{
+ "domain": "bestbuy.com",
+ "url": "https://www.bestbuy.com/product/acer-chromebook-315-15-6-fhd-laptop-with-google-ai-mediatek-kompanio-540-4gb-memory-64gb-storage-wi-fi-6e-silver/JJ8V8HLKPT",
+ "idx": 5,
+ "at": "2026-11-27T08:33:53-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "10579 chars, copy dated 2026-11-17 (10 days old)",
+   "parsed": true,
+   "name": "Acer - Chromebook 315 – 15.6\" 2K Laptop - MediaTek Kompanio 500 Series 2025 - 4GB Memory - 64GB Storage - Google AI - Silver",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": "2026-11-17T06:32:23+00:00",
+   "age_days": 10,
+   "cost_usd": 0.14921
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Acer - Chromebook 315 – 15.6\" 2K Laptop - MediaTek Kompanio 500 Series 2025 - 4GB Memory - 64GB Storage - Google AI - Silver",
+   "price": 179.0,
+   "price_raw": "$179.00",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00135
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Acer - Chromebook 315 - 15.6\" 2K Laptop - MediaTek Kompanio 500 Series (2025) - 4GB Memory - 128GB Storage - Google AI - Silver",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.03488
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Acer Chromebook 315 – 15.6\" FHD Laptop with Google AI - MediaTek Kompanio 540 – 4GB Memory – 64GB Storage – Wi-Fi 6E - Silver",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00522
+  }
+ }
+}

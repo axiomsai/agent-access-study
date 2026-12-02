@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walgreens.com/store/c/walgreens-24-hour-allergy-relief-cetirizine-hydrochloride-10-mg-tablets/ID=300470393-product",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page content did not load correctly and only showed the site's footer/privacy/menu information instead of the product details.",
+ "finish": "STOP",
+ "cost_usd": 0.00031,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page content did not load correctly and only showed the site's footer/privacy/menu information instead of the product details.",
+       "thoughtSignature": "EqkBCqYBAWkUfRMik5EPsXddJ2KuhcCz5e8OBKZXyZu9mDiKfKnY4//1/l7cKG2gwqpgaGNYKrxDN4KS2d8BMfccNOyYsnGv8Ot7udo8f0b92VWraecT8pHvD7hWCZhIy5KDlXV/qwa74cH3GGk1OGrGAj8OvDjqxAzh+HWX4kkpJN1w19IBsy+c1zE1npN6dpsB4HWpkCxowmc6LehqAUMJk9QYrVKtdiEaTg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walgreens.com/store/c/walgreens-24-hour-allergy-relief-cetirizine-hydrochloride-10-mg-tablets/ID=300470393-product",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 166,
+   "candidatesTokenCount": 114,
+   "totalTokenCount": 2762,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 166
+    }
+   ],
+   "toolUsePromptTokenCount": 2482,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2482
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ytUFa-PqB7y4qtsPo42F0QU"
+ }
+}

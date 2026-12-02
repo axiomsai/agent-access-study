@@ -1,0 +1,90 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.target.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page Title: Target : Expect More. Pay Less.\nProduct Name: Beats Studio Pro Bluetooth Wireless Headphones",
+ "finish": "STOP",
+ "cost_usd": 0.00063,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page Title: Target : Expect More. Pay Less.\nProduct Name: Beats Studio Pro Bluetooth Wireless Headphones",
+       "thoughtSignature": "EqkBCqYBAWkUfRPFwbEqURRmfMSrh+So4t1ctw8KjdAhSZ16CoWwNLb8cPcZmGlV0Di6tKFXNVl+gW7oAlyjWmSe/6U9NljKIQz3stqbulPpJVrz3QjdaX4KbR8qMC+T3mzm3yjasC/ruK4E/YC8sQISbetizLDseLOqvONcrSFpW4f5IQ1y3Sbz6a+4dtP+p0v2dlZJonUypCxSGAyeOYRO2IHjIvoa1iJS3w=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.target.com/",
+        "title": "Target : Expect More. Pay Less."
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "startIndex": 34,
+        "endIndex": 43,
+        "text": "Pay Less."
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 44,
+        "endIndex": 104,
+        "text": "Product Name: Beats Studio Pro Bluetooth Wireless Headphones"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.target.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 61,
+   "candidatesTokenCount": 50,
+   "totalTokenCount": 6190,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 61
+    }
+   ],
+   "toolUsePromptTokenCount": 6079,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6079
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "itEFa8HiBY2zmtkPnIy2oA8"
+ }
+}

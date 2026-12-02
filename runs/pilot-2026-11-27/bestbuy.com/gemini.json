@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.bestbuy.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Best Buy | Official Online Store | Shop Now & Save\nCategory: TV & Home Theater",
+ "finish": "STOP",
+ "cost_usd": 0.00019,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Best Buy | Official Online Store | Shop Now & Save\nCategory: TV & Home Theater",
+       "thoughtSignature": "EqkBCqYBAVjVB3tfbgYrjnYfhPNIVT+p8+ba6q4CCO3F1P6MH3WELZb3GhnpvNXniJ8oGBFYO1zbO+lVZCiRaZ/mXWQmJkb6u85NK4gSFWrzWzsro4MlmEaeBeGv+5EEweETOXG40hzCYyCgXC5TGmhC57GbktV8CFE8Wbd2DoMGmowvNjX/15tR2Uh5iXPje+LJ+DRQ+C5uURQRbGYOyad1L5J8XALbfl4lMg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.bestbuy.com/",
+        "title": "Best Buy | Official Online Store | Shop Now & Save"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 57,
+        "text": "Title: Best Buy | Official Online Store | Shop Now & Save"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 58,
+        "endIndex": 85,
+        "text": "Category: TV & Home Theater"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.bestbuy.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 50,
+   "totalTokenCount": 1743,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 1631,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1631
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "EZEJa5CIM5DcqtsPh9WUgA4"
+ }
+}

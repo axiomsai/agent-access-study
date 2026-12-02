@@ -1,0 +1,60 @@
+{
+ "domain": "walgreens.com",
+ "url": "https://www.walgreens.com/store/c/walgreens-24-hour-allergy-relief-cetirizine-hydrochloride-10-mg-tablets/ID=300463396-product",
+ "idx": 3,
+ "at": "2026-11-27T08:34:18-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "12962 chars, copy dated 2026-11-08 (18 days old)",
+   "parsed": true,
+   "name": "Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": "2026-11-08T20:23:08+00:00",
+   "age_days": 18,
+   "cost_usd": 0.13716
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS,URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: the product details (price and stock) are not displaying in the content.",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00046
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01199
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets, 30.0 ea",
+   "price": 16.99,
+   "price_raw": "$16.99",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00519
+  }
+ }
+}

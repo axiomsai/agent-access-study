@@ -1,0 +1,66 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walgreens.com/store/c/walgreens-24-hour-allergy-relief-cetirizine-hydrochloride-10-mg-tablets/ID=300470393-product",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ],
+  [
+   "https://www.walgreens.com/store/c/walgreens-24-hour-allergy-relief-cetirizine-hydrochloride-10-mg-tablets/ID=300470393-product",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the product details (price and stock) are not displaying in the content.",
+ "finish": "STOP",
+ "cost_usd": 0.00046,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Walgreens 24 Hour Allergy Relief Cetirizine Hydrochloride 10 mg Tablets | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the product details (price and stock) are not displaying in the content.",
+       "thoughtSignature": "EqkBCqYBAVjVB3stARxfh13+x4aD8Rtjohsho7Bv95++wzjvtTJdLdqlY6HNS+uwSRz7NzljXCLv/yCABupGdjei/o/GB2u3eFYU1RBuvH9EDQy9czV89v+b9y78k2CGkw/up/iUUZ8HcV+dhwbVTQKbGKZDhcSkyh9gx4Vb9q/hWLU/nnN140nAYOeuo2TgvHLgiMt3UEAgZ/CkthxAm5Zvsd0Bq/85HYRf8A=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walgreens.com/store/c/walgreens-24-hour-allergy-relief-cetirizine-hydrochloride-10-mg-tablets/ID=300470393-product",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      },
+      {
+       "retrievedUrl": "https://www.walgreens.com/store/c/walgreens-24-hour-allergy-relief-cetirizine-hydrochloride-10-mg-tablets/ID=300470393-product",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 166,
+   "candidatesTokenCount": 189,
+   "totalTokenCount": 4040,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 166
+    }
+   ],
+   "toolUsePromptTokenCount": 3685,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3685
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "95QJa7_tPOacz7IPhvWe6Ak"
+ }
+}

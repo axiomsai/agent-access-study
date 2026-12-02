@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.lowes.com/pd/Delta-Kylo-Stainless-Single-Handle-Pull-down-Kitchen-Faucet-with-Deck-Plate/5014640053",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Delta Kylo Stainless Steel Single Handle Pull-down Kitchen Faucet with Sprayer (Deck Plate Included) | PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES",
+ "finish": "STOP",
+ "cost_usd": 0.00108,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Delta Kylo Stainless Steel Single Handle Pull-down Kitchen Faucet with Sprayer (Deck Plate Included) | PRICE: $199.00 | STOCK: IN STOCK | OPENED: YES",
+       "thoughtSignature": "EqkBCqYBAVjVB3tJiG97Aau2iwkzrR3N2n2yQd6Ym323TLESrCijF0rT+o88q1JVwh/eZPB6VcmxgXZu2wlrZKHj2GZZbZFLlO6f53NXI/Qj335BlFGzlxABa2L2cGPrIhVuQbLHRlbCnZdOfafxCfYpLk8LNwhV8YtTg+6Ob9TVpP1ouxKa/vMu1uoId3r9USUXsO2crY8ipKWeuL17VX46wuZR4zOexjH4Hg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.lowes.com/pd/Delta-Kylo-Stainless-Single-Handle-Pull-down-Kitchen-Faucet-with-Deck-Plate/5014640053",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 153,
+   "candidatesTokenCount": 100,
+   "totalTokenCount": 10491,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 153
+    }
+   ],
+   "toolUsePromptTokenCount": 10238,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10238
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "H9UNa4amA7KLzLEP1JLkuQc"
+ }
+}

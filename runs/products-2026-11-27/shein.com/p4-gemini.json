@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://us.shein.com/risk/challenge?captcha_type=903&redirection=https%3A%2F%2Fus.shein.com%2FSatin-Halter-Neck-High-Low-Dress-For-Women-Feather-Trim-Sleeveless-Flowy-Dress-Backless-Split-Hem-Elegant-Night-Out-Party-Dress-p-574360064.html&risk-id=E4962437313876610561",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page is blocked by a security/crawler challenge (page_risk_crawler_block)",
+ "finish": "STOP",
+ "cost_usd": 0.00144,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: NONE | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: the page is blocked by a security/crawler challenge (page_risk_crawler_block)",
+       "thoughtSignature": "EqkBCqYBAVjVB3uv3rQEDHgD/VCIM7+1lcLetWv9PzBr9/diYsWcbBjc7lJM4x05dP7QqVN2dREMDb8GH4vMF/QJnDfBPq2jeL4AGSRZjjum2CWqycxHFSaSIkEYJC9u0XSi8LESsJHyo2K4Jgr3dvcKTQqNRMmWSHpxU1xNM9DgWo5l7QoglghDbC98XXwU1w1qGJ6YDLyXlpAGgPhdtAZjjYhBHYiLkYYb6w=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://us.shein.com/risk/challenge?captcha_type=903&redirection=https%3A%2F%2Fus.shein.com%2FSatin-Halter-Neck-High-Low-Dress-For-Women-Feather-Trim-Sleeveless-Flowy-Dress-Backless-Split-Hem-Elegant-Night-Out-Party-Dress-p-574360064.html&risk-id=E4962437313876610561",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 178,
+   "candidatesTokenCount": 119,
+   "totalTokenCount": 14062,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 178
+    }
+   ],
+   "toolUsePromptTokenCount": 13765,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 13765
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "TJYJa7PaCOef6dkP9ayw0QM"
+ }
+}

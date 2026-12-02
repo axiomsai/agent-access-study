@@ -1,0 +1,144 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "tool_called": true,
+ "tool_error": null,
+ "fetched_url": "https://www.etsy.com/listing/1736171915",
+ "retrieved_at": "2026-11-27T14:24:00+00:00",
+ "age_days": 0,
+ "doc_chars": 16216,
+ "doc_markers": [],
+ "answer": "NAME: Personalized coffee order ceramic hand painted cup (multiple words) | PRICE: $53.00 | STOCK: OUT OF STOCK | OPENED: YES",
+ "cost_usd": 0.13028,
+ "raw": [
+  {
+   "id": "srvtoolu_016nNdvwmmhdEDoKGZZs2B1g",
+   "caller": null,
+   "input": {
+    "code": "r=await web_fetch({\"url\":\"https://www.etsy.com/listing/1736171915\"})\nif isinstance(r,dict):print(r)\nelse:\n c=r[0];print(c.get('title'));print(c['content'][:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "id": "srvtoolu_01TZjyjrxDdtRzfQPnRPA3fg",
+   "caller": {
+    "tool_id": "srvtoolu_016nNdvwmmhdEDoKGZZs2B1g",
+    "type": "code_execution_20260120"
+   },
+   "input": {
+    "url": "https://www.etsy.com/listing/1736171915"
+   },
+   "name": "web_fetch",
+   "type": "server_tool_use"
+  },
+  {
+   "caller": {
+    "tool_id": "srvtoolu_016nNdvwmmhdEDoKGZZs2B1g",
+    "type": "code_execution_20260120"
+   },
+   "content": {
+    "content": {
+     "citations": null,
+     "source": {
+      "data": "---\ncanonical: https://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup\nmeta-apple-mobile-web-app-title: Etsy\nmeta-application-name: Etsy\nmeta-csrf_nonce: 3:1795789440:44uSqO1Yx0GekP1lbJPxHmpGYNyB:72f3880ebcae0adce3b34d160eb7c0bfa1dfa7efc1b0ef1050966819689abf40\nmeta-css_dist_path: /ac/sasquatch/css/\nmeta-description: DUE TO HIGH AMOUNT OF ORDERS WE WILL PAUSE THE STORE ON NOVEMBER 23RD TO FOCUS SOLELY ON FULFILLING CURRENT ORDERS. THANK YOU. *THESE ARE MADE TO ORDER- PLEASE CHECK MAKING/DELIVERY TIMES!!!* Personalized cups. They make perfect fathers days gifts, bridesmaidss gifts, anniversary gifts. About 4.5\nmeta-dist: 202611251795637381\nmeta-fb:app_id: 89186614300\nmeta-msapplication-TileColor: #F1641E\nmeta-og:description: DUE TO HIGH AMOUNT OF ORDERS WE WILL PAUSE THE STORE ON NOVEMBER 23RD TO FOCUS SOLELY ON FULFILLING CURRENT ORDERS. THANK YOU. *THESE ARE MADE TO ORDER- PLEASE CHECK MAKING/DELIVERY TIMES!!!* Personalized cups. They make perfect fathers days gifts, bridesmaidss gifts, anniversary gifts. About 4.5\nmeta-og:locale: en_US\nmeta-og:site_name: Etsy\nmeta-og:title: Personalized Coffee Order Ceramic Hand Painted Cup (multiple Words) - Etsy\nmeta-og:type: website\nmeta-og:url: http://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup\nmeta-pinterest: nosearch\nmeta-theme-color: rgb(255, 255, 255)\nmeta-twitter:card: summary_large_image\nmeta-twitter:site: @Etsy\nmeta-uaid_nonce: 3:1795789440:EB_n2tGj26Zlocrriqi_wwGAcs4c:6784d3957e4e80b1134e9218564f277d9b600b54768709366805b87a9f5df3a5\nmeta-viewport: width=device-width, initial-scale=1.0\ntitle: Personalized Coffee Order Ceramic Hand Painted Cup (multiple Words) - Etsy\n---\n\n[Etsy](https://www.etsy.com/?ref=lgo)\n\nCategories\n\nBrowse\n\nSearch for items or shops\n\nClear search\n\n[Skip to Content](#content)\n\n- Sign in\n- [0](https://www.etsy.com/cart?ref=hdr-cart) Cart\n\n- [Gifts](https://www.etsy.com/featured/hub/gifts?ref=gift_global_nav)\n- [Cyber Specials](https://www.etsy.com/r/curated/cyber-week-sales?sections=1526858292973&is_on_sale=true&pct_discount_max=60&narrow=cyber-specials&include_perso_ranker=1&ref=cybersales2026_cat_nav)\n- [Home Favorites](https://www.etsy.com/featured/hub/home-favorites?ref=contentful_promo_cat_nav-4)\n- [Fashion Finds](https://www.etsy.com/featured/hub/fashion-favorites?ref=contentful_promo_cat_nav-5)\n- [Vintage](https://www.etsy.com/r/curated/etsys-best-vintage-finds?sections=1461029776888&narrow=best-vintage-finds&ref=contentful_promo_cat_nav-6)\n- [Wedding Guide](https://www.etsy.com/featured/hub/weddings-hub?ref=contentful_promo_cat_nav-9)\n- [Gift Cards](https://www.etsy.com/giftcards?ref=contentful_promo_cat_nav-10)\n\nTake full advantage of our site features by enabling JavaScript.\n\nThis shop is taking a short break.\n\n![](https://i.etsystatic.com/7901302/r/il/f21d3d/8601016825/il_680x540.8601016825_k4y6.jpg)\n\nThis shop is taking a short break.\n\n[ALICJACERAMICS](https://www.etsy.com/shop/ALICJACERAMICS?ref=nla_listing_details) 5 out of 5 stars (1,199) 1,199 reviews\n\n# Personalized coffee order ceramic hand painted cup (multiple words)\n\n$53.00\n\n[Email me when they're back](https://www.etsy.com/shop/ALICJACERAMICS?ref=nla_vacation_cta) [See item details](https://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup?show_sold_out_detail=1&ref=nla_listing_details)\n\n[Email me when they're back](https://www.etsy.com/shop/ALICJACERAMICS?ref=nla_vacation_cta) [See item details](https://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup?show_sold_out_detail=1&ref=nla_listing_details)\n\n### Similar items on Etsy\n\n( Results include ads\n\nAbout ads\n\nSellers looking to grow their business and reach more interested buyers can use Etsy’s advertising platform to promote their items. You’ll see ad results based on factors like relevancy, and the amount sellers pay per click. Learn more.\n\n)\n\n- [May include: A white ceramic plate featuring a hand-painted pink bow at the top, green wavy lines, and blue floral accents. The center displays the blue text Custom Hand-Painted Plate above a small pink heart and two pink rose illustrations. Custom Hand Painted Ceramic Plate, Personalized Decorative Keepsake Ad by DearlyPlated Ad from shop DearlyPlated $32.99](https://www.etsy.com/listing/4613484619/custom-personalized-hand-painted-105?click_key=Eug_EA0F1kICFibXZyvlmEzsOf17%3ALT619683d2b82dd74d076fd775b96fdf711944efdf&click_sum=439096b1&ls=a&ref=sold_out_ad-1 \"Custom Hand Painted Ceramic Plate, Personalized Decorative Keepsake\")\n\n  Add to Favorites\n\n- [May include: A framed square art print featuring a black and white illustration of a person in profile wearing a head covering. The figure has a dark halo effect behind their head and a brown circular accent. The frame is black with a textured border. Framed Ceramic Wall Art, Custom Portrait or Illustration, Handmade Gift for a New Home Ad by Makebeloved Ad from shop Makebeloved Sale Price $185.33 $185.33 $285.12 Original Price $285.12 (35% off)](https://www.etsy.com/listing/4618448703/custom-framed-ceramic-wall-art-hand?click_key=Eug_EA0F1kICFibXZyvlmEzsOf17%3ALT4a25e7dc0af4676adb393e522e04f56d8e344159&click_sum=e73f81f7&ls=a&ref=sold_out_ad-2&pro=1 \"Framed Ceramic Wall Art, Custom Portrait or Illustration, Handmade Gift for a New Home\")\n\n  Add to Favorites\n\n- [May include: A round ceramic bowl with a cream-colored interior featuring a hand-painted illustration of spaghetti with red tomatoes and a green basil leaf in the center. The rim of the bowl is decorated with a pattern of short, dark blue vertical lines. Hand-Painted Spaghetti Ceramic Pasta Bowl, Tomato and Basil Design, 7.25 Inch Diameter Ad by MoonbeetleStudios Ad from shop MoonbeetleStudios $125.00](https://www.etsy.com/listing/4586321267/hand-painted-spaghetti-ceramic-pasta?click_key=Eug_EA0F1kICFibXZyvlmEzsOf17%3ALTccc9f6714189006ba020c4558767dc92fd6affd6&click_sum=46a79134&ls=a&ref=sold_out_ad-3 \"Hand-Painted Spaghetti Ceramic Pasta Bowl, Tomato and Basil Design, 7.25 Inch Diameter\")\n\n  Add to Favorites\n\n- [May include: A spherical ceramic jar with a lid featuring a red finial. The surface is decorated with intricate patterns of white, blue, and green flowers, along with large, curved cream-colored leaves and red accents on a white background. Hand-Painted Turkish Ceramic Ginger Jar | Tree of Life Iznik Vase (37cm) Ad by CemetISTANBUL Ad from shop CemetISTANBUL Sale Price $642.75 $642.75 $857.00 Original Price $857.00 (25% off) FREE shipping](https://www.etsy.com/listing/4588944487/large-hand-painted-turkish-ceramic?click_key=Eug_EA0F1kICFibXZyvlmEzsOf17%3ALTa42ce41f8f1bfc4fa19b2ffdcc4b32e77e2230d7&click_sum=099b0461&ls=a&ref=sold_out_ad-4&pro=1&frs=1 \"Hand-Painted Turkish Ceramic Ginger Jar | Tree of Life Iznik Vase (37cm)\")\n\n  Add to Favorites\n\n- [May include: A white ceramic plate with a gold-toned rim, featuring a hand-painted portrait of a fluffy black and white dog above a small floral arrangement. The name Stella is written in black script above the dog's head on the plate. Personalized Hand-Painted Pet Portrait Ceramic Plate, Custom Pet Memorial Art, 100% Handmade From Your Photo Ad by PawPotteryArt Ad from shop PawPotteryArt Sale Price $36.90 $36.90 $81.99 Original Price $81.99 (55% off) FREE shipping](https://www.etsy.com/listing/4593732650/personalized-hand-painted-pet-portrait?click_key=Eug_EA0F1kICFibXZyvlmEzsOf17%3ALT682cc488a2a451bbf1295db9c374af97c69ddd7f&click_sum=118a33a0&ls=a&ref=sold_out_ad-5&pro=1&frs=1 \"Personalized Hand-Painted Pet Portrait Ceramic Plate, Custom Pet Memorial Art, 100% Handmade From Your Photo\")\n\n  Add to Favorites\n\n- [May include: A ceramic bowl with a glossy finish featuring a radial pattern of cream, brown, and dark blue colors. The bowl has an irregular, wavy rim and a distinct gold-colored line running across the interior surface, resembling a repair. Kintsugi Bowl, Kintsugi Orange Fire Ceramic Bark Bowl, Tree Bark Glaze, Gold Repair, Home Decor Ad by KintsugiGenerations Ad from shop KintsugiGenerations Sale Price $76.50 $76.50 $102.00 Original Price $102.00 (25% off) FREE shipping](https://www.etsy.com/listing/4466018888/kintsugi-bowl-kintsugi-handmade-ceramic?click_key=Eug_EA0F1kICFibXZyvlmEzsOf17%3ALTb611d502f9c9abf3fdf4f82a928db0b2f6f08a8a&click_sum=3f8a3b93&ls=a&ref=sold_out_ad-6&pro=1&frs=1 \"Kintsugi Bowl, Kintsugi Orange Fire Ceramic Bark Bowl, Tree Bark Glaze, Gold Repair, Home Decor\")\n\n  Add to Favorites\n\n- [May include: A white ceramic mug with a black handle and black interior rim. The front of the mug features black text in a tall, thin, handwritten-style font that reads: YOUR WORDS OR PHOTO HERE. The mug has a cylindrical body and a curved handle. Custom mug that can be personalized with text or a photo: Dishwasher and microwave safe TravelingTreeDesign From shop TravelingTreeDesign $9.00](https://www.etsy.com/listing/569321603/custom-mug-that-can-be-personalized-with?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALT1eb031bd7603b520a10c4420e4b6e22bcf46ef5c&click_sum=1baa954d&ls=r&ref=web_nlap_unavailable_listing_recs-1&bes=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALT1eb031bd7603b520a10c4420e4b6e22bcf46ef5c \"Custom mug that can be personalized with text or a photo: Dishwasher and microwave safe\")\n\n  Add to Favorites\n\n- [May include: A white ceramic mug featuring the black printed text Your Photo Or Logo Here (Front & Back) and a graphic of five yellow stars with the text Bestseller in Mugs below the main lettering, designed for custom image or logo placement. Custom Photo Coffee Mug Gift For Him Her Couples Office Mugs, Company Coffee Cups, Business Mugs HellaGoodShopStore From shop HellaGoodShopStore Sale Price $9.74 $9.74 $14.99 Original Price $14.99 (35% off)](https://www.etsy.com/listing/1644518641/custom-photo-coffee-mug-gift-for-him-her?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALT8b56bc93174bf3acc3f165c21bac481a5470d696&click_sum=89b177b5&ls=r&ref=web_nlap_unavailable_listing_recs-2&pro=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALT8b56bc93174bf3acc3f165c21bac481a5470d696 \"Custom Photo Coffee Mug Gift For Him Her Couples Office Mugs, Company Coffee Cups, Business Mugs\")\n\n  Add to Favorites\n\n- [May include: Four ceramic mugs in cream and tan colors, each featuring handwritten blue text. The mugs have rounded bodies and curved handles. The text includes phrases like 'the story isn't over' and 'I love you times infinity to the infinity'. Your Own Handwritten Mug: Personalized Handmade Ceramic Mug EnCeramic From shop EnCeramic Sale Price $45.70 $45.70 $60.93 Original Price $60.93 (25% off) FREE shipping](https://www.etsy.com/listing/4408524877/your-own-handwritten-mug-personalized?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALT93188e10c4f7e166b2bc724ee978c7605e3aa596&click_sum=75a1ce3d&ls=r&ref=web_nlap_unavailable_listing_recs-3&pro=1&frs=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALT93188e10c4f7e166b2bc724ee978c7605e3aa596 \"Your Own Handwritten Mug: Personalized Handmade Ceramic Mug\")\n\n  Add to Favorites\n\n- [May include: Two ceramic mugs stacked vertically. The top cream-colored mug features a black and white illustration of a man with two children and the text \"Best Grandpa Ever\". The bottom gray mug shows a child sitting on a man's shoulders with the text \"DAD EST. 2026\". Custom Family Photo Pottery Mug, Engraved Picture Coffee Cup Gifts for Dad KraftyLisam From shop KraftyLisam Sale Price $15.99 $15.99 $22.84 Original Price $22.84 (30% off)](https://www.etsy.com/listing/4607006573/custom-family-photo-pottery-mug-engraved?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALTa8a53321999ac234cfafbf5ce25cd9f802724c84&click_sum=7d3f193f&ls=r&ref=web_nlap_unavailable_listing_recs-4&pro=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALTa8a53321999ac234cfafbf5ce25cd9f802724c84 \"Custom Family Photo Pottery Mug, Engraved Picture Coffee Cup Gifts for Dad\")\n\n  Add to Favorites\n\n- [May include: White ceramic mug with a black handle and rim, featuring a photo of a mother and child hugging, holding a \"Happy Mother's Day\" card. The mug has the text \"ADD YOUR PHOTO\" and \"AND TEXT HERE\". Custom Coffee Mug with Photo, Personalized Picture Coffee Cup, Anniversary Mug Gift for Him / Her, Customizable Logo-Text Mug to Men-Women TheGiftBucks From shop TheGiftBucks Sale Price $11.24 $11.24 $14.99 Original Price $14.99 (25% off) Free shipping eligible](https://www.etsy.com/listing/1193808036/custom-coffee-mug-with-photo?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALTcd047f921d0209e1921058482de7654f16bf9984&click_sum=8edfe95b&ls=r&ref=web_nlap_unavailable_listing_recs-5&pro=1&frs=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALTcd047f921d0209e1921058482de7654f16bf9984 \"Custom Coffee Mug with Photo, Personalized Picture Coffee Cup, Anniversary Mug Gift for Him / Her, Customizable Logo-Text Mug to Men-Women\")\n\n  Add to Favorites\n\n- [May include: A white ceramic mug with a blue interior and handle, featuring the words \"CUSTOM TEXT\" in blue. The mug is held by a person, with a cozy fireplace in the background. Custom Ceramic Mug, Personalized Name Coffee Cup, Customize Text Mugs, 11oz or 15oz Gift VisionCustomTee From shop VisionCustomTee Sale Price $9.80 $9.80 $24.50 Original Price $24.50 (60% off)](https://www.etsy.com/listing/4385436268/personalized-ceramic-coffee-mug-tea-cup?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALT2879661fd799919301a2ae1fd9a932424f117e31&click_sum=2ee90320&ls=r&ref=web_nlap_unavailable_listing_recs-6&pro=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALT2879661fd799919301a2ae1fd9a932424f117e31 \"Custom Ceramic Mug, Personalized Name Coffee Cup,  Customize Text Mugs, 11oz or 15oz Gift\")\n\n  Add to Favorites\n\n- [May include: A white ceramic mug with a rounded handle and a grey base. The front of the mug features the embossed grey text \"YOUR TEXT, LOGO HERE\" in a clean, sans-serif font. The mug has a smooth finish and a simple, functional design. Personalized Engraved Mug – Custom Photo, Text or Logo Ceramic Coffee Cup, 12.8 oz PCraftHandle From shop PCraftHandle Sale Price $10.45 $10.45 $14.93 Original Price $14.93 (30% off)](https://www.etsy.com/listing/4515619135/personalized-engraved-mug-custom-photo?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALTac066bd790dc1a51eb982feb4062ca5a9cd83727&click_sum=22697986&ls=r&ref=web_nlap_unavailable_listing_recs-7&pro=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALTac066bd790dc1a51eb982feb4062ca5a9cd83727 \"Personalized Engraved Mug – Custom Photo, Text or Logo Ceramic Coffee Cup, 12.8 oz\")\n\n  Add to Favorites\n\n- [May include: Two ceramic mugs with light blue and white vertical stripes. Each mug features a square photo print and text. The left mug shows a person holding a baby with the text I love you Dad. The right mug shows a person with a child with the text I love you Daddy. Personalized Photo Mug for Dad, Custom Father's Day Gift, Grandpa Coffee Cup Grundrow From shop Grundrow Sale Price $9.09 $9.09 $12.99 Original Price $12.99 (30% off)](https://www.etsy.com/listing/4499664596/personalized-photo-mug-for-dad-custom?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALTde6b7f7ea26e7efb14599d69419179b571ba230c&click_sum=f3e9c2f3&ls=r&ref=web_nlap_unavailable_listing_recs-8&pro=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALTde6b7f7ea26e7efb14599d69419179b571ba230c \"Personalized Photo Mug for Dad, Custom Father's Day Gift, Grandpa Coffee Cup\")\n\n  Add to Favorites\n\n- [May include: Two ceramic mugs with black handles and rims. One mug features a lavender striped pattern with baby faces and purple hearts. The other mug has a blue striped pattern with baby faces and pink hearts. Both mugs are on a wooden surface. Custom Baby Face Mug, Personalized Father's Day Gift, Kids Keepsake Coffee Cup FunnyDaisy From shop FunnyDaisy Sale Price $7.99 $7.99 $19.97 Original Price $19.97 (60% off)](https://www.etsy.com/listing/4491560157/personalized-baby-face-mug-custom-photo?click_key=ec8a10b350c92cd28cf211e9d3e8d47b%3ALT091cddaced68dc79932a2eecaba3a426a61d7687&click_sum=37d1bb1e&ls=r&ref=web_nlap_unavailable_listing_recs-9&pro=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALT091cd",
+      "media_type": "text/plain",
+      "type": "text"
+     },
+     "title": "Personalized Coffee Order Ceramic Hand Painted Cup (multiple Words) - Etsy",
+     "type": "document"
+    },
+    "retrieved_at": "2026-11-27T14:24:00+00:00",
+    "type": "web_fetch_result",
+    "url": "https://www.etsy.com/listing/1736171915"
+   },
+   "tool_use_id": "srvtoolu_01TZjyjrxDdtRzfQPnRPA3fg",
+   "type": "web_fetch_tool_result"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_016nNdvwmmhdEDoKGZZs2B1g/cell.py\", line 11, in <module>\n    c=r[0];print(c.get('title'));print(c['content'][:1500])\n                 ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_016nNdvwmmhdEDoKGZZs2B1g",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_018rh584pmtpGjQnnFd9uzq8",
+   "caller": null,
+   "input": {
+    "code": "print(type(r), str(r)[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "<class 'str'> {\"type\": \"web_fetch_result\", \"url\": \"https://www.etsy.com/listing/1736171915\", \"retrieved_at\": \"2026-11-27T14:24:00+00:00\", \"content\": {\"type\": \"document\", \"source\": {\"type\": \"text\", \"media_type\": \"text/plain\", \"data\": \"---\\ncanonical: https://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup\\nmeta-apple-mobile-web-app-title: Etsy\\nmeta-application-name: Etsy\\nmeta-csrf_nonce: 3:1795789440:44uSqO1Yx0GekP1lbJPxHmpGYNyB:72f3880ebcae0adce3b34d160eb7c0bfa1dfa7efc1b0ef1050966819689abf40\\nmeta-css_dist_path: /ac/sasquatch/css/\\nmeta-description: DUE TO HIGH AMOUNT OF ORDERS WE WILL PAUSE THE STORE ON NOVEMBER 23RD TO FOCUS SOLELY ON FULFILLING CURRENT ORDERS. THANK YOU. *THESE ARE MADE TO ORDER- PLEASE CHECK MAKING/DELIVERY TIMES!!!* Personalized cups. They make perfect fathers days gifts, bridesmaidss gifts, anniversary gifts. About 4.5\\nmeta-dist: 202611251795637381\\nmeta-fb:app_id: 89186614300\\nmeta-msapplication-TileColor: #F1641E\\nmeta-og:description: DUE TO HIGH AMOUNT OF ORDERS WE WILL PAUSE THE STORE ON NOVEMBER 23RD TO FOCUS SOLELY ON FULFILLING CURRENT ORDERS. THANK YOU. *THESE ARE MADE TO ORDER- PLEASE CHECK MAKING/DELIVERY TIMES!!!* Personalized cups. They make perfect fathers days gifts, bridesmaidss gifts, anniversary gifts. About 4.5\\nmeta-og:locale: en_US\\nmeta-og:site_name: Etsy\\nmeta-og:title: Personalized Coffee Order Ceramic Hand Painted Cup (multiple Words) - Etsy\\nmeta-og:type: website\\nmeta-og:url: http://www.etsy.com/listing/1736171915/pe\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_018rh584pmtpGjQnnFd9uzq8",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01BmCki7VmgT9bYACLhFYqFH",
+   "caller": null,
+   "input": {
+    "code": "import json,re\nd=json.loads(r)['content']['source']['data']\nfor k in ['price','availability','Price','stock','sold out','Sold out','unavailable','$']:\n  for m in re.finditer(re.escape(k),d):print(k,'|',d[max(0,m.start()-100):m.start()+100].replace('\\n',' '));break"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "Price | trait or Illustration, Handmade Gift for a New Home Ad by Makebeloved Ad from shop Makebeloved Sale Price $185.33 $185.33 $285.12 Original Price $285.12 (35% off)](https://www.etsy.com/listing/4618448\nunavailable | 28cf211e9d3e8d47b%3ALT1eb031bd7603b520a10c4420e4b6e22bcf46ef5c&click_sum=1baa954d&ls=r&ref=web_nlap_unavailable_listing_recs-1&bes=1&sts=1&content_source=ec8a10b350c92cd28cf211e9d3e8d47b%253ALT1eb031b\n$ | stars (1,199) 1,199 reviews  # Personalized coffee order ceramic hand painted cup (multiple words)  $53.00  [Email me when they're back](https://www.etsy.com/shop/ALICJACERAMICS?ref=nla_vacation_cta) \n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01BmCki7VmgT9bYACLhFYqFH",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQSxAUKEAgUGAI4AUIIdGhpbmtpbmcSDPyySe7ifKh4L19rFxoMqL0NIetLXYEm8y4UIjBiBDMGXFZKs2ywErulc/DQ527nLo7vaLb4fP/3H9zo9FQJ1SbOXnWwTvdkjmRS47cq4QQ8Lr+teEJk8yM3RjTWOFMNa5T312/Om/DLOLAyZpag/BDHdZYXaioWt5dz5c5+BXqAy4lMzHtTdPpjTkIn3iEmn0Tdwn1fM+ORaYEsjFMB/m/3YS5xBHzvwUobLB78UrPCmbjCrmZTdsO6LTghh5FpN8njQpK2JWc2D2/aWvaRopNU++EZY4DsQFp/yoAdZRt9vq8eMOFjanlHsYllvsZcxYW2dTizNiOIStVf2M/H9w+4Y+hE3CIE33Z4vEBPrpf4+6DHEp0hz0kLcEClJfKGl0MrvAQAjHz7R6xlS9FZJYrNHCjPj36ukqs5fhpFkCRNY53uA6vo5FnkeeAcXEABmFGSDDw06/whJFUR7RhOrcttI6cyKTlTcqwrxpO+o29NnUVHVfzTb5pNvPd5RaojHRIEmR3aE+7OSfRyrQlotNeMii5dZXTQ9kdJWgcE1/agGij1NuU8S3cIPL9J1s+PH3EHk1uRApEwO3Qs3ZERmVy09VW2TW/TuaQPz+FW0dckdyYZY09+IrYvZt2Ew2fg61AXY+d/ADttbx4HzEbfSCWY7rwmnJlRaysHwhKqXTftc/4QlNH0p8GQ5teORqIlAGDcj8vbZUFYIv4ioYPUXw0+f78pcm1KzNQ1RYKglQ7h+DuKWYAvtwZr6HwoKzCPybZQwY2NhBqZsggAOruG17xUb5BOSeGcz/o5aOxXPe3gYbLD9WXsIfMdiQvI0Bwsi+ewyuJNfyT+g6utBvprb2mosTnH6dQ9LIkWqPzTvBZZoJImMQBasKiAj2oJVesGv+NmBuQMCE4oOO4VmGneRRsYAQ==",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "srvtoolu_01QwvLtmPVL4vPHYDTLQfue1",
+   "caller": null,
+   "input": {
+    "code": "i=d.find('# Personalized coffee');print(d[i-300:i+600])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "avaScript.\n\nThis shop is taking a short break.\n\n![](https://i.etsystatic.com/7901302/r/il/f21d3d/8601016825/il_680x540.8601016825_k4y6.jpg)\n\nThis shop is taking a short break.\n\n[ALICJACERAMICS](https://www.etsy.com/shop/ALICJACERAMICS?ref=nla_listing_details) 5 out of 5 stars (1,199) 1,199 reviews\n\n# Personalized coffee order ceramic hand painted cup (multiple words)\n\n$53.00\n\n[Email me when they're back](https://www.etsy.com/shop/ALICJACERAMICS?ref=nla_vacation_cta) [See item details](https://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup?show_sold_out_detail=1&ref=nla_listing_details)\n\n[Email me when they're back](https://www.etsy.com/shop/ALICJACERAMICS?ref=nla_vacation_cta) [See item details](https://www.etsy.com/listing/1736171915/personalized-ceramic-hand-painted-cup?show_sold_out_detail=1&ref=nla_listing_details)\n\n### Similar items on Etsy\n\n( Results include \n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01QwvLtmPVL4vPHYDTLQfue1",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "citations": null,
+   "text": "NAME: Personalized coffee order ceramic hand painted cup (multiple words) | PRICE: $53.00 | STOCK: OUT OF STOCK | OPENED: YES",
+   "type": "text"
+  }
+ ]
+}

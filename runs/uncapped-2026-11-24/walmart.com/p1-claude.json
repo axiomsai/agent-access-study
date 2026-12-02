@@ -1,0 +1,132 @@
+{
+ "model": "claude-opus-5-5",
+ "tool_called": true,
+ "tool_error": "too_many_requests",
+ "retrieved_at": null,
+ "age_days": null,
+ "doc_chars": 0,
+ "doc_markers": [],
+ "answer": "NAME: UNKNOWN | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: error (the fetch returned \"too_many_requests\", and the retry hit the tool's usage limit)",
+ "input_tokens": 27499,
+ "cost_usd": 0.12664,
+ "raw": [
+  {
+   "id": "srvtoolu_012tVdcyuCTuMpCPAP5DiRfj",
+   "caller": null,
+   "input": {
+    "code": "r=await web_fetch({\"url\":\"https://www.walmart.com/ip/Samsung-Galaxy-Tab-A11-Widescreen-Tablet-128GB-Android-16-Silver/18089905174\"})\nif isinstance(r,dict):print(r)\nelse:\n c=r[0]['content'];print(r[0]['title'],len(c));import re\n for k in ['$','stock','Out of','Add to cart','Robot','captcha']:\n  for m in re.finditer(re.escape(k),c)][:3] if False else list(re.finditer(re.escape(k),c))[:3]:print(k,'|',c[max(0,m.start()-80):m.start()+80].replace('\\n',' '))"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "SyntaxError: unmatched ']' (cell.py, line 13)",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_012tVdcyuCTuMpCPAP5DiRfj",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01TD7HFMLh3ZXycbBsbwXJ7o",
+   "caller": null,
+   "input": {
+    "code": "r=await web_fetch({\"url\":\"https://www.walmart.com/ip/Samsung-Galaxy-Tab-A11-Widescreen-Tablet-128GB-Android-16-Silver/18089905174\"})\nif isinstance(r,dict):print(r)\nelse:\n c=r[0]['content'];print(r[0]['title'],len(c));import re\n for k in ['$','stock','Out of','Add to cart','Robot','captcha']:\n  for m in list(re.finditer(re.escape(k),c))[:3]:print(k,'|',c[max(0,m.start()-80):m.start()+80].replace('\\n',' '))"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "id": "srvtoolu_019SSt7CfagfRATC8P9yDi6Y",
+   "caller": {
+    "tool_id": "srvtoolu_01TD7HFMLh3ZXycbBsbwXJ7o",
+    "type": "code_execution_20260120"
+   },
+   "input": {
+    "url": "https://www.walmart.com/ip/Samsung-Galaxy-Tab-A11-Widescreen-Tablet-128GB-Android-16-Silver/18089905174"
+   },
+   "name": "web_fetch",
+   "type": "server_tool_use"
+  },
+  {
+   "caller": {
+    "tool_id": "srvtoolu_01TD7HFMLh3ZXycbBsbwXJ7o",
+    "type": "code_execution_20260120"
+   },
+   "content": {
+    "error_code": "too_many_requests",
+    "type": "web_fetch_tool_result_error"
+   },
+   "tool_use_id": "srvtoolu_019SSt7CfagfRATC8P9yDi6Y",
+   "type": "web_fetch_tool_result"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_01TD7HFMLh3ZXycbBsbwXJ7o/cell.py\", line 11, in <module>\n    c=r[0]['content'];print(r[0]['title'],len(c));import re\n      ~~~~^^^^^^^^^^^\nTypeError: string indices must be integers, not 'str'\n",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01TD7HFMLh3ZXycbBsbwXJ7o",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01HXcbdEfcWsYiPJMfK6jAo4",
+   "caller": null,
+   "input": {
+    "code": "print(type(r), str(r)[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "<class 'str'> {\"type\": \"web_fetch_tool_result_error\", \"error_code\": \"too_many_requests\"}\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01HXcbdEfcWsYiPJMfK6jAo4",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQS8gQKEAgUGAI4AUIIdGhpbmtpbmcSDCAHQweCwUsPFc7tUBoMwktp/+/7s2HGfawPIjDMzK3K2YBf52DtUesaRe79EUQVsgU3IcKhmV2Ju+qeUCUm5tZO7Qw6ZJh/luNP3ukqjwTf+f98LiPYeJ6vwEbaZgnVQhn2oF09KNpPf9ZTJyr7VlL1Eb2h+z8GpY25m1582muBgt+qqYqdoq4XYPwdeur7agxvWDj/Gg1CYyv+9yQfD+tPNoYODgBIGHkocYgak5YNSrWmCgFAhtglGQAWNDwCiH7zGR8qk36/FlYKSOGlhDUtlkwj6VoPZromQS4N9TM49P0XykqChyBi/5ihdbvnA24uUr3Q0hXJZTy4Hxkw5dtKWcsuhbxuvTGF5k1+tptb8NFqVdOiG576mQHMVXph1ftRVW644QmChf6eCVRS8C3ZA+MjwgGl4/S9ZTPBHbil4+bU90QSNEQFArPPFYctH0GLfLfX5gCVvGF+ZSZJFwnXsB42SKOQ2vM267qWT4yKuDxt44qkP5DD/2DfV5WcHcTH4Zivx+jAx7ADZvNjmFtmN0wrw+gxlIzYaFA+0fh+sbiZzQOVbgWPForeuHcJl268sICTSmDsOGYFHeA3qKILMEOmBfK1Za66O9sbKyTQWpcO8A6P9aMgeyfrLQWTJuWKG+7YcnYn3WMRN+IJXViMflWIOdpDNQJKiAy2lhggjMcjd0sf2SqwQBB7e6A8TOp1rpGj8uuTLl0i/2JWnJXggJiTgADsG+BuIzTCIbRb2q/l77gVzRc0cB1rVkDXNduhWtyab+mFMoOyVI5Hn+26Mw/7j+WkVHPvEBFSWhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "srvtoolu_016cuke4nMcEtVR8KWh4YHHJ",
+   "caller": null,
+   "input": {
+    "code": "import json\nr=await web_fetch({\"url\":\"https://www.walmart.com/ip/Samsung-Galaxy-Tab-A11-Widescreen-Tablet-128GB-Android-16-Silver/18089905174\"})\nprint(str(r)[:300])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Server tool use limit exceeded during code execution.",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_016cuke4nMcEtVR8KWh4YHHJ",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "citations": null,
+   "text": "NAME: UNKNOWN | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: error (the fetch returned \"too_many_requests\", and the retry hit the tool's usage limit)",
+   "type": "text"
+  }
+ ]
+}

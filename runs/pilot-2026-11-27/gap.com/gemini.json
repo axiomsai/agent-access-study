@@ -1,0 +1,80 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.gap.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing\nProduct/Category Name: Jeans",
+ "finish": "STOP",
+ "cost_usd": 0.00012,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing\nProduct/Category Name: Jeans",
+       "thoughtSignature": "EqkBCqYBAVjVB3v01ASdxdHwOAa2wEqq1JiPEBNEEVoH1tcJP6MhpMHdeK1SrfErOBEEz2zlM8N7ozw5vbcBQMwyzn+0C1Fc+RM327TSw78X7UJSsEbX+pRGWs8yudH52ByhykrHmgjV0kE+78vwD8jTFCQ1yNsHCV46aS9/op2JrzpzNFe5jLRNaXU0PSXFcbw252YGn/yB4KzGH7Brd2ciSORjaaZkU+fvyA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.gap.com/",
+        "title": "Gap Individual style for Women's, Men's, Baby & Kids' Clothing"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "startIndex": 70,
+        "endIndex": 98,
+        "text": "Product/Category Name: Jeans"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.gap.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 61,
+   "candidatesTokenCount": 50,
+   "totalTokenCount": 1089,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 61
+    }
+   ],
+   "toolUsePromptTokenCount": 978,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 978
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "EJEJa97RMouyqtsP1uM4"
+ }
+}

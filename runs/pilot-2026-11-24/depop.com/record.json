@@ -1,0 +1,47 @@
+{
+ "domain": "depop.com",
+ "url": "https://www.depop.com/",
+ "started": "2026-11-24T12:04:21-06:00",
+ "robots": {
+  "status": 403,
+  "error": null,
+  "rules": {}
+ },
+ "control": {
+  "status": 403,
+  "final_url": "https://www.depop.com/",
+  "bytes": 100000,
+  "error": null,
+  "title": "Just a moment - Depop",
+  "markers": [
+   "just a moment"
+  ],
+  "ok": false
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "326 chars, copy dated 2025-09-21 (429 days old)",
+   "answer": "I opened the page, but my web tool didn't return a title for it (the title field came back as null), so I can't give you one.\n\nI also couldn't find a product or category name. The text that came back was only the homepage tagline and a cookie notice: \"Build an empire from your bedroom! Find somethin",
+   "cost_usd": 0.06728
+  },
+  "gemini": {
+   "verdict": "blocked",
+   "why": "URL_RETRIEVAL_STATUS_ERROR",
+   "answer": "Blocked",
+   "cost_usd": 3e-05
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "answer": "Title: Depop - buy, sell, discover unique fashion  \nProduct/category: Womenswear",
+   "cost_usd": 0.01171
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Depop - buy, sell, discover unique fashion — ’80s[1]",
+   "cost_usd": 0.00507
+  }
+ }
+}

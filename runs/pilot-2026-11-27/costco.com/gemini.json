@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.costco.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Welcome to Costco Wholesale\n\n**Product/Category:** Appliances",
+ "finish": "STOP",
+ "cost_usd": 0.00054,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Welcome to Costco Wholesale\n\n**Product/Category:** Appliances",
+       "thoughtSignature": "EqkBCqYBAVjVB3u442BN07caHEEeZs+FxMtIEnFyoXjsxAukM2ZnSRu9XiLjD3rbBHcnguENZVANiQ50pDFL3Dr0CD0kILkMR4LIvrCwi2x2ELfHjnUK0IaZKPHQ41d946y3p5tncv/MfCDChaQsDeyxRG7o4rPDTOOkzEi2B3qkmNdoWTHXAl8trpj57b65RStYC/eY8Hp74X5RfemRYSHkxeNR2FX+FNJiuw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.costco.com/",
+        "title": "Welcome to Costco Wholesale"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 43,
+        "text": "**Page Title:** Welcome to Costco Wholesale"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 45,
+        "endIndex": 77,
+        "text": "**Product/Category:** Appliances"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.costco.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 45,
+   "totalTokenCount": 5275,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 5168,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 5168
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "_ZAJa4nYE-j1z7IPvLy_0Qs"
+ }
+}

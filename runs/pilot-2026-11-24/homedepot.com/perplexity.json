@@ -1,0 +1,154 @@
+{
+ "model": "sonar",
+ "citations": [
+  "https://www.homedepot.com/",
+  "https://www.homedepot.com/content/",
+  "https://www.homedepot.com/b/Tools/N-5yc1vZc1xy",
+  "https://www.homedepot.com/services/",
+  "https://www.homedepot.com/cart",
+  "https://www.homedepot.com/c/Savings_Center",
+  "https://www.homedepot.com/c/brands",
+  "https://www.homedepot.com/c/get-it-fast",
+  "https://www.homedepot.com/c/About_Our_Stores",
+  "https://www.homedepot.com/b/Home-Decor/N-5yc1vZas6p"
+ ],
+ "cited_store": true,
+ "answer": "The Home Depot — Tools",
+ "cost_usd": 0.00506,
+ "raw": {
+  "choices": [
+   {
+    "delta": {
+     "content": "",
+     "role": "assistant"
+    },
+    "finish_reason": "stop",
+    "index": 0,
+    "message": {
+     "content": "The Home Depot — Tools",
+     "role": "assistant"
+    }
+   }
+  ],
+  "citations": [
+   "https://www.homedepot.com/",
+   "https://www.homedepot.com/content/",
+   "https://www.homedepot.com/b/Tools/N-5yc1vZc1xy",
+   "https://www.homedepot.com/services/",
+   "https://www.homedepot.com/cart",
+   "https://www.homedepot.com/c/Savings_Center",
+   "https://www.homedepot.com/c/brands",
+   "https://www.homedepot.com/c/get-it-fast",
+   "https://www.homedepot.com/c/About_Our_Stores",
+   "https://www.homedepot.com/b/Home-Decor/N-5yc1vZas6p"
+  ],
+  "created": 1795543426,
+  "id": "resp_4392e361-cf5b-4042-be95-6a4a82bd6220",
+  "model": "sonar",
+  "object": "chat.completion",
+  "search_results": [
+   {
+    "date": "2026-11-23",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "The Home Depot\n##### We're having trouble loading your recently viewed items.\n...\n### Today's Big Savings All in One Place",
+    "source": "web",
+    "title": "The Home Depot",
+    "url": "https://www.homedepot.com/"
+   },
+   {
+    "date": "2026-11-19",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "The Home Depot\n##### We're having trouble loading your recently viewed items.\n...\n### Today's Big Savings All in One Place\nToday Only!\nFast Free Delivery",
+    "source": "web",
+    "title": "The Home Depot",
+    "url": "https://www.homedepot.com/content/"
+   },
+   {
+    "date": "2023-11-20",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Tools - The Home Depot\nTools\n# Tools\n## Black Friday Trusted Tool Savings\n...\n## Tools by Category\n##### Savings\n...\n## Power Tools\n##### Power Tool Combo Kits",
+    "source": "web",
+    "title": "Tools",
+    "url": "https://www.homedepot.com/b/Tools/N-5yc1vZc1xy"
+   },
+   {
+    "date": "2026-11-20",
+    "last_updated": "2026-10-27",
+    "place_metadata": null,
+    "snippet": "Home Services: Install, Repair & Remodel - The Home Depot\n# Home Services\nWe Have a Pro for That\nOr call us\n(844) 476-2140\n## Repairs? Remodels? Installs? We Have a Pro for That\n...\n### Can't find what you're looking for?\nOr Call Us (844) 476-2140\nVisit our **Customer Service Center** orText 38698\n....",
+    "source": "web",
+    "title": "Home Services: Install, Repair & Remodel",
+    "url": "https://www.homedepot.com/services/"
+   },
+   {
+    "date": "2023-11-20",
+    "last_updated": "2025-03-04",
+    "place_metadata": null,
+    "snippet": "Specials & Offers\nAppliances\n...\nBlinds & Window Treatments\nBuilding Materials",
+    "source": "web",
+    "title": "CART",
+    "url": "https://www.homedepot.com/cart"
+   },
+   {
+    "date": "2026-08-04",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Savings Center - The Home Depot\nSavings Center\n# SAVINGS CENTER\n## Top Savings for You\nAllPower ToolsChristmas DecorationsGarden CenterOutdoor Power EquipmentRugsHand ToolsRefrigeratorsLiving Room FurnitureBathroom VanitiesPower Tool Batteries & Chargers\n...\n## Loading Recommendations\n### More Savin...",
+    "source": "web",
+    "title": "Savings Center",
+    "url": "https://www.homedepot.com/c/Savings_Center"
+   },
+   {
+    "date": "2023-11-20",
+    "last_updated": "2026-11-13",
+    "place_metadata": null,
+    "snippet": "The Home Depot Brands\nThe Home Depot Brands\n# The Home Depot Brands\n## Shop Our Brands\n...\n## Shop by Brand\n...\n### U-Z\nFor screen reader problems with this website, please call 1-800-430-3376 or text 38698 (standard carrier rates apply to texts).",
+    "source": "web",
+    "title": "The Home Depot Brands",
+    "url": "https://www.homedepot.com/c/brands"
+   },
+   {
+    "date": "2023-11-20",
+    "last_updated": "2026-11-19",
+    "place_metadata": null,
+    "snippet": "Get it Fast – The Home Depot Pro\nPro Services & Contractor Supply\nGet it Fast\n# Get it Fast\n## It's Time for Delivery at the Speed You Need\nOrder Before 4 p.m. to Get it Today\n...\n## GET IT DELIVERED ON YOUR SCHEDULE\n### Get it Fast to Get More Done\nVisit our **Customer Service Center** orText 38698...",
+    "source": "web",
+    "title": "Get it Fast",
+    "url": "https://www.homedepot.com/c/get-it-fast"
+   },
+   {
+    "date": "2023-11-20",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Shop The Home Depot\nShop The Home Depot\n# Shop The Home Depot\n- Tool and Equipment Rental\n- Large and Heavy Equipment Rental\n...\n## We're Here to Help\n## Loading Recommendations\n**For Store Related Issues and Questions:** Please call us at 1-800-HomeDepot to speak directly with a Customer Care Store...",
+    "source": "web",
+    "title": "Shop The Home Depot",
+    "url": "https://www.homedepot.com/c/About_Our_Stores"
+   },
+   {
+    "date": "2023-11-20",
+    "last_updated": "2026-11-24",
+    "place_metadata": null,
+    "snippet": "Home Decor - The Home Depot\nHome Decor\n# Home Decor\n## Home Decor by Category\n##### Furniture\n##### Home Accents\n##### Wall Decor\n##### Area Rugs\n...\n## Loading Recommendations\n### All About Home Decor\nWhen paired with your entryway furniture, decorative wall mirrors can open the space.\n...\nCheck th...",
+    "source": "web",
+    "title": "Home Decor",
+    "url": "https://www.homedepot.com/b/Home-Decor/N-5yc1vZas6p"
+   }
+  ],
+  "usage": {
+   "completion_tokens": 5,
+   "cost": {
+    "input_tokens_cost": 0.00071,
+    "output_tokens_cost": 2e-05,
+    "request_cost": 0.0025,
+    "total_cost": 0.00323
+   },
+   "prompt_tokens": 59,
+   "search_context_size": "low",
+   "total_tokens": 64
+  }
+ }
+}

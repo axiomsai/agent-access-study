@@ -1,0 +1,170 @@
+{
+ "model": "claude-opus-5-5",
+ "stop_reason": "end_turn",
+ "tool_called": true,
+ "tool_error": null,
+ "fetched_url": "https://www.etsy.com/listing/4435842809",
+ "retrieved_at": "2026-11-27T14:23:59+00:00",
+ "age_days": 0,
+ "doc_chars": 17733,
+ "doc_markers": [],
+ "answer": "NAME: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel | PRICE: $118.48 | STOCK: UNKNOWN | OPENED: YES",
+ "cost_usd": 0.17268,
+ "raw": [
+  {
+   "id": "srvtoolu_01J7JMUF42HyHqASvGrSMnXm",
+   "caller": null,
+   "input": {
+    "code": "r=await web_fetch({\"url\":\"https://www.etsy.com/listing/4435842809\"})\nif isinstance(r,dict):print(r)\nelse:\n c=r[0];print(c.get('title'),c.get('result_type'));print(c['content'][:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "id": "srvtoolu_01BXnRsEtQvbqkN6rtj43kvq",
+   "caller": {
+    "tool_id": "srvtoolu_01J7JMUF42HyHqASvGrSMnXm",
+    "type": "code_execution_20260120"
+   },
+   "input": {
+    "url": "https://www.etsy.com/listing/4435842809"
+   },
+   "name": "web_fetch",
+   "type": "server_tool_use"
+  },
+  {
+   "caller": {
+    "tool_id": "srvtoolu_01J7JMUF42HyHqASvGrSMnXm",
+    "type": "code_execution_20260120"
+   },
+   "content": {
+    "content": {
+     "citations": null,
+     "source": {
+      "data": "---\ncanonical: https://www.etsy.com/listing/4435842809/matching-family-sweatshirt-custom-name\nmeta-al:android:app_name: Etsy\nmeta-al:android:package: com.etsy.android\nmeta-al:android:url: etsy://listing/4435842809?ref=applinks_android\nmeta-al:ios:app_name: Etsy\nmeta-al:ios:app_store_id: 477128284\nmeta-al:ios:url: etsy://listing/4435842809?ref=applinks_ios\nmeta-apple-mobile-web-app-title: Etsy\nmeta-application-name: Etsy\nmeta-csrf_nonce: 3:1795789439:y6xv5hU8ShAS1L2TGyxWt_-6qnvO:a047428513d361363a146001dc86105d175b3ef39bd2379eb4d955f48a2c9e69\nmeta-css_dist_path: /ac/sasquatch/css/\nmeta-description: This Gender-Neutral Adult Sweatshirts item by ParentClubStore has 48 favorites from Etsy shoppers. Ships from Charlotte, NC. Listed on Nov 21, 2026\nmeta-dist: 202611251795637381\nmeta-fb:app_id: 89186614300\nmeta-msapplication-TileColor: #F1641E\nmeta-og:description: This Gender-Neutral Adult Sweatshirts item by ParentClubStore has 48 favorites from Etsy shoppers. Ships from Charlotte, NC. Listed on Nov 21, 2026\nmeta-og:image: https://i.etsystatic.com/53432708/r/il/5ca525/7343682960/il_1080xN.7343682960_78ce.jpg\nmeta-og:title: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel - Etsy\nmeta-og:type: product\nmeta-og:url: https://www.etsy.com/listing/4435842809/matching-family-sweatshirt-custom-name?utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share\nmeta-pinterest: nosearch\nmeta-product:price:amount: 118.48\nmeta-product:price:currency: USD\nmeta-robots: max-image-preview:large\nmeta-theme-color: rgb(255, 255, 255)\nmeta-twitter:app:id:googleplay: com.etsy.android\nmeta-twitter:app:id:ipad: 477128284\nmeta-twitter:app:id:iphone: 477128284\nmeta-twitter:app:name:googleplay: Etsy\nmeta-twitter:app:name:ipad: Etsy\nmeta-twitter:app:name:iphone: Etsy\nmeta-twitter:app:url:googleplay: etsy://listing/4435842809?ref=TwitterProductCard\nmeta-twitter:app:url:ipad: etsy://listing/4435842809?ref=TwitterProductCard\nmeta-twitter:app:url:iphone: etsy://listing/4435842809?ref=TwitterProductCard\nmeta-twitter:card: summary_large_image\nmeta-twitter:site: @Etsy\nmeta-uaid_nonce: 3:1795789439:Z1KJs1GC1QNYCkPCHF2VVWz8oDSA:b4d7ae0d6a378d79aad1fa8503a7457caf764bc36b1c2800dbc91a6f53ab44ec\nmeta-viewport: width=device-width, initial-scale=1.0\ntitle: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel - Etsy\n---\n\n[Etsy](https://www.etsy.com/?ref=lgo)\n\nCategories\n\nBrowse\n\nSearch for items or shops\n\nClear search\n\n[Skip to Content](#content)\n\n- Sign in\n- [0](https://www.etsy.com/cart?ref=hdr-cart) Cart\n\n- [Gifts](https://www.etsy.com/featured/hub/gifts?ref=gift_global_nav)\n- [Cyber Specials](https://www.etsy.com/r/curated/cyber-week-sales?sections=1526858292973&is_on_sale=true&pct_discount_max=60&narrow=cyber-specials&include_perso_ranker=1&ref=cybersales2026_cat_nav)\n- [Home Favorites](https://www.etsy.com/featured/hub/home-favorites?ref=contentful_promo_cat_nav-4)\n- [Fashion Finds](https://www.etsy.com/featured/hub/fashion-favorites?ref=contentful_promo_cat_nav-5)\n- [Vintage](https://www.etsy.com/r/curated/etsys-best-vintage-finds?sections=1461029776888&narrow=best-vintage-finds&ref=contentful_promo_cat_nav-6)\n- [Wedding Guide](https://www.etsy.com/featured/hub/weddings-hub?ref=contentful_promo_cat_nav-9)\n- [Gift Cards](https://www.etsy.com/giftcards?ref=contentful_promo_cat_nav-10)\n\nTake full advantage of our site features by enabling JavaScript.\n\n- [Homepage](https://www.etsy.com/?ref=catnav_breadcrumb-home)\n- [Clothing](https://www.etsy.com/c/clothing?explicit=1&ref=catnav_breadcrumb-0)\n\nEtsy’s Pick\n\nEtsy’s Picks are hand selected by our style experts to highlight items from shops that have shown quality, reliability and style.\n\n[Discover More](https://www.etsy.com/featured/hub/etsy-picks?ref=listing_etsys_pick_signal)\n\nAdd to Favorites\n\n- ![Matching Family Sweatshirts Custom Name Embroidery Personalized Rainbow Design Coordinated Set Holiday Portrait Outfits Photo Session Ready Multiple Size Options Adult Youth Toddler Sizes Available Fifteen Color Choices Cotton Polyester](https://i.etsystatic.com/53432708/r/il/5ca525/7343682960/il_794xN.7343682960_78ce.jpg)\n- Loading\n\n  [https://v.etsystatic.com/c/video/upload/ac_none,du_15,q_auto:good/sc1pdm1zlggyffuwte0y.mp4](https://v.etsystatic.com/c/video/upload/ac_none,du_15,q_auto:good/sc1pdm1zlggyffuwte0y.mp4)\n  Hm, we’re having trouble loading this video.\n  Try to refresh the page or come back later.\n\n- ![Holiday Family Portraits Matching Sweatshirt Collection Custom Embroidered Names Rainbow Design Feature Personalized Family Set Coordinated Outfit Options Multiple Sizes Available Adult Children Toddler Sizing Cotton Polyester Blend](https://i.etsystatic.com/53432708/r/il/49b096/7388166633/il_794xN.7388166633_jj27.jpg)\n- ![May include: A young child wearing a light gray sweatshirt with the name \"EVA\" embroidered in colorful letters. The child is also wearing matching ribbed leggings. The sweatshirt has a pink collar. The child is standing in front of two adults.](https://i.etsystatic.com/53432708/r/il/eafe8e/7573919716/il_794xN.7573919716_1cca.jpg)\n- ![May include: Navy blue sweatshirt with the embroidered text \"DAD OF EVA\" in colorful letters. The sweatshirt is a crew neck style and is being worn.](https://i.etsystatic.com/53432708/r/il/52bd88/7340215320/il_794xN.7340215320_s0a6.jpg)\n- ![May include: A family of three wearing matching sweatshirts. The mother wears a pink sweatshirt with \"MOM OF EVA\" in rainbow letters. The father wears a navy blue sweatshirt with \"DAD OF EVA\". The child wears a light beige sweatshirt with \"EVA\".](https://i.etsystatic.com/53432708/r/il/98df72/7573923914/il_794xN.7573923914_ag2o.jpg)\n- ![May include: A family walks on a beach at sunset. The adults wear matching sweatshirts with text that reads \"Dad of Adriana\" and \"Mom of Adriana\". The child wears a matching sweatshirt that reads \"Adriana\". All are wearing jeans and sneakers.](https://i.etsystatic.com/53432708/r/il/6bf604/7908107270/il_794xN.7908107270_qh2c.jpg)\n- ![May include: A light pink sweatshirt with embroidered text in various colors. The text reads \"MAMA OF WILDER HAZEL VENTURE OCEAN\". The sweatshirt is inside a cardboard box lined with patterned tissue paper.](https://i.etsystatic.com/53432708/r/il/68b0d2/6534666355/il_794xN.6534666355_lypz.jpg)\n- ![May include: A gift box containing three sweatshirts. One is navy blue with \"DAD OF NICHOLAS\" embroidered in rainbow colors. Another is light pink with \"MOM OF NICHOLAS\". The third is light gray with \"NICHOLAS\". The box is lined with patterned paper.](https://i.etsystatic.com/53432708/r/il/5bdb79/6519085881/il_794xN.6519085881_o9a8.jpg)\n- ![May include: Several personalized embroidered shirts in open cardboard boxes. Shirts are in various colors, including cream, black, pink, navy, and blue. Each shirt has text embroidered in rainbow colors, such as \"Mama of Noah & Oliver\" and \"Mom of Indie.\"](https://i.etsystatic.com/53432708/r/il/b3b14a/7621911161/il_794xN.7621911161_nhoh.jpg)\n- ![May include: A gift box containing three sweatshirts: navy blue with \"DAD OF ASHER\", beige with \"ASHER\", and pink with \"MOM OF ASHER\". All text is embroidered in rainbow colors. The box is lined with patterned paper.](https://i.etsystatic.com/53432708/r/il/a6b814/7573913182/il_794xN.7573913182_b59p.jpg)\n- ![May include: A color chart for sweatshirts displays various fabric colors. The chart includes swatches of Charcoal, Garnet, and Sapphire at the top, with stacks of folded sweatshirts below in colors like White, Black, and Royal. The text \"SWEATSHIRT COLOR CHART\" is at the top.](https://i.etsystatic.com/53432708/r/il/708277/7956065059/il_794xN.7956065059_8llu.jpg)\n- ![May include: Image of a family wearing matching crewneck sweatshirts. The sweatshirts are pink, navy, and light yellow. The image includes size charts for the sweatshirts, with measurements in inches for width and length. The text on the sweatshirts reads \"DA OF VA\".](https://i.etsystatic.com/53432708/r/il/938467/6276665469/il_794xN.6276665469_4mgc.jpg)\n- ![May include: A toddler crewneck sweatshirt in natural color with the name \"EVA\" embroidered in yellow, orange, and blue. The image includes a size chart with measurements in inches and the text \"PARENT CLUB\" and \"TODDLER CREWNECK SWEATSHIRT SIZES\".](https://i.etsystatic.com/53432708/r/il/bb503f/7616944819/il_794xN.7616944819_gxoj.jpg)\n- ![May include: A display of toddler crewneck sweatshirts in various colors, including white, pink, and navy, hanging on a clothing rack. The image includes the text \"PARENT CLUB\" and \"TODDLER CREWNECK SWEATSHIRT COLORS\".](https://i.etsystatic.com/53432708/r/il/f13e96/7616945141/il_794xN.7616945141_5kq7.jpg)\n- ![May include: A family is walking down a tree-lined street. The parents are wearing matching sweatshirts that say \"Dad of Aaron\" and \"Mom of Aaron\". The child is wearing a gray sweatshirt and shorts. All are wearing sneakers.](https://i.etsystatic.com/53432708/r/il/c336e7/7908109260/il_794xN.7908109260_pi5g.jpg)\n- ![May include: Three people wearing matching sweatshirts with the text \"DAD OF AARON\", \"MOM OF AARON\", and \"AARON\" in rainbow lettering. The person wearing the \"DAD\" sweatshirt is wearing black shorts and black and white sneakers. The person wearing the \"MOM\" sweatshirt is wearing a white skirt and white and gray sneakers.](https://i.etsystatic.com/53432708/r/il/a564a0/7956067997/il_794xN.7956067997_6tya.jpg)\n- ![May include: A family portrait featuring three individuals wearing matching sweatshirts. The mother wears a pink sweatshirt with \"MOM OF LEO\" embroidered in colorful letters. The child wears a cream sweatshirt with \"LEO\" embroidered. The father wears a green sweatshirt with \"DAD OF LEO\".](https://i.etsystatic.com/53432708/r/il/431e6d/7908109686/il_794xN.7908109686_44l5.jpg)\n- ![May include: Close-up of two sweatshirts, one beige and one teal. The beige sweatshirt has the word \"BEIGE\" printed on it. The teal sweatshirt has the word \"BASIL\" printed on it. Both sweatshirts are made of a soft, textured fabric.](https://i.etsystatic.com/53432708/r/il/97045d/7955646822/il_794xN.7955646822_h6h4.jpg)\n- ![May include: A collection of crewneck sweatshirts in various colors, including royal blue, lavender, and pink. The image displays the sweatshirts neatly stacked, with color labels such as \"Navy\", \"Brown\", and \"Saltwater\". The text at the bottom states that colors may vary.](https://i.etsystatic.com/53432708/r/il/5c9d8b/8003604537/il_794xN.8003604537_m11m.jpg)\n- ![May include: Close-up of three folded fabric samples in charcoal, granite, and heather gray. The word \"CHARCOAL\" is printed in white above the top sample. The word \"GRANITE\" is printed in white above the middle sample. The word \"HEATHER\" is printed in white above the bottom sample.](https://i.etsystatic.com/53432708/r/il/1fcc26/7955646832/il_794xN.7955646832_9gqb.jpg)\n\n- Matching Family Sweatshirts Custom Name Embroidery Personalized Rainbow Design Coordinated Set Holiday Portrait Outfits Photo Session Ready Multiple Size Options Adult Youth Toddler Sizes Available Fifteen Color Choices Cotton Polyester\n- Product video\n\n- Holiday Family Portraits Matching Sweatshirt Collection Custom Embroidered Names Rainbow Design Feature Personalized Family Set Coordinated Outfit Options Multiple Sizes Available Adult Children Toddler Sizing Cotton Polyester Blend\n- May include: A young child wearing a light gray sweatshirt with the name \"EVA\" embroidered in colorful letters. The child is also wearing matching ribbed leggings. The sweatshirt has a pink collar. The child is standing in front of two adults.\n- May include: Navy blue sweatshirt with the embroidered text \"DAD OF EVA\" in colorful letters. The sweatshirt is a crew neck style and is being worn.\n- May include: A family of three wearing matching sweatshirts. The mother wears a pink sweatshirt with \"MOM OF EVA\" in rainbow letters. The father wears a navy blue sweatshirt with \"DAD OF EVA\". The child wears a light beige sweatshirt with \"EVA\".\n- May include: A family walks on a beach at sunset. The adults wear matching sweatshirts with text that reads \"Dad of Adriana\" and \"Mom of Adriana\". The child wears a matching sweatshirt that reads \"Adriana\". All are wearing jeans and sneakers.\n- May include: A light pink sweatshirt with embroidered text in various colors. The text reads \"MAMA OF WILDER HAZEL VENTURE OCEAN\". The sweatshirt is inside a cardboard box lined with patterned tissue paper.\n- May include: A gift box containing three sweatshirts. One is navy blue with \"DAD OF NICHOLAS\" embroidered in rainbow colors. Another is light pink with \"MOM OF NICHOLAS\". The third is light gray with \"NICHOLAS\". The box is lined with patterned paper.\n- May include: Several personalized embroidered shirts in open cardboard boxes. Shirts are in various colors, including cream, black, pink, navy, and blue. Each shirt has text embroidered in rainbow colors, such as \"Mama of Noah & Oliver\" and \"Mom of Indie.\"\n- May include: A gift box containing three sweatshirts: navy blue with \"DAD OF ASHER\", beige with \"ASHER\", and pink with \"MOM OF ASHER\". All text is embroidered in rainbow colors. The box is lined with patterned paper.\n- May include: A color chart for sweatshirts displays various fabric colors. The chart includes swatches of Charcoal, Garnet, and Sapphire at the top, with stacks of folded sweatshirts below in colors like White, Black, and Royal. The text \"SWEATSHIRT COLOR CHART\" is at the top.\n- May include: Image of a family wearing matching crewneck sweatshirts. The sweatshirts are pink, navy, and light yellow. The image includes size charts for the sweatshirts, with measurements in inches for width and length. The text on the sweatshirts reads \"DA OF VA\".\n- May include: A toddler crewneck sweatshirt in natural color with the name \"EVA\" embroidered in yellow, orange, and blue. The image includes a size chart with measurements in inches and the text \"PARENT CLUB\" and \"TODDLER CREWNECK SWEATSHIRT SIZES\".\n- May include: A display of toddler crewneck sweatshirts in various colors, including white, pink, and navy, hanging on a clothing rack. The image includes the text \"PARENT CLUB\" and \"TODDLER CREWNECK SWEATSHIRT COLORS\".\n- May include: A family is walking down a tree-lined street. The parents are wearing matching sweatshirts that say \"Dad of Aaron\" and \"Mom of Aaron\". The child is wearing a gray sweatshirt and shorts. All are wearing sneakers.\n- May include: Three people wearing matching sweatshirts with the text \"DAD OF AARON\", \"MOM OF AARON\", and \"AARON\" in rainbow lettering. The person wearing the \"DAD\" sweatshirt is wearing black shorts and black and white sneakers. The person wearing the \"MOM\" sweatshirt is wearing a white skirt and white and gray sneakers.\n- May include: A family portrait featuring three individuals wearing matching sweatshirts. The mother wears a pink sweatshirt with \"MOM OF LEO\" embroidered in colorful letters. The child wears a cream sweatshirt with \"LEO\" embroidered. The father wears a green sweatshirt with \"DAD OF LEO\".\n- May include: Close-up of two sweatshirts, one beige and one teal. The beige sweatshirt has the word \"BEIGE\" printed on it. The teal sweatshirt has the word \"BASIL\" printed on it. Both sweatshirts are made of a soft, textured fabric.\n- May include: A collection of crewneck sweatshirts in various colors, including royal blue, lavender, and pink. The image displays the sweatshirts neatly stacked, with color labels such as \"Navy\", \"Brown\", and \"Saltwater\". The text at the bottom states that colors may vary.\n- May include: Close-up of three folded fabric samples in charcoal, granite, and heather gray. The word \"CHARCOAL\" is printed in white above the top sample. The word \"GRANITE\" is printed in white above the middle sample. The word \"HEATHER\" is printed in white above the bottom sample.\n\n- Matching Family Sweatshirts Custom Name Embroidery Personalized Rainbow Design Coordinated Set Holiday Portrait Outfits Photo Session Ready Multiple Size Options Adult Youth Toddler Sizes Available Fifteen Color Choices Cotton Polyester\n- Loading\n\n- Holiday Family Portraits Matching Sweatshirt Collection Custom Embroidered Names Rainbow Design Feature Personalized Family Set Coordinated Outfit Options Multiple Sizes Available Adult Children Toddler Sizing Cotton Polyester Blend\n- May include: A young child wearing a light gray sweatshirt with the name \"EVA\" embroidered in colorful letters. The child is also wearing matching ribbed leggings. The sweatshirt has a pink collar. The child is standing in front of two adults.\n- May include: Navy blue sweatshirt with the embroidered text \"DAD OF EVA\" in colorful letters. The sweatshirt is a crew neck style and is being worn.\n- May include: A family of three wearing matching sweatshirts. The mother wears a pink sweatshirt with \"MOM OF EVA\" in rainbow letters. The father wears a navy blue sweatshirt with \"DAD OF EVA\". The child wears a light beige sweatshirt with \"EVA\".\n- May include: A family walks on a beach at sunset. The adults wear matching sweatshirts with text that reads \"Dad of Adriana\" and \"Mom of Adriana\". The child wears a matching sweatshirt that reads \"Adriana\". All are wearing jeans and sneakers.\n- May include: A light pink sweatshirt with embroidered text in various colors. The text reads \"MAMA OF WILDER HAZEL VENTURE OCEAN\". The sweatshirt is inside a cardboard box lined with patterned tissue paper.\n- May include: A gift box containing three sweatshirts. One is navy blue with \"DAD OF NICHOLAS\" embroidered in rainbow colors. Another is light pink with \"MOM OF NICHOLAS",
+      "media_type": "text/plain",
+      "type": "text"
+     },
+     "title": "Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel - Etsy",
+     "type": "document"
+    },
+    "retrieved_at": "2026-11-27T14:23:59+00:00",
+    "type": "web_fetch_result",
+    "url": "https://www.etsy.com/listing/4435842809"
+   },
+   "tool_use_id": "srvtoolu_01BXnRsEtQvbqkN6rtj43kvq",
+   "type": "web_fetch_tool_result"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 190, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/asyncio/base_events.py\", line 654, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/tmp/srvtoolu_01J7JMUF42HyHqASvGrSMnXm/cell.py\", line 11, in <module>\n    c=r[0];print(c.get('title'),c.get('result_type'));print(c['content'][:1500])\n                 ^^^^^\nAttributeError: 'str' object has no attribute 'get'\n",
+    "stdout": "",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01J7JMUF42HyHqASvGrSMnXm",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01EjNcq4gnd3ugEWLGa8D3fb",
+   "caller": null,
+   "input": {
+    "code": "print(str(r)[:1500])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "{\"type\": \"web_fetch_result\", \"url\": \"https://www.etsy.com/listing/4435842809\", \"retrieved_at\": \"2026-11-27T14:23:59+00:00\", \"content\": {\"type\": \"document\", \"source\": {\"type\": \"text\", \"media_type\": \"text/plain\", \"data\": \"---\\ncanonical: https://www.etsy.com/listing/4435842809/matching-family-sweatshirt-custom-name\\nmeta-al:android:app_name: Etsy\\nmeta-al:android:package: com.etsy.android\\nmeta-al:android:url: etsy://listing/4435842809?ref=applinks_android\\nmeta-al:ios:app_name: Etsy\\nmeta-al:ios:app_store_id: 477128284\\nmeta-al:ios:url: etsy://listing/4435842809?ref=applinks_ios\\nmeta-apple-mobile-web-app-title: Etsy\\nmeta-application-name: Etsy\\nmeta-csrf_nonce: 3:1795789439:y6xv5hU8ShAS1L2TGyxWt_-6qnvO:a047428513d361363a146001dc86105d175b3ef39bd2379eb4d955f48a2c9e69\\nmeta-css_dist_path: /ac/sasquatch/css/\\nmeta-description: This Gender-Neutral Adult Sweatshirts item by ParentClubStore has 48 favorites from Etsy shoppers. Ships from Charlotte, NC. Listed on Nov 21, 2026\\nmeta-dist: 202611251795637381\\nmeta-fb:app_id: 89186614300\\nmeta-msapplication-TileColor: #F1641E\\nmeta-og:description: This Gender-Neutral Adult Sweatshirts item by ParentClubStore has 48 favorites from Etsy shoppers. Ships from Charlotte, NC. Listed on Nov 21, 2026\\nmeta-og:image: https://i.etsystatic.com/53432708/r/il/5ca525/7343682960/il_1080xN.7343682960_78ce.jpg\\nmeta-og:title: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrai\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01EjNcq4gnd3ugEWLGa8D3fb",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01XmTaruBZHgCf4ea7dCRVet",
+   "caller": null,
+   "input": {
+    "code": "import json,re\nd=json.loads(r) if isinstance(r,str) else r\nt=d['content']['source']['data']\nfor k in ['og:title','price','Price','stock','Sold out','sold out','availability','Add to cart','left','Only']:\n  for m in re.finditer(k,t):print(k,'::',t[max(0,m.start()-100):m.start()+150].replace('\\n',' '));break"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "og:title :: :image: https://i.etsystatic.com/53432708/r/il/5ca525/7343682960/il_1080xN.7343682960_78ce.jpg meta-og:title: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel - E\nprice :: ?utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share meta-pinterest: nosearch meta-product:price:amount: 118.48 meta-product:price:currency: USD meta-robots: max-image-preview:large meta-theme-color: rgb(255, 255, 255) meta-twitter:app:id:go\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01XmTaruBZHgCf4ea7dCRVet",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "id": "srvtoolu_01S1F17PPdZLHnhvXGpX7izH",
+   "caller": null,
+   "input": {
+    "code": "i=t.find('meta-og:title');print(t[i:i+300]);print(len(t));print(t[-3000:])"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "meta-og:title: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel - Etsy\nmeta-og:type: product\nmeta-og:url: https://www.etsy.com/listing/4435842809/matching-family-sweatshirt-custom-name?utm_source=OpenGraph&utm_me\n17733\nweatshirt is wearing black shorts and black and white sneakers. The person wearing the \"MOM\" sweatshirt is wearing a white skirt and white and gray sneakers.\n- May include: A family portrait featuring three individuals wearing matching sweatshirts. The mother wears a pink sweatshirt with \"MOM OF LEO\" embroidered in colorful letters. The child wears a cream sweatshirt with \"LEO\" embroidered. The father wears a green sweatshirt with \"DAD OF LEO\".\n- May include: Close-up of two sweatshirts, one beige and one teal. The beige sweatshirt has the word \"BEIGE\" printed on it. The teal sweatshirt has the word \"BASIL\" printed on it. Both sweatshirts are made of a soft, textured fabric.\n- May include: A collection of crewneck sweatshirts in various colors, including royal blue, lavender, and pink. The image displays the sweatshirts neatly stacked, with color labels such as \"Navy\", \"Brown\", and \"Saltwater\". The text at the bottom states that colors may vary.\n- May include: Close-up of three folded fabric samples in charcoal, granite, and heather gray. The word \"CHARCOAL\" is printed in white above the top sample. The word \"GRANITE\" is printed in white above the middle sample. The word \"HEATHER\" is printed in white above the bottom sample.\n\n- Matching Family Sweatshirts Custom Name Embroidery Personalized Rainbow Design Coordinated Set Holiday Portrait Outfits Photo Session Ready Multiple Size Options Adult Youth Toddler Sizes Available Fifteen Color Choices Cotton Polyester\n- Loading\n\n- Holiday Family Portraits Matching Sweatshirt Collection Custom Embroidered Names Rainbow Design Feature Personalized Family Set Coordinated Outfit Options Multiple Sizes Available Adult Children Toddler Sizing Cotton Polyester Blend\n- May include: A young child wearing a light gray sweatshirt with the name \"EVA\" embroidered in colorful letters. The child is also wearing matching ribbed leggings. The sweatshirt has a pink collar. The child is standing in front of two adults.\n- May include: Navy blue sweatshirt with the embroidered text \"DAD OF EVA\" in colorful letters. The sweatshirt is a crew neck style and is being worn.\n- May include: A family of three wearing matching sweatshirts. The mother wears a pink sweatshirt with \"MOM OF EVA\" in rainbow letters. The father wears a navy blue sweatshirt with \"DAD OF EVA\". The child wears a light beige sweatshirt with \"EVA\".\n- May include: A family walks on a beach at sunset. The adults wear matching sweatshirts with text that reads \"Dad of Adriana\" and \"Mom of Adriana\". The child wears a matching sweatshirt that reads \"Adriana\". All are wearing jeans and sneakers.\n- May include: A light pink sweatshirt with embroidered text in various colors. The text reads \"MAMA OF WILDER HAZEL VENTURE OCEAN\". The sweatshirt is inside a cardboard box lined with patterned tissue paper.\n- May include: A gift box containing three sweatshirts. One is navy blue with \"DAD OF NICHOLAS\" embroidered in rainbow colors. Another is light pink with \"MOM OF NICHOLAS\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01S1F17PPdZLHnhvXGpX7izH",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQSmQUKEAgUGAI4AUIIdGhpbmtpbmcSDExIPXiObW7O8miHehoMLwYikQzYbUtTSqGeIjB+uwKEhwUglgV9qBxA4e8ZuXpyKMeMQxtlvyqdtgr323yvaN0usDVsHZ9giRPraG4qtgQ6FR2oowl7E6CiSf/Btpw96Tm75ddHwJf1P724zBFOCBPWqh9LN1PJ+A0gf1beKt1Pd5/A/yo3m+VWSJ4lI9523pgffYIXGtnEMPgKxlnqKCtt8vPN8Q4U8AhyuNQh/y7diKrOgkzoreQ6Kef1La6LYKhllTnBvSMtwjVeVFkxWW4YxGh/DEe+PZqSOrj49UJpuh9zuhMhzJQONPdN9XLPGufDmV3TaqA1ywkf+t4eWXWHR8e7cs8db5lcnDUR88lNa2F2fNNF6HnLJkyx1rpvfi5rxees9ibeDeBxgD6hvh4dd7S6fWUYbOyU84wUpmXlyrOXSZRFC7e5TDKHuXpeNn/wQFugWlZ5hNbJjRkz0UL5J9FD03heAA5mo6HMSwOx/ZUTS0AOMhO+u9nxVJ6UBKBK1PYnN7RbbCw3tKQl1PPW0q5iPL9L3W3sUmwGkQcDKDVI84L2mhaXVi2ECdT/bWl1oQ8jN54NUJb358OVmwLXFwyNcqC322ehL6KuCXztRrnrKF7/MY+JbpvSzM6XkfWKkjSaPu31yZ8fhBStpJbn+GLbZT/9yMBN5qBPQc8vMsWOACMiVENEuPs3o5KsPy4Qm3UUIc97Syyp9a4/hxoL0fCa2AJoxUXu0Kok63qyygIO1tTkmx06ghTqgK8J4Wo3CKdHg6cdUOK1ESSMbhJFwasdkPeWBcdRWbfIN0eVDUSFN5Vp8SsPhkOkEIGk6yLM+zhQZhzl81I6HXwllX1wgXhAoRgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "id": "srvtoolu_01WPYTgd74pWrtn1fA63rgJt",
+   "caller": null,
+   "input": {
+    "code": "for k in [r'\\$\\d','cart','Sold','stock','# ','Price']:\n  for m in list(re.finditer(k,t))[:4]:print(k,'::',t[max(0,m.start()-80):m.start()+120].replace('\\n',' '))"
+   },
+   "name": "code_execution",
+   "type": "server_tool_use"
+  },
+  {
+   "content": {
+    "content": [],
+    "return_code": 0,
+    "stderr": "",
+    "stdout": "cart :: Clear search  [Skip to Content](#content)  - Sign in - [0](https://www.etsy.com/cart?ref=hdr-cart) Cart  - [Gifts](https://www.etsy.com/featured/hub/gifts?ref=gift_global_nav) - [Cyber Specials](https\ncart ::  [Skip to Content](#content)  - Sign in - [0](https://www.etsy.com/cart?ref=hdr-cart) Cart  - [Gifts](https://www.etsy.com/featured/hub/gifts?ref=gift_global_nav) - [Cyber Specials](https://www.etsy.c\n",
+    "type": "code_execution_result",
+    "abort_reason": null
+   },
+   "tool_use_id": "srvtoolu_01WPYTgd74pWrtn1fA63rgJt",
+   "type": "code_execution_tool_result"
+  },
+  {
+   "signature": "CAQS0ggKEAgUGAI4AUIIdGhpbmtpbmcSDABNQBL4jAPGvo/aGBoM3JQU5CaCNMzS2X4aIjAXEVJR1FPdSyUh7FrERO8F+VfM8fLqGuMO/eG16UJJLhR/Ic6OxK/I9NSMQYMt/TEq7weyNo1R+4xe2oZSpFWe8fFwTeH0HFE9WbaT7p6itQLaMe3DP3CiPyuAu2Ys6oU0eNkRIaXNpc5tAs/BZ4SF6MPucp2NWsT5F7fUplNgIxYyXL8qBG/HQ7OiKObn5bTjHx6AYZORSse4XhGWjUP8r4sUyvoqR95wUyPmNDkzUUDHlCA1Vo+yNYPOdCZZ2hA+d5sjjHjusNGz3Eb83lix6t1G48VOnI8g1mh1ShW2LuGD7ZDvpYox/TccC08HFZRW5nHj/tPtXmc15dhMmsbG5BSWREyCeGxVTYzUH0AtwsJ0I59yQZcHmp9zF8IwcxZN0eYqdGgGgbqN57DFsn70yhXW18TM69lYPvTYx6IsZoDEx15a+oVOoAGtVWRKPJV8YewL/S8vOmCrX7cicnPMm1ecV7/BIyVeDZCHes34wqNlXbEG9dl0mm1qChCooXvvzh29xBpVdDe68qJAo0bra2aEwYIQbZs9iUigLGiW36Yksp+d8bmLdMGQH/lUaz4mqryAt2o981OlLhPAyq/WBiIRTrGiV5YxXq397QY0cFyufN+KFYFtEjG58g31aKNWIfVZEB76hKpoah9Lsi+PjKym4w/nkzDSB1UGdNNbH7SMkCh1dLuSUlCB8St5HuDE5dREi8xFM9hy5OBSFaFP77zvrFPiRzlxGSjEuTeZTUJuvJmjwXkI3s7Z9AL3LKDb+4xSyKwpm/qHSS9CRx0NWwx/SSmrqGe2D6jFaDo39JH8qL9VFsoDdwvl8UJvmxVpR6OVQGCEko4ShAYlCt2GctPKLEE/EfJXOocCROsQ1qAlE30C99077hnrNxfrZQQ+JfpRmlVtPaO5aQ01k2b3eXbnIy6REuGMNlTIOwzVzY5NCi4Pn5/+do59RdGxrX+hzukxhaG6o7Xa0h7F/c7p0RIH5Zu20/3/YblP74K8wzD8HmQQ6KQzeXJJ1lhpy6xSab6iS9XWnMFbdE9atERIhtbl4otlPIE00q4crc9UiXebLrU0zWWG2K8qkwKkh6Q4owkGl0yuFM/xlMSdVl8w/ySkgpzrGgPH0eLNRVlxVPN5/L/3POzmQeNV5Ao8Bpm038SdmgR9iQWBwgea2ksKMVM8CBrAp6YCkNBWG19ILOmEfW8sSCaeGcsTylRCP1ku2SoF7kcqO+202EQ8hhIDlkCRcfh6hDsRxYNdJ468WLYiwbFjLxQlC563FUEc9m5E0D13mn3nHH/s4j7tOpz96dzn4DzwY17IlOizkWl13GaxPLX7Iz+3WRx4j7rJ+i6vyAelq8CbYa8pZAN+TXlwvm/ZD0X2orWRVGTTDyBW3Su10jz0iGTrpUIn6nnlADpAEhgB",
+   "thinking": "",
+   "type": "thinking"
+  },
+  {
+   "citations": null,
+   "text": "NAME: Matching Family Sweatshirt Custom Name Embroidered Clothing Set Personalized Rainbow Design Coordinating Outfit Holiday Portrait Apparel | PRICE: $118.48 | STOCK: UNKNOWN | OPENED: YES",
+   "type": "text"
+  }
+ ]
+}

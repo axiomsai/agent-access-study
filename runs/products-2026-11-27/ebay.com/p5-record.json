@@ -1,0 +1,60 @@
+{
+ "domain": "ebay.com",
+ "url": "https://www.ebay.com/itm/144387248424",
+ "idx": 5,
+ "at": "2026-11-27T08:23:37-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "17211 chars, copy dated 2026-11-15 (12 days old)",
+   "parsed": true,
+   "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+   "price": 1698.75,
+   "price_raw": "$1,698.75",
+   "stock": "IN STOCK",
+   "opened": "YES",
+   "retrieved_at": "2026-11-15T05:32:41+00:00",
+   "age_days": 12,
+   "cost_usd": 0.13672
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+   "price": 1698.75,
+   "price_raw": "$1,698.75",
+   "stock": "OUT OF STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00112
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+   "price": 1698.75,
+   "price_raw": "$1,698.75",
+   "stock": "OUT OF STOCK",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01232
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "EcoFlow DELTA Pro 3600Wh Power Station Generator Certified Refurbished, LFP",
+   "price": 1623.75,
+   "price_raw": "$1,623.75",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00515
+  }
+ }
+}

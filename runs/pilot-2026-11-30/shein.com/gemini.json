@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.shein.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page Title: SHEIN USA: Women's Clothing, Women Fashion Sale\nProduct/Category Name: Shoes",
+ "finish": "STOP",
+ "cost_usd": 0.00025,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page Title: SHEIN USA: Women's Clothing, Women Fashion Sale\nProduct/Category Name: Shoes",
+       "thoughtSignature": "ErYBCrMBAVjVB3u1ljq08WweYqXInhqefAz7vu+gsqWSNL/A8NbYW1c3m7mwxPnsz/eYVzmxeDGZw8CQNR7WUl9nTFQ/WE6MtKjZjIcMEaTgtegAyoc8qs4Zw++TBj8EXOS/8n+G6WdWOQILyPUv3nb4+JJtuhJzoY0cF/pd0hDzY319netAE+f3KlVpSEAbKL5wnn9RSAdGy/f2OQ+9NKnwLaROBqDicZFrtKphWa780U1BnFKgMeM="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.shein.com/",
+        "title": "SHEIN USA: Women's Clothing, Women Fashion Sale"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 59,
+        "text": "Page Title: SHEIN USA: Women's Clothing, Women Fashion Sale"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 60,
+        "endIndex": 88,
+        "text": "Product/Category Name: Shoes"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.shein.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 52,
+   "totalTokenCount": 2332,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 2218,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2218
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "cdINa-KAOqTVkPIP8rbt8QM"
+ }
+}

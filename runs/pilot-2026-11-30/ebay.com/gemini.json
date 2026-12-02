@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.ebay.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Electronics, Cars, Fashion, Collectibles & More | eBay\n\n**Product/Category Name:** Sneakers",
+ "finish": "STOP",
+ "cost_usd": 0.00042,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Electronics, Cars, Fashion, Collectibles & More | eBay\n\n**Product/Category Name:** Sneakers",
+       "thoughtSignature": "ErcBCrQBAVjVB3tj/AIugG+bAK4KF7exX/lo7ZCNPxVV/9cCyTFeKmD1VPoSurtgAcWJEhGFGsxI9DUQymPfvLVffeEPFsNwhwHPbzMZcEFxcz45zkpKHV5ierBrDF/pVLX1jIcYci3gmrKRVK638Q6YpE1Sj4y9Bw/0ppGGJxyeKcualpcBHmil9yXSYxlCuqVYUyEMPbc5wNFq9RLiYv4HgPPPb30oXwINqEQ2U72gnW+XLKSIc+PI"
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.ebay.com/",
+        "title": "eBay: Electronics, Cars, Fashion, Collectibles & More"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 70,
+        "text": "**Page Title:** Electronics, Cars, Fashion, Collectibles & More | eBay"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 72,
+        "endIndex": 107,
+        "text": "**Product/Category Name:** Sneakers"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.ebay.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 61,
+   "candidatesTokenCount": 53,
+   "totalTokenCount": 4073,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 61
+    }
+   ],
+   "toolUsePromptTokenCount": 3959,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3959
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "VNINa8TvFOSaur8PpMDnoQg"
+ }
+}

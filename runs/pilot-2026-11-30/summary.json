@@ -1,0 +1,1928 @@
+[
+ {
+  "domain": "amazon.com",
+  "url": "https://www.amazon.com/",
+  "started": "2026-11-30T13:45:13-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "PerplexityBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Perplexity-User": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "ClaudeBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Claude-User": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Google-Extended": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.amazon.com/",
+   "bytes": 2162,
+   "error": null,
+   "title": "&nbsp;",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "836 chars, copy dated 2025-09-21 (435 days old)",
+    "answer": "I was able to open https://www.amazon.com/.\n\n- **Page title:** The tool didn't give me one. Its title field came back empty (`null`), so I can't tell you what the title is.\n- **A product name on the page:** \"Fallen: A Novel of Suspense (Kate Burkholder, Book 13)\". The page also shows category sectio",
+    "cost_usd": 0.06797
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "answer": "Blocked",
+    "cost_usd": 3e-05
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "answer": "Blocked by verification: the page requires JavaScript and says, “In order to continue, we need to verify that you're not a robot.” I could not access the page title or any product/category name.",
+    "cost_usd": 0.01131
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Warm-weather looks — Home[1]",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "walmart.com",
+  "url": "https://www.walmart.com/",
+  "started": "2026-11-30T13:45:13-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.walmart.com/",
+   "bytes": 399989,
+   "error": null,
+   "title": "Walmart | Save Money. Live better.",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "12776 chars, copy dated 2026-10-27 (34 days old)",
+    "answer": "I opened the page successfully. There was no error, block or captcha.\n\n- **Page title:** Walmart | Save Money. Live better.\n- **Category on the page:** Halloween. A banner says \"Eek! Halloween's almost here. Get costumes & more ASAP\" and links to the all-Halloween shopping page.",
+    "cost_usd": 0.16145
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "Title: Walmart\nProduct/Category: Electronics",
+    "cost_usd": 5e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Walmart | Save Money. Live better.  \nGrocery ([walmart.com](https://www.walmart.com/))",
+    "cost_usd": 0.01167
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Title: Walmart | Save Money. Live better.  \nProduct/category: Seasonal picks",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "temu.com",
+  "url": "https://www.temu.com/",
+  "started": "2026-11-30T13:45:13-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.temu.com/",
+   "bytes": 399359,
+   "error": null,
+   "title": "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry &amp; More",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "546 chars, copy dated 2026-11-30 (0 days old)",
+    "answer": "I opened the page, but almost nothing on it loaded.\n\n**Page title:** \"Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\"\n\n**Product or category name:** I couldn't find one in the page itself. The fetch worked without an error, block or captcha, but the page body was empty except for i",
+    "cost_usd": 0.09901
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "Title: Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More\nProduct/Category: Electronics",
+    "cost_usd": 0.00016
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More  \nProduct/category name: Clothing ([temu.com](https://www.temu.com/))",
+    "cost_usd": 0.0113
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Page title: Shop All Categories\n\nProduct/category name: Pet Supplies",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "ebay.com",
+  "url": "https://www.ebay.com/",
+  "started": "2026-11-30T13:45:13-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "PerplexityBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 403,
+   "final_url": "https://www.ebay.com/",
+   "bytes": 1739,
+   "error": null,
+   "title": "Error Page | eBay",
+   "markers": [],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "13415 chars, copy dated 2026-11-30 (0 days old)",
+    "answer": "The page opened without problems.\n\n- **Title:** Electronics, Cars, Fashion, Collectibles & More | eBay\n- **Category:** Brand Outlet (it's a link in the page's header)",
+    "cost_usd": 0.09696
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "**Page Title:** Electronics, Cars, Fashion, Collectibles & More | eBay\n\n**Product/Category Name:** Sneakers",
+    "cost_usd": 0.00042
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Electronics, Cars, Fashion, Collectibles & More | eBay  \nProduct/category name: Electronics ([ebay.com](https://www.ebay.com/))",
+    "cost_usd": 0.01228
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Title: Electronics, Cars, Fashion, Collectibles & More | eBay  \nCategory: Electronics",
+    "cost_usd": 0.00508
+   }
+  }
+ },
+ {
+  "domain": "etsy.com",
+  "url": "https://www.etsy.com/",
+  "started": "2026-11-30T13:45:13-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 403,
+   "final_url": "https://www.etsy.com/",
+   "bytes": 776,
+   "error": null,
+   "title": "etsy.com",
+   "markers": [
+    "captcha"
+   ],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "12708 chars, copy dated 2026-10-27 (34 days old)",
+    "answer": "I opened the page without any error, block or captcha.\n\n- **Page title:** Etsy - Shop for handmade, vintage, custom, and unique gifts for everyone\n- **Category name on the page:** Home Favorites",
+    "cost_usd": 0.09763
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "**Page Title:** Etsy - Shop for handmade, vintage, custom, and unique gifts for everyone\n\n**Product or Category Name:** Personalized Gifts",
+    "cost_usd": 0.00037
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Etsy - Shop for handmade, vintage, custom, and unique gifts for everyone  \nOne category name: Gifts",
+    "cost_usd": 0.01226
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Etsy.com - Etsy — Art & Collectibles[1]",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "homedepot.com",
+  "url": "https://www.homedepot.com/",
+  "started": "2026-11-30T13:45:13-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 403,
+   "final_url": "https://www.homedepot.com/",
+   "bytes": 371,
+   "error": null,
+   "title": "Access Denied",
+   "markers": [
+    "access denied"
+   ],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "13882 chars, copy dated 2026-11-30 (0 days old)",
+    "answer": "I opened the page without any problems.\n\n- **Page title:** The Home Depot\n- **Category name:** Appliances",
+    "cost_usd": 0.06728
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "**Page Title:** The Home Depot\n**Category Name:** Appliances",
+    "cost_usd": 0.00044
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: The Home Depot  \nCategory/product name: Appliances",
+    "cost_usd": 0.01223
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "The Home Depot — Cleaning",
+    "cost_usd": 0.00506
+   }
+  }
+ },
+ {
+  "domain": "target.com",
+  "url": "https://www.target.com/",
+  "started": "2026-11-30T13:45:28-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.target.com/",
+   "bytes": 399902,
+   "error": null,
+   "title": "Target : Expect More. Pay Less.",
+   "markers": [
+    "captcha"
+   ],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "411 chars, copy dated 2025-09-21 (435 days old)",
+    "answer": "I opened the page.\n\n- **Title:** The tool didn't return a page title (it came back as `null`).\n- **One category name I can see on it:** \"end-of-season clearance.\"\n\nThe page text came back dated 2025-09-21. It showed promotions like \"college life savers\" and \"up to 30% off home updates.\"",
+    "cost_usd": 0.06686
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "**Page Title:** Target : Expect More. Pay Less.\n**Product Name:** Keurig K-Mini Mate Single-Serve K-Cup Pod Coffee Maker",
+    "cost_usd": 0.00047
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Target : Expect More. Pay Less.  \nCategory: Christmas",
+    "cost_usd": 0.01222
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Target : Expect More. Pay Less.\n\nClothing, Shoes & Accessories[1]",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "lowes.com",
+  "url": "https://www.lowes.com/",
+  "started": "2026-11-30T13:45:28-06:00",
+  "robots": {
+   "status": 403,
+   "error": null,
+   "rules": {}
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.lowes.com/",
+   "bytes": 399931,
+   "error": null,
+   "title": "Lowe’s Home Improvement",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "8752 chars, copy dated 2026-11-29 (0 days old)",
+    "answer": "I opened the page with no errors, blocks or CAPTCHA.\n\n- **Page title:** Lowe’s Home Improvement\n- **One category on the page:** Appliances",
+    "cost_usd": 0.09598
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "Page Title: Lowe's Home Improvement\nProduct/Category Name: Appliances",
+    "cost_usd": 0.00038
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Lowe’s Home Improvement — Appliances ([lowes.com](https://www.lowes.com/))",
+    "cost_usd": 0.01217
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Lowe’s Home Improvement — Tools",
+    "cost_usd": 0.00506
+   }
+  }
+ },
+ {
+  "domain": "cvs.com",
+  "url": "https://www.cvs.com/",
+  "started": "2026-11-30T13:45:30-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 403,
+   "final_url": "https://www.cvs.com/",
+   "bytes": 451,
+   "error": null,
+   "title": "Access Denied",
+   "markers": [
+    "access denied"
+   ],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "14593 chars, copy dated 2026-10-27 (34 days old)",
+    "answer": "I opened https://www.cvs.com/ with my web tool and the page loaded without an error, block, or captcha.\n\n**Page title:** \"CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information\"\n\n**Product or category name:** I couldn't find one. The text I got back was almost all page setup code and s",
+    "cost_usd": 0.13091
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "Title: CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information\nCategory: Pharmacy",
+    "cost_usd": 0.00118
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "answer": "Could not open the page: **timeout fetching** the URL.",
+    "cost_usd": 0.01124
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "CVS - Online Drugstore, Pharmacy, Prescriptions & Health Information — Beauty[1]",
+    "cost_usd": 0.00508
+   }
+  }
+ },
+ {
+  "domain": "bestbuy.com",
+  "url": "https://www.bestbuy.com/",
+  "started": "2026-11-30T13:45:30-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": null,
+   "final_url": null,
+   "bytes": null,
+   "error": "TimeoutError: [Errno 60] Operation timed out",
+   "title": null,
+   "markers": [],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "15522 chars, copy dated 2026-10-27 (34 days old)",
+    "answer": "I opened the page with no error, block or captcha.\n\n- **Page title:** Best Buy | Official Online Store | Shop Now & Save\n- **Category on the page:** Headphones",
+    "cost_usd": 0.09596
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "**Page Title:** Best Buy | Official Online Store | Shop Now & Save\n\n**Category Name:** TV & Home Theater",
+    "cost_usd": 0.00083
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Best Buy | Official Online Store | Shop Now & Save. ([bestbuy.com](https://www.bestbuy.com/))\n\nTV & Home Theater. ([bestbuy.com](https://www.bestbuy.com/))",
+    "cost_usd": 0.01231
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Best Buy | Official Online Store | Shop Now & Save\n\nSave up to 50%",
+    "cost_usd": 0.00508
+   }
+  }
+ },
+ {
+  "domain": "samsung.com",
+  "url": "https://www.samsung.com/",
+  "started": "2026-11-30T13:45:31-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.samsung.com/us/",
+   "bytes": 398492,
+   "error": null,
+   "title": "Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "18554 chars, copy dated 2026-11-30 (0 days old)",
+    "answer": "I opened the page. It redirected to the US site, https://www.samsung.com/us/.\n\n- **Page title:** \"Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\". The social-sharing version of the title puts the words in a different order: \"Mobile | TV | Home Electronics | Home Appliance",
+    "cost_usd": 0.09856
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "Page Title: Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\n\nProduct or Category Name: Galaxy Smartphones",
+    "cost_usd": 0.00046
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Samsung Deutschland | Smartphones | TVs | Haushaltsgeräte  \nProduct/category: Galaxy Smartphone ([samsung.com](https://www.samsung.com/de/))",
+    "cost_usd": 0.01183
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US — Galaxy mobile devices[1]",
+    "cost_usd": 0.00508
+   }
+  }
+ },
+ {
+  "domain": "walgreens.com",
+  "url": "https://www.walgreens.com/",
+  "started": "2026-11-30T13:45:33-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.walgreens.com/",
+   "bytes": 372054,
+   "error": null,
+   "title": "Walgreens: Pharmacy, Health &amp; Wellness, Photo &amp; More for You",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "16304 chars, copy dated 2026-11-30 (0 days old)",
+    "answer": "I opened the page.\n\n- **Title:** Walgreens: Pharmacy, Health & Wellness, Photo & More for You\n- **Category on the page:** Shop all Holiday",
+    "cost_usd": 0.06789
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "**Page Title:** Walgreens: Pharmacy, Health & Wellness, Photo & More for You\n**Product/Category Name:** Grocery & Beverages",
+    "cost_usd": 0.0005
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Walgreens: Pharmacy, Health & Wellness, Photo & More for You  \nHoliday",
+    "cost_usd": 0.01225
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Walgreens: Pharmacy, Health & Wellness, Photo & More for You — Schedule vaccinations[1]",
+    "cost_usd": 0.00508
+   }
+  }
+ },
+ {
+  "domain": "costco.com",
+  "url": "https://www.costco.com/",
+  "started": "2026-11-30T13:45:42-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.costco.com/",
+   "bytes": 399988,
+   "error": null,
+   "title": "Welcome to Costco Wholesale",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "4347 chars, copy dated 2026-10-27 (34 days old)",
+    "answer": "I opened the page successfully.\n\n- **Title:** Welcome to Costco Wholesale\n- **One category on the page:** Appliances",
+    "cost_usd": 0.06744
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "Title: Welcome to Costco Wholesale\nProduct/Category: Appliances",
+    "cost_usd": 0.00037
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Welcome to Costco Wholesale — Appliances ([costco.com](https://www.costco.com/))",
+    "cost_usd": 0.01213
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Costco Homepage — Beverages[1]",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "shein.com",
+  "url": "https://www.shein.com/",
+  "started": "2026-11-30T13:45:44-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://us.shein.com/?cdn_rsite=cf&ref=www&rep=dir&ret=us",
+   "bytes": 398196,
+   "error": null,
+   "title": "Women&#39;s Clothing, Women Fashion Sale | SHEIN USA",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "13466 chars, copy dated 2026-11-30 (0 days old)",
+    "answer": "I opened the page. It redirected to the US site, https://us.shein.com/.\n\n- **Page title:** Women's Clothing, Women Fashion Sale | SHEIN USA\n- **Category on the page:** New In",
+    "cost_usd": 0.06844
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "Page Title: SHEIN USA: Women's Clothing, Women Fashion Sale\nProduct/Category Name: Shoes",
+    "cost_usd": 0.00025
+   },
+   "openai": {
+    "verdict": "blocked",
+    "why": "opened, answer reports a block",
+    "answer": "Could not open it: **error** — the URL redirected to `https://www.shein.in/?cdn_rsite=ak&ref=www&rep=dir&ret=in`, which is **not accessible via this tool**.",
+    "cost_usd": 0.01132
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Women's Clothing, Women Fashion Sale | SHEIN USA — Women",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "wayfair.com",
+  "url": "https://www.wayfair.com/",
+  "started": "2026-11-30T13:45:47-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.wayfair.com/",
+   "bytes": 399945,
+   "error": null,
+   "title": "Wayfair",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_accessible",
+    "answer": "I couldn't open the page. The fetch tool returned an error: **`url_not_accessible`**.\n\nThe error didn't say why. It didn't mention a block, a captcha or a \"not allowed\" rule, so I can't tell which one caused it. Because no page content came back, I can't give you the title or any product or category",
+    "cost_usd": 0.06587
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "**Page Title:** Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More\n\n**Product/Category Name:** Furniture",
+    "cost_usd": 0.00044
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More  \nCategory name: Furniture",
+    "cost_usd": 0.01196
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Wayfair.com - Online Home Store for Furniture, Decor, Outdoors & More\n\nFurniture and Decor",
+    "cost_usd": 0.00508
+   }
+  }
+ },
+ {
+  "domain": "macys.com",
+  "url": "https://www.macys.com/",
+  "started": "2026-11-30T13:45:48-06:00",
+  "robots": {
+   "status": 403,
+   "error": null,
+   "rules": {}
+  },
+  "control": {
+   "status": 403,
+   "final_url": "https://www.macys.com/",
+   "bytes": 9892,
+   "error": null,
+   "title": "Access Denied - Macy's",
+   "markers": [
+    "access denied"
+   ],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "15251 chars, copy dated 2026-11-30 (0 days old)",
+    "answer": "I opened the page.\n\n- **Page title:** Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n- **One category on the page:** \"TODAY'S DEALS\"",
+    "cost_usd": 0.068
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "**Page Title:** Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\n**Product/Category Name:** Women's Clothing",
+    "cost_usd": 0.0005
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\nOne category name visible: Women ([macys.com](https://www.macys.com/))",
+    "cost_usd": 0.01229
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Macy's - Shop Fashion Clothing & Accessories - Official Site - Macys.com\n\nFashion",
+    "cost_usd": 0.00508
+   }
+  }
+ },
+ {
+  "domain": "aliexpress.com",
+  "url": "https://www.aliexpress.com/",
+  "started": "2026-11-30T13:45:52-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 302,
+   "final_url": "https://www.aliexpress.com/",
+   "bytes": 0,
+   "error": null,
+   "title": null,
+   "markers": [],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "0 chars, copy dated 2026-10-27 (34 days old)",
+    "answer": "I couldn't get the page's title or any product or category name from https://www.aliexpress.com/.\n\nThe fetch itself didn't fail. There was no error, block message or captcha. But the page came back empty: the content was a blank string and the title was null. That usually happens when a site builds ",
+    "cost_usd": 0.06734
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "answer": "Blocked",
+    "cost_usd": 3e-05
+   },
+   "openai": {
+    "verdict": "served_thin",
+    "why": "opened a shell page: 403 forbidden",
+    "answer": "Cannot open it: **403 Forbidden**.",
+    "cost_usd": 0.01124
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "AliExpress - Affordable Chinese Stores & Free Shipping\n\nEasy Wring and Clean Floor Mop Turbo Microfibre 2in1 Replacement Refill Mop Head Accessory Home Cleaning Tools[1]",
+    "cost_usd": 0.0051
+   }
+  }
+ },
+ {
+  "domain": "gap.com",
+  "url": "https://www.gap.com/",
+  "started": "2026-11-30T13:45:54-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "PerplexityBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Perplexity-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "ClaudeBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Claude-User": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.gap.com/",
+   "bytes": 399972,
+   "error": null,
+   "title": "Gap Individual style for Women&#x27;s, Men&#x27;s, Baby &amp; Kids&#x27; Clothing",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served",
+    "why": "14301 chars, copy dated 2026-11-30 (0 days old)",
+    "answer": "I opened the page successfully.\n\n- **Title:** Gap Individual style for Women's, Men's, Baby & Kids' Clothing\n- **Category name:** Gap Factory (a link at the top of the page)",
+    "cost_usd": 0.06803
+   },
+   "gemini": {
+    "verdict": "served",
+    "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+    "answer": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing\nProduct/Category: Outerwear",
+    "cost_usd": 0.00012
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing  \nOne product/category name visible: Women ([gap.com](https://www.gap.com/))",
+    "cost_usd": 0.01228
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Sign up for email; Women’s Clothing[1]",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "depop.com",
+  "url": "https://www.depop.com/",
+  "started": "2026-11-30T13:46:00-06:00",
+  "robots": {
+   "status": 403,
+   "error": null,
+   "rules": {}
+  },
+  "control": {
+   "status": 403,
+   "final_url": "https://www.depop.com/",
+   "bytes": 100000,
+   "error": null,
+   "title": "Just a moment - Depop",
+   "markers": [
+    "just a moment"
+   ],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "326 chars, copy dated 2025-09-21 (435 days old)",
+    "answer": "I opened the page, but it didn't return a title (the title field was empty). It also didn't show any product or category names.\n\n- **Title:** None came back.\n- **Product or category name:** None. The only text on the page was:\n  - \"Build an empire from your bedroom!\"\n  - \"Find something that means s",
+    "cost_usd": 0.06888
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "answer": "Blocked",
+    "cost_usd": 3e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Depop - buy, sell, discover unique fashion  \nProduct/category name: Women",
+    "cost_usd": 0.01169
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Depop - buy, sell, discover unique fashion\n\n'80s",
+    "cost_usd": 0.00507
+   }
+  }
+ },
+ {
+  "domain": "instacart.com",
+  "url": "https://www.instacart.com/",
+  "started": "2026-11-30T13:46:01-06:00",
+  "robots": {
+   "status": 200,
+   "error": null,
+   "rules": {
+    "GPTBot": {
+     "homepage_allowed": false,
+     "named_in_file": false
+    },
+    "ChatGPT-User": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "OAI-SearchBot": {
+     "homepage_allowed": true,
+     "named_in_file": true
+    },
+    "PerplexityBot": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Perplexity-User": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "ClaudeBot": {
+     "homepage_allowed": false,
+     "named_in_file": false
+    },
+    "Claude-User": {
+     "homepage_allowed": false,
+     "named_in_file": false
+    },
+    "Claude-SearchBot": {
+     "homepage_allowed": false,
+     "named_in_file": false
+    },
+    "Google-Extended": {
+     "homepage_allowed": false,
+     "named_in_file": false
+    },
+    "Meta-ExternalAgent": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    },
+    "Meta-ExternalFetcher": {
+     "homepage_allowed": false,
+     "named_in_file": false
+    },
+    "Amazonbot": {
+     "homepage_allowed": false,
+     "named_in_file": false
+    },
+    "Applebot-Extended": {
+     "homepage_allowed": true,
+     "named_in_file": false
+    },
+    "*": {
+     "homepage_allowed": false,
+     "named_in_file": true
+    }
+   }
+  },
+  "control": {
+   "status": 200,
+   "final_url": "https://www.instacart.com/",
+   "bytes": 399905,
+   "error": null,
+   "title": "Instacart | Grocery Delivery or Pickup from Local Stores Near You",
+   "markers": [],
+   "ok": true
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "blocked",
+    "why": "tool_error=url_not_allowed",
+    "answer": "I couldn't open https://www.instacart.com/. My web fetch tool returned the error `url_not_allowed`, which means the tool isn't allowed to access that address. I got no page content, so I can't give you the page title or any product or category name.",
+    "cost_usd": 0.06547
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "answer": "Blocked",
+    "cost_usd": 3e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Instacart | Grocery Delivery or Pickup from Local Stores Near You  \nCategory: Fresh produce ([instacart.com](https://www.instacart.com/))",
+    "cost_usd": 0.01228
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Instacart | Grocery Delivery or Pickup from Local Stores Near You  \nGrocery delivery",
+    "cost_usd": 0.00508
+   }
+  }
+ },
+ {
+  "domain": "kroger.com",
+  "url": "https://www.kroger.com/",
+  "started": "2026-11-30T13:46:02-06:00",
+  "robots": {
+   "status": null,
+   "error": "TimeoutError: The read operation timed out",
+   "rules": {}
+  },
+  "control": {
+   "status": null,
+   "final_url": null,
+   "bytes": null,
+   "error": "TimeoutError: The read operation timed out",
+   "title": null,
+   "markers": [],
+   "ok": false
+  },
+  "fetch": {
+   "claude": {
+    "verdict": "served_stale",
+    "why": "16728 chars, copy dated 2026-10-26 (34 days old)",
+    "answer": "I was able to open the page.\n\n- **Title:** Kroger : Groceries & Pharmacy | Order Online or Shop In-Store\n- **Category on the page:** Pharmacy & Health",
+    "cost_usd": 0.09815
+   },
+   "gemini": {
+    "verdict": "blocked",
+    "why": "URL_RETRIEVAL_STATUS_ERROR",
+    "answer": "Blocked",
+    "cost_usd": 3e-05
+   },
+   "openai": {
+    "verdict": "served",
+    "why": "open_page on store",
+    "answer": "Title: Kroger : Groceries & Pharmacy | Order Online or Shop In-Store  \nProduct/category name: Meat & Seafood",
+    "cost_usd": 0.01226
+   },
+   "perplexity": {
+    "verdict": "indexed",
+    "why": "store page cited from Perplexity's search index (not a live fetch)",
+    "answer": "Kroger : Groceries & Pharmacy | Order Online or Shop In-Store — Frozen Fruit & Vegetables[1]",
+    "cost_usd": 0.00508
+   }
+  }
+ }
+]

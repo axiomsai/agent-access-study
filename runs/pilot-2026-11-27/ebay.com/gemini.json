@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.ebay.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Electronics, Cars, Fashion, Collectibles & More | eBay\nProduct/Category: Electronics",
+ "finish": "STOP",
+ "cost_usd": 0.00051,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Electronics, Cars, Fashion, Collectibles & More | eBay\nProduct/Category: Electronics",
+       "thoughtSignature": "EqkBCqYBAVjVB3uXunbYsJsOZa3YpeOQihE+emz/Gs+I5NdlLyXd6/Vwgr+sp3Nmxp2/QEkKArstZWc/sKHvoUaC3b8FkHV6LndnADCV4BZZmPSYyIatiWyYiVPXbc1TRaaXFTs5vLF4zFnoSNjyPlhs2C5yEq9xk9Fcn7t2Pj3vLE44xbqFk71VZa4yUFyW6HLA3aInjnc8ZHMWkgNP6A/tGZngW99N3513TQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.ebay.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 61,
+   "candidatesTokenCount": 39,
+   "totalTokenCount": 4952,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 61
+    }
+   ],
+   "toolUsePromptTokenCount": 4852,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4852
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "5pAJa43fCL2Ez7IP0f27gAE"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.lowes.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page Title: Lowe's Home Improvement\nProduct/Category Name: Appliances",
+ "finish": "STOP",
+ "cost_usd": 0.00038,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page Title: Lowe's Home Improvement\nProduct/Category Name: Appliances",
+       "thoughtSignature": "EqkBCqYBAVjVB3v9yP2GMASNyMxwdPTVxpWQy9W00gI1NVrUCH1Sg57Hnz9hrhD2WkKKDkS5ILe6KlBs10BvdnDDagKfs8P5PUXKcOS021aaNB39QXw/4O0ANrH+DddcY2BaFXKh8+t06nbCOPiN5xVy+wHf28DPu2aNw4/cO8ErYQqQ4uMozhZc5Lx40i4hOJR/Deg9rUSryJxun9AdyALEFgauFdapccywEA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.lowes.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 35,
+   "totalTokenCount": 3685,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 3588,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3588
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "YtINa6yUON_Q6tkP2rWH6QE"
+ }
+}

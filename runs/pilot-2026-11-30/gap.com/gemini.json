@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.gap.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing\nProduct/Category: Outerwear",
+ "finish": "STOP",
+ "cost_usd": 0.00012,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Gap Individual style for Women's, Men's, Baby & Kids' Clothing\nProduct/Category: Outerwear",
+       "thoughtSignature": "EqkBCqYBAVjVB3vZ4wGL6xJfcDR7CNv8Nt/c9idndD4ACQS4I7DT4allU/J3lw66FXZFvFQftuOqrk5C3G4pXN7YVxvHMpLCfPAAnsNCk+PFhKxoA5I2ELoOSN71+v6eVS5HjGM/4tLFJEqx6byQBBRWAFlIpF+a1K24NW9zQAsrXe0JLVY3VUvYVDUoXePA1y71W5mD/5CejreRBrWGH2NNBjL6uQiCWc8/Lg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.gap.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 61,
+   "candidatesTokenCount": 45,
+   "totalTokenCount": 1069,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 61
+    }
+   ],
+   "toolUsePromptTokenCount": 963,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 963
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "e9INa_35C5yFzLEPrZL64AE"
+ }
+}

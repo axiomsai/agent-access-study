@@ -1,0 +1,102 @@
+{
+ "domain": "ebay.com",
+ "url": "https://www.ebay.com/",
+ "started": "2026-11-24T12:03:31-06:00",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "rules": {
+   "GPTBot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "ChatGPT-User": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "OAI-SearchBot": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "PerplexityBot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Perplexity-User": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "ClaudeBot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Claude-User": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "Claude-SearchBot": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   },
+   "Google-Extended": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Meta-ExternalAgent": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Meta-ExternalFetcher": {
+    "homepage_allowed": true,
+    "named_in_file": false
+   },
+   "Amazonbot": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "Applebot-Extended": {
+    "homepage_allowed": false,
+    "named_in_file": true
+   },
+   "*": {
+    "homepage_allowed": true,
+    "named_in_file": true
+   }
+  }
+ },
+ "control": {
+  "status": 403,
+  "final_url": "https://www.ebay.com/",
+  "bytes": 1739,
+  "error": null,
+  "title": "Error Page | eBay",
+  "markers": [],
+  "ok": false
+ },
+ "fetch": {
+  "claude": {
+   "verdict": "served",
+   "why": "13574 chars, copy dated 2026-11-24 (0 days old)",
+   "answer": "The page opened without any error, block or captcha.\n\n- **Page title:** Electronics, Cars, Fashion, Collectibles & More | eBay\n- **Category name on the page:** Motors",
+   "cost_usd": 0.12661
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "answer": "Title: Electronics, Cars, Fashion, Collectibles & More | eBay\nProduct/Category: Sneakers",
+   "cost_usd": 0.00042
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "answer": "Title: Electronics, Cars, Fashion, Collectibles & More | eBay  \nProduct/category name: Electronics ([ebay.com](https://www.ebay.com/))",
+   "cost_usd": 0.01228
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "answer": "Title: Welcome to the world's online marketplace - eBay  \nCategory: Clothing, Shoes & Accessories",
+   "cost_usd": 0.00508
+  }
+ }
+}

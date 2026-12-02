@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.samsung.com/us/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page Title: Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\n\nProduct or Category Name: Galaxy Smartphones",
+ "finish": "STOP",
+ "cost_usd": 0.00045,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page Title: Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US\n\nProduct or Category Name: Galaxy Smartphones",
+       "thoughtSignature": "EqkBCqYBAWkUfRM6RLTKkilwFOgX3W/d+noUrEKzaZ7v3ppyESPIVMUcf34Nxb2+08FJ2sDbzZuhgZSz2/LYPeFoikyOOS17LsIpFnuy4h+izhLMJFOctdRTj8ZrJZ9zNtCSddVmWHaHhm2nWniuIQ5t4i3q5Il2vgycjSkb/7XeToYrC7+HsAc06s0tyA+d0EObzz57+LzcB+IJIaAmmupxjrR/dRNv74xifg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.samsung.com/us/",
+        "title": "Samsung US | Mobile | TV | Home Electronics | Home Appliances ..."
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 86,
+        "text": "Page Title: Samsung US | Mobile | TV | Home Electronics | Home Appliances | Samsung US"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 88,
+        "endIndex": 132,
+        "text": "Product or Category Name: Galaxy Smartphones"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.samsung.com/us/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 56,
+   "totalTokenCount": 4364,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 4246,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4246
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "ktEFa9XABIm_qtsPwvr0mAw"
+ }
+}

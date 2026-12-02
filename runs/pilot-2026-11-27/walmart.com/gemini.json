@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.walmart.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Title: Walmart | Save Money. Live better.\nProduct/Category: Toys",
+ "finish": "STOP",
+ "cost_usd": 0.00011,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Title: Walmart | Save Money. Live better.\nProduct/Category: Toys",
+       "thoughtSignature": "EqkBCqYBAVjVB3vDaKjH/bCRN7bVVCkN8gLBrb4NwY6J4B2k8ZEkXNBVCvoB7MCyi94ay1MWYtJ2CIgL/ZTV+EDfIlthxRJeizTp7lZv3zcli6WJO1LnKUoW0MLh/Lb20iWBQwygqSxMYCBxEDPEFx4gTlgoBuuuv5hbplzOpuqNNPBYLq1DLpX2gdgnLSo0C/WFQ4v4qnNvEjXI1f09IcfwtVeIWRkqPEuUmA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.walmart.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 36,
+   "totalTokenCount": 976,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 878,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 878
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "6pAJa66jE6XVz7IP-LKKqAQ"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.target.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Target : Expect More. Pay Less.\n**Product Name:** Keurig K-Mini Mate Single-Serve K-Cup Pod Coffee Maker",
+ "finish": "STOP",
+ "cost_usd": 0.00047,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Target : Expect More. Pay Less.\n**Product Name:** Keurig K-Mini Mate Single-Serve K-Cup Pod Coffee Maker",
+       "thoughtSignature": "EqkBCqYBAVjVB3siJRfZMmCQc8WBBo9dT2F1+5imXVu2oUE2j6GCXNTla/Xtnvv4+W6/RZIzyLxnuyKcQL8lOPmN0/1ATjaEVX+IaX7m1OXg6xM102K3zIZ/c53DdfXILGTD6Oc/CXgCVwSdtfYKKgeZtnWJrtUbeGXnN/swUvQCSlVB2nF8XdBJ9gc2Kki1JnuvgBq5pJmQJ1dXA42WpC1UBu2FrSaaFQB5Xw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.target.com/",
+        "title": "Target : Expect More. Pay Less."
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "startIndex": 38,
+        "endIndex": 47,
+        "text": "Pay Less."
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 48,
+        "endIndex": 120,
+        "text": "**Product Name:** Keurig K-Mini Mate Single-Serve K-Cup Pod Coffee Maker"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.target.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 61,
+   "candidatesTokenCount": 61,
+   "totalTokenCount": 4507,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 61
+    }
+   ],
+   "toolUsePromptTokenCount": 4385,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4385
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "YNINa7qIHNbFodAPrKyfuAU"
+ }
+}

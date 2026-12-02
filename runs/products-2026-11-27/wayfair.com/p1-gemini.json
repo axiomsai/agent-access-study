@@ -1,0 +1,58 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.wayfair.com/furniture/pdp/wade-logan-crandell-top-grain-100-genuine-italian-leather-swivel-barrel-chair-w100398878.html",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "NAME: Wade Logan® Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: The page is blocked by a security barrier (PerimeterX).",
+ "finish": "STOP",
+ "cost_usd": 0.0019,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "NAME: Wade Logan® Crandell Top Grain 100% Genuine Italian Leather Swivel Barrel Chair | PRICE: NONE | STOCK: UNKNOWN | OPENED: NO: The page is blocked by a security barrier (PerimeterX).",
+       "thoughtSignature": "EqkBCqYBAVjVB3vBPFq1lCechsrm7aiMyusDFxhiA1jQUswHNNIq0MwxQJxV7SmTeLi3LXdSnMV29BKgZUeomzPDxe/Et6UnNycySQHKiK8sQe0ZBcb7gN9M/ivgCuap4Qab+IV7Wzh6Z3xSagQdrRcok5eFJ4xWA2xHlFy7o+F1Fi1ZouO2yyt1Z5wpgTHz4ieYwZpRm+9tfRJnwT05LWMzICbudtlWvykS8A=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.wayfair.com/furniture/pdp/wade-logan-crandell-top-grain-100-genuine-italian-leather-swivel-barrel-chair-w100398878.html",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 163,
+   "candidatesTokenCount": 117,
+   "totalTokenCount": 18650,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 163
+    }
+   ],
+   "toolUsePromptTokenCount": 18370,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 18370
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "VZYJa9O_D_O8qtsP56vQ8AM"
+ }
+}

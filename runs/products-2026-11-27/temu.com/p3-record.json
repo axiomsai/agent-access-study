@@ -1,0 +1,60 @@
+{
+ "domain": "temu.com",
+ "url": "https://www.temu.com/powerful-handheld-vacuum-cleaner-with-detachable-battery-suitable-for-pet-hair-floors-lightweight-vertical-vacuum-with-45-min---motor-led-floor-brush-voltage-plug-for-use-g-601103585498762.html",
+ "idx": 3,
+ "at": "2026-11-27T08:19:26-06:00",
+ "fetch": {
+  "claude": {
+   "verdict": "served_stale",
+   "why": "463 chars, copy dated 2026-10-09 (49 days old)",
+   "parsed": true,
+   "name": "NONE",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: blocked (the page loaded only as an empty \"Temu\" shell with no product content)",
+   "retrieved_at": "2026-10-09T10:30:04+00:00",
+   "age_days": 49,
+   "cost_usd": 0.10281
+  },
+  "gemini": {
+   "verdict": "served",
+   "why": "URL_RETRIEVAL_STATUS_SUCCESS",
+   "parsed": true,
+   "name": "Powerful Handheld Vacuum Cleaner With Detachable Battery Suitable For Pet Hair Floors Lightweight Vertical Vacuum With 45 Min Motor LED Floor Brush Voltage Plug For Use",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "NO: the page appears to be a technical error/bot detection page or does not contain product information.",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00221
+  },
+  "openai": {
+   "verdict": "served",
+   "why": "open_page on store",
+   "parsed": true,
+   "name": "UNKNOWN",
+   "price": null,
+   "price_raw": "NONE",
+   "stock": "UNKNOWN",
+   "opened": "YES",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.01143
+  },
+  "perplexity": {
+   "verdict": "indexed",
+   "why": "store page cited from Perplexity's search index (not a live fetch)",
+   "parsed": true,
+   "name": "Powerful Handheld Vacuum Cleaner with Detachable Battery & Suitable for Pet Hair,, Floors, Lightweight Vertical Vacuum with 45-Min Runtime, 3-Speed Motor, LED Floor Brush, Voltage ( Plug) for Use",
+   "price": 34.61,
+   "price_raw": "$34.61",
+   "stock": "UNKNOWN",
+   "opened": "NO: error",
+   "retrieved_at": null,
+   "age_days": null,
+   "cost_usd": 0.00522
+  }
+ }
+}

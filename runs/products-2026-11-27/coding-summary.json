@@ -1,0 +1,76 @@
+{
+ "items": 400,
+ "spend_usd": 0.153,
+ "agreement": {
+  "access_agree": 371,
+  "access_disagree": 29,
+  "said_n": 68,
+  "said_split": 1
+ },
+ "access_by_fetcher": {
+  "claude": {
+   "refused_or_error": 31,
+   "blind_to_price": 33,
+   "DISPUTE:blind_to_price/shell_or_challenge": 2,
+   "shell_or_challenge": 7,
+   "opened": 27
+  },
+  "gemini": {
+   "refused_or_error": 16,
+   "opened": 60,
+   "shell_or_challenge": 6,
+   "DISPUTE:refused_or_error/shell_or_challenge": 5,
+   "blind_to_price": 12,
+   "DISPUTE:blind_to_price/shell_or_challenge": 1
+  },
+  "openai": {
+   "DISPUTE:refused_or_error/shell_or_challenge": 6,
+   "blind_to_price": 22,
+   "refused_or_error": 14,
+   "opened": 54,
+   "shell_or_challenge": 2,
+   "DISPUTE:blind_to_price/shell_or_challenge": 1,
+   "DISPUTE:shell_or_challenge/opened": 1
+  },
+  "perplexity": {
+   "blind_to_price": 11,
+   "refused_or_error": 22,
+   "opened": 39,
+   "DISPUTE:shell_or_challenge/refused_or_error": 9,
+   "shell_or_challenge": 15,
+   "DISPUTE:refused_or_error/shell_or_challenge": 3,
+   "DISPUTE:blind_to_price/shell_or_challenge": 1
+  }
+ },
+ "disputes": [
+  "amazon.com|1|openai",
+  "amazon.com|2|openai",
+  "amazon.com|4|perplexity",
+  "walmart.com|4|perplexity",
+  "walmart.com|5|claude",
+  "temu.com|1|openai",
+  "temu.com|2|openai",
+  "temu.com|4|gemini",
+  "etsy.com|3|perplexity",
+  "cvs.com|1|perplexity",
+  "bestbuy.com|4|perplexity",
+  "walgreens.com|2|openai",
+  "walgreens.com|3|gemini",
+  "walgreens.com|5|perplexity",
+  "shein.com|3|perplexity",
+  "wayfair.com|1|perplexity",
+  "wayfair.com|2|perplexity",
+  "macys.com|2|perplexity",
+  "macys.com|3|perplexity",
+  "aliexpress.com|1|openai",
+  "aliexpress.com|1|perplexity",
+  "aliexpress.com|5|perplexity",
+  "gap.com|1|openai",
+  "gap.com|2|claude",
+  "depop.com|1|gemini",
+  "depop.com|1|openai",
+  "kroger.com|2|gemini",
+  "kroger.com|3|gemini",
+  "kroger.com|5|gemini"
+ ]
+}

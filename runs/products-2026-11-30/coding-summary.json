@@ -1,0 +1,85 @@
+{
+ "items": 400,
+ "spend_usd": 0.156,
+ "agreement": {
+  "access_agree": 361,
+  "access_disagree": 39,
+  "said_n": 72,
+  "said_split": 1
+ },
+ "access_by_fetcher": {
+  "claude": {
+   "refused_or_error": 27,
+   "blind_to_price": 39,
+   "shell_or_challenge": 7,
+   "opened": 26,
+   "DISPUTE:blind_to_price/shell_or_challenge": 1
+  },
+  "gemini": {
+   "DISPUTE:refused_or_error/shell_or_challenge": 13,
+   "refused_or_error": 12,
+   "opened": 56,
+   "blind_to_price": 13,
+   "shell_or_challenge": 4,
+   "DISPUTE:blind_to_price/shell_or_challenge": 2
+  },
+  "openai": {
+   "DISPUTE:refused_or_error/shell_or_challenge": 11,
+   "blind_to_price": 16,
+   "opened": 57,
+   "refused_or_error": 14,
+   "DISPUTE:shell_or_challenge/opened": 2
+  },
+  "perplexity": {
+   "blind_to_price": 9,
+   "DISPUTE:shell_or_challenge/refused_or_error": 5,
+   "refused_or_error": 23,
+   "DISPUTE:blind_to_price/refused_or_error": 1,
+   "opened": 45,
+   "DISPUTE:refused_or_error/shell_or_challenge": 3,
+   "shell_or_challenge": 13,
+   "DISPUTE:blind_to_price/shell_or_challenge": 1
+  }
+ },
+ "disputes": [
+  "amazon.com|1|gemini",
+  "amazon.com|1|openai",
+  "amazon.com|2|gemini",
+  "amazon.com|2|openai",
+  "amazon.com|2|perplexity",
+  "amazon.com|3|openai",
+  "amazon.com|4|openai",
+  "amazon.com|5|gemini",
+  "amazon.com|5|openai",
+  "amazon.com|5|perplexity",
+  "temu.com|2|openai",
+  "temu.com|2|perplexity",
+  "temu.com|3|openai",
+  "temu.com|4|gemini",
+  "temu.com|4|openai",
+  "temu.com|5|gemini",
+  "temu.com|5|openai",
+  "temu.com|5|perplexity",
+  "homedepot.com|3|perplexity",
+  "target.com|2|perplexity",
+  "cvs.com|2|perplexity",
+  "walgreens.com|3|gemini",
+  "walgreens.com|4|gemini",
+  "walgreens.com|5|gemini",
+  "walgreens.com|5|perplexity",
+  "costco.com|2|perplexity",
+  "shein.com|2|gemini",
+  "shein.com|3|openai",
+  "shein.com|4|gemini",
+  "shein.com|5|gemini",
+  "aliexpress.com|1|gemini",
+  "aliexpress.com|2|perplexity",
+  "aliexpress.com|3|openai",
+  "aliexpress.com|5|openai",
+  "gap.com|1|claude",
+  "depop.com|1|openai",
+  "kroger.com|2|gemini",
+  "kroger.com|4|gemini",
+  "kroger.com|5|gemini"
+ ]
+}

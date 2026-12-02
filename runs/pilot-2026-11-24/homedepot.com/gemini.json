@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.homedepot.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "Page Title: The Home Depot\nCategory Name: Appliances",
+ "finish": "STOP",
+ "cost_usd": 0.00031,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Page Title: The Home Depot\nCategory Name: Appliances",
+       "thoughtSignature": "EqkBCqYBAWkUfRMC+ogatDKwPp0ps0DByuFSDVkvzzBFAK+qFykzaEe6lnDzKWNZGbs69fRbpmnU47yjUxVEWxVhlmpu+Dj4w9lLFxxNcOysIEyQ+33hlKuxo2J/r5MXkqyCOGy5JfrY1vLUlCQvjR/L08xncahSYQoDaxGRj3AP9aHQxWW6QdZeKdlAXBgxVfsqtC2ab9EzRzmlliMumS87EIix7TvW0mgrdA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.homedepot.com/",
+        "title": "The Home Depot"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 26,
+        "text": "Page Title: The Home Depot"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 27,
+        "endIndex": 52,
+        "text": "Category Name: Appliances"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.homedepot.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 64,
+   "candidatesTokenCount": 43,
+   "totalTokenCount": 2980,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 64
+    }
+   ],
+   "toolUsePromptTokenCount": 2873,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2873
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "e9EFa5v1MMCkqtsP2MrEgA8"
+ }
+}

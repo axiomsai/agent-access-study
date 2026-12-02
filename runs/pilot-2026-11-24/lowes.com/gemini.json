@@ -1,0 +1,89 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "url_status": [
+  [
+   "https://www.lowes.com/",
+   "URL_RETRIEVAL_STATUS_SUCCESS"
+  ]
+ ],
+ "answer": "**Page Title:** Lowe's Home Improvement\n\n**Product or Category Name:** Appliances",
+ "finish": "STOP",
+ "cost_usd": 0.00046,
+ "raw": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Page Title:** Lowe's Home Improvement\n\n**Product or Category Name:** Appliances",
+       "thoughtSignature": "EqkBCqYBAWkUfRMs2dWCTyDoAJS+W+JyS2fuwmcXj8Pl+MJqKK9eZZCB7fRSK8GqNY3UKV62Ns8XOhZ+p9cVqGYTMh/cLkaHMd9YsmeXmf9RkrpT3DzWA044tXa4U3mU6GMBXqey8BJGBPRpGqKZXpuWAQF5wbM941lp4R3n/Aufr0zCqHymSODbWPL+IJvXWHOlqEnBjbv785Og0VQ+8ra7EQzXiG06KN57yw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0,
+    "groundingMetadata": {
+     "groundingChunks": [
+      {
+       "web": {
+        "uri": "https://www.lowes.com/",
+        "title": "Lowe's Home Improvement"
+       }
+      }
+     ],
+     "groundingSupports": [
+      {
+       "segment": {
+        "endIndex": 39,
+        "text": "**Page Title:** Lowe's Home Improvement"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      },
+      {
+       "segment": {
+        "startIndex": 41,
+        "endIndex": 81,
+        "text": "**Product or Category Name:** Appliances"
+       },
+       "groundingChunkIndices": [
+        0
+       ]
+      }
+     ]
+    },
+    "urlContextMetadata": {
+     "urlMetadata": [
+      {
+       "retrievedUrl": "https://www.lowes.com/",
+       "urlRetrievalStatus": "URL_RETRIEVAL_STATUS_SUCCESS"
+      }
+     ]
+    }
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 62,
+   "candidatesTokenCount": 47,
+   "totalTokenCount": 4489,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 62
+    }
+   ],
+   "toolUsePromptTokenCount": 4380,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4380
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "k9EFa5GREuTVz7IP6pal0AE"
+ }
+}
